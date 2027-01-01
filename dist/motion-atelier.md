@@ -21,6 +21,7 @@ The method is a studio's: understand the brief, ground the look in the subject a
 | `scripts/lookup.py` | UI26 (20,000 interface configurations), MX (1,440 motion scenes), 20 game recipes |
 | `scripts/slop_audit.py` | Scans HTML/CSS/JS/SVG/MD for the stock habits of generated design; exit 1 on a high-severity tell |
 | `scripts/palette.py` | WCAG contrast, palette audit (value range, harmony, indistinct pairs), scheme generation |
+| `scripts/shots.py` | Screenshots a page: desktop, mobile, greyscale, reduced motion, 96 px; needs Playwright |
 | `scripts/prop_study.py` | Rebuilds the bundled Blender studies (Blender 4.3 only) |
 | `assets/` | `styles/*.json` (the catalog), `slop_tells.json`, `gallery.html`, `atlas.html`, `game.json`, `props/` |
 
@@ -68,6 +69,7 @@ Sketch three different structural hypotheses when exploring. For one requested r
 ## 4. Make, inspect, revise
 
 - Produce the requested design, source or working asset with the tools available. A direction returned by a script is a starting point. Continue through implementation when requested.
+- Look at it: `python scripts/shots.py <page.html> --out shots`, then open every image. Code that reads well can still look wrong.
 - Check the intended context and one difficult alternative. For UI, exercise input, focus, error/retry, reduced motion and a narrow viewport. For art, inspect silhouette, value contrast, multiple angles and scale. For animation, inspect anticipation, key action, settle and interruption.
 - **Audit against the generated look:** `python scripts/slop_audit.py <project>` (static tells with reasons and alternatives), `python scripts/palette.py ink '<surface>' '<ink>'` (contrast floor 4.5:1 body, 3:1 large and boundaries), then the eye pass in [anti-slop.md](references/anti-slop.md) at real size, in greyscale, at 96 px and with motion off. Allow a motivated exception with `--allow <id>` and say why.
 - Identify the biggest actual defect, revise and recheck. If a check cannot run, describe exactly what remains unverified. Avoid absolute claims about beauty or performance.

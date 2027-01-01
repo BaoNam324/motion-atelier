@@ -195,10 +195,18 @@ def render(scene, path, lamp=False):
     scene.camera.data.type='ORTHO'
     scene.camera.data.ortho_scale=4.45 if lamp else 7.47
     aim(scene.camera)
-    area((-3.8,-4,6),5,660,(1,.92,.78))
+    area((-3.8,-4,6),5,430 if lamp else 660,(1,.92,.78))
     area((4,-4,1),3,250,(.67,.81,1))
     area((1,3.5,3.7),3.5,1000,(.68,.86,1))
     area((-5,1,-1),2,210,(1,.55,.27))
+    if lamp:  # contact shadow and warm spill, so the lamp stands on something and reads as lit
+        bpy.context.view_layer.update()
+        low=min((o.matrix_world@Vector(c)).z for o in scene.objects if o.type=='MESH' for c in o.bound_box)
+        bpy.ops.mesh.primitive_plane_add(size=14,location=(0,0,low))
+        bpy.context.object.is_shadow_catcher=True
+        bpy.ops.object.light_add(type='POINT',location=(0,-1.25,1.45))
+        spill=bpy.context.object.data
+        spill.energy,spill.color,spill.shadow_soft_size=34,(1,.66,.28),.5
     scene.world=bpy.data.worlds.new("Studio")
     scene.world.color=(.32,.36,.44)
     scene.render.engine='CYCLES'
@@ -210,6 +218,17 @@ def render(scene, path, lamp=False):
     scene.render.image_settings.file_format='PNG'
     scene.render.filepath=str(path.resolve())
     bpy.ops.render.render(write_still=True)
+    if lamp:  # keep the shadow a pool under the lamp so it never reaches the frame edge
+        import numpy as np
+        im=bpy.data.images.load(str(path.resolve()))
+        w,h=im.size
+        px=np.empty(w*h*4,'f4');im.pixels.foreach_get(px);px=px.reshape(h,w,4)
+        yy,xx=np.mgrid[0:h,0:w]
+        solid=px[:,:,3]>.99
+        base=np.argmax(solid.any(1))  # Blender rows start at the bottom
+        fall=np.clip(1.8-np.hypot((xx-w/2)/(.36*w),(yy-base-.02*h)/(.11*h)),0,1)
+        px[:,:,3]*=np.where(~solid&(px[:,:,:3].max(2)<.02),fall,1)
+        im.pixels.foreach_set(px.ravel());im.save()
 
 
 def lantern(style):
@@ -225,8 +244,8 @@ def lantern(style):
     red=paint("Cherry","EC3B41",.04,.26)
     teal=paint("Lagoon","108990",.34,.27)
     pink=paint("Blush","FF908B",.02,.39)
-    light=paint("Light","FFE493",.02,.29,1.28)
-    blue=paint("Aurora","2BD9F3",.32,.21,1.17)
+    light=paint("Light","FFCB66",.02,.29,2.4)
+    blue=paint("Aurora","2BD9F3",.32,.21,2.0)
 
     def ball(pos,sz,m,angle=0):
         bpy.ops.mesh.primitive_uv_sphere_add(segments=40,ring_count=24,location=pos)

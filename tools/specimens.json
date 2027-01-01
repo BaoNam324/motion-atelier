@@ -2727,10 +2727,13 @@
   "inout"
  ],
  "full-animation": [
-  "sphere",
+  "onion",
   {
-   "steps": 0,
-   "c0": 0
+   "c": [
+    0,
+    3,
+    1
+   ]
   },
   "sans",
   "bottom",
@@ -2739,16 +2742,13 @@
   "back"
  ],
  "squash-stretch-cartoon": [
-  "circles",
+  "bounce",
   {
-   "n": 3,
-   "r": [
-    0.2,
-    0.3
-   ],
-   "k": 2,
-   "ci": 1,
-   "a": 1
+   "c": [
+    2,
+    0,
+    1
+   ]
   },
   "bold",
   "bottom",
@@ -2757,20 +2757,16 @@
   "back"
  ],
  "anime-limited": [
-  "stripes",
+  "speed",
   {
-   "angle": 0,
-   "widths": [
-    4,
-    34,
-    3,
-    34
-   ],
-   "gap": 1,
-   "a": 0.9
+   "c": [
+    2,
+    0,
+    1
+   ]
   },
   "bold",
-  "right",
+  "bottom",
   3,
   400,
   "snap"
@@ -3113,22 +3109,16 @@
   "inout"
  ],
  "smear-frame-action": [
-  "stripes",
+  "smear",
   {
-   "angle": 90,
-   "widths": [
-    10,
-    30,
-    10,
-    30,
-    4,
-    30
-   ],
-   "gap": 1,
-   "a": 1
+   "c": [
+    0,
+    2,
+    3
+   ]
   },
   "bold caps",
-  "left",
+  "bottom",
   1,
   300,
   "lin"

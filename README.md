@@ -11,7 +11,7 @@
 | Hướng | Ý tưởng | Mẫu 3D |
 |---|---|---|
 | Tả thực | Đèn dã ngoại có lồng bảo vệ, chân nặng và núm điều khiển nổi | [realistic.glb](skills/motion-atelier/assets/props/realistic.glb) |
-| Giả tưởng | Một viên ngọc treo giữa hai cánh đồng, ánh sáng tập trung vào lõi | [fantasy.glb](skills/motion-atelier/assets/props/fantasy.glb) |
+| Giả tưởng | Một viên ngọc treo giữa hai cánh bằng đồng, ánh sáng tập trung vào lõi | [fantasy.glb](skills/motion-atelier/assets/props/fantasy.glb) |
 | Hài hước | Chú vịt buồn ngủ đội chụp đèn quá nhỏ, dây giật như một chiếc khuyên tai | [comedy.glb](skills/motion-atelier/assets/props/comedy.glb) |
 | Hoạt hình | Mũ nấm đỏ và khuôn mặt gói trong ba khối lớn | [cartoon.glb](skills/motion-atelier/assets/props/cartoon.glb) |
 

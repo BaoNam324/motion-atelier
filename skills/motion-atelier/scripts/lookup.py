@@ -20,9 +20,10 @@ def load(scope):
     if scope != "game":
         with gzip.open(ASSETS / "catalog.jsonl.gz", "rt", encoding="utf8") as source:
             for line in source:
-                typ = "ui" if line.startswith('{"id": "UI26-') else "mx"
+                row = json.loads(line)
+                typ = "ui" if row["id"].startswith("UI26-") else "mx"
                 if scope in ("all", typ):
-                    yield typ, json.loads(line)
+                    yield typ, row
     if scope in ("game", "all"):
         for row in json.loads((ASSETS / "game.json").read_text(encoding="utf8")):
             yield "game", row

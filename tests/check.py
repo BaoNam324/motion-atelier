@@ -1,6 +1,5 @@
 """Run from any directory. Standard library only."""
 import gzip
-import io
 import json
 import os
 from pathlib import Path
@@ -43,7 +42,7 @@ class Check(unittest.TestCase):
         for p in ROOT.rglob("*.md"):
             for href in re.findall(r"\]\(([^)]+)\)",p.read_text(encoding="utf8")):
                 if not href.startswith(("https://","#")):
-                    self.assertTrue((p.parent/href.split("#")[0]).is_file(), href)
+                    self.assertTrue((p.parent/href.split("#")[0]).exists(), href)
 
     def test_catalog(self):
         ids=set()

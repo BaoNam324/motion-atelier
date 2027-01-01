@@ -1,0 +1,1189 @@
+[
+  {
+    "id": "full-animation",
+    "name": "Full animation",
+    "label_vi": "Hoạt hình toàn phần · 12 nguyên lý",
+    "aliases": [
+      "12 principles",
+      "twelve principles",
+      "Disney animation",
+      "full animation",
+      "hoạt hình",
+      "12 nguyên lý",
+      "chuyển động tự nhiên"
+    ],
+    "family": "animation",
+    "media": [
+      "motion",
+      "video",
+      "game",
+      "graphic",
+      "ui"
+    ],
+    "origin": "The Disney studio's practice of the 1930s, codified by Frank Thomas and Ollie Johnston as the twelve principles (The Illusion of Life, 1981).",
+    "idea": "Nothing moves without a reason in the body and the story: every action is anticipated, travels on an arc, overlaps and settles, so it feels alive.",
+    "signatures": [
+      "Anticipation before the main action, and slow-in, slow-out through the key poses",
+      "Arcs instead of straight lines, with overlapping action and follow-through",
+      "Squash and stretch that keeps the volume",
+      "Poses that read in silhouette; timing decided pose to pose, then refined"
+    ],
+    "avoid": [
+      "Even spacing between poses: constant speed reads as mechanical",
+      "Everything moving at once; a pose needs a still anchor",
+      "Squash and stretch that changes volume or breaks the rig"
+    ],
+    "axes": {
+      "shape": "Forms built for deformation: rounded masses with clear joints and a silhouette that survives the extremes of each pose.",
+      "finish": "Secondary to the principle; keep materials simple until the timing works.",
+      "palette": [
+        "#2B2B2B",
+        "#E8A33D",
+        "#F2E6D0",
+        "#3E8E7E"
+      ],
+      "type": "Hand-lettered or rounded display; titles held still while the action moves.",
+      "layout": "Staged so one action dominates the frame; the camera supports and never distracts.",
+      "motion": "Pose to pose: keys on the beats, slow in and out between them (ease-in-out, 350–800 ms by size), overlap 40–120 ms, follow-through 2–4 frames at 24 fps.",
+      "ui": "Only for delight: a mascot or an empty state may follow these rules; controls stay predictable and under 300 ms."
+    },
+    "mood": [
+      "alive",
+      "expressive",
+      "warm"
+    ],
+    "pairs": [
+      "squash-stretch-cartoon",
+      "cartoon"
+    ],
+    "make": [
+      "Web Animations API or Lottie: keyframes on the beat with cubic-bezier(0.45, 0, 0.55, 1) for slow-in-out; composite: replace; offsets for overlap."
+    ]
+  },
+  {
+    "id": "squash-stretch-cartoon",
+    "name": "Squash and stretch cartoon",
+    "label_vi": "Hoạt hình nén giãn · Warner Bros.",
+    "aliases": [
+      "Tex Avery",
+      "Looney Tunes",
+      "rubber hose",
+      "cartoon exaggeration",
+      "nén giãn",
+      "hoạt hình vui nhộn"
+    ],
+    "family": "animation",
+    "media": [
+      "motion",
+      "game",
+      "graphic",
+      "3d"
+    ],
+    "origin": "The exaggerated Warner Bros. and MGM cartoons of the 1940s–50s (Tex Avery, Chuck Jones): fast, bouncy and willing to break anatomy for a gag.",
+    "idea": "Exaggerate one property at a time (squash, stretch, speed) to the edge of believability, and keep the volume so the eye accepts it.",
+    "signatures": [
+      "Squash on impact, stretch in flight, volume constant",
+      "Anticipation far from the action, then a smear to the pose",
+      "Hold on the extreme for a beat before settling",
+      "Bounces that decay 30–50% per hit"
+    ],
+    "avoid": [
+      "Wobble with no impact: squash needs a reason (hit, jump, land)",
+      "Several bounces of equal height; real bounces decay",
+      "Squash and stretch on UI the user is reading or trying to click"
+    ],
+    "axes": {
+      "shape": "Simple rounded masses with limbs as tapered tubes; the extremes are poses, not broken rigs.",
+      "finish": "Flat colour with two-step shadows; nothing realistic that would fight the deformation.",
+      "palette": [
+        "#FF6A1F",
+        "#FFD52E",
+        "#2B3A8F",
+        "#F6F1E7"
+      ],
+      "type": "Heavy rounded faces with thick outlines; titles bounce once, then hold.",
+      "layout": "Action in the central two-thirds; empty space where the extreme pose will land.",
+      "motion": "Overshoot with cubic-bezier(0.34, 1.56, 0.64, 1) or a spring (stiffness 260, damping 12); impacts under 120 ms; settles in 2–3 bounces.",
+      "ui": "A button may compress to 0.96 on press and spring back once; never stretch text or hit areas."
+    },
+    "mood": [
+      "bouncy",
+      "loud",
+      "funny"
+    ],
+    "pairs": [
+      "comedy",
+      "full-animation"
+    ],
+    "make": [
+      "CSS transform scale with transform-origin at the contact point; Web Animations API with a spring curve for the bounce; separate scale x/y so the area stays constant."
+    ]
+  },
+  {
+    "id": "anime-limited",
+    "name": "Anime (limited animation)",
+    "label_vi": "Anime · hoạt hình giới hạn",
+    "aliases": [
+      "limited animation",
+      "anime style",
+      "Japanese animation",
+      "on threes",
+      "anime",
+      "hoạt hình Nhật"
+    ],
+    "family": "animation",
+    "media": [
+      "motion",
+      "video",
+      "game",
+      "graphic"
+    ],
+    "origin": "Japanese TV animation from the 1960s: Osamu Tezuka's limited approach (fewer drawings, held poses, 8 fps) turned a budget into a style.",
+    "idea": "Hold still for a long time so a few fast drawings hit hard: emotion and impact come from stillness, smears and the cut.",
+    "signatures": [
+      "Long holds animated on threes (8 fps), with only the mouth and hair moving",
+      "Smears and multiples in fast moves instead of in-betweens",
+      "Speed lines and impact frames (black, white or inverted) on hits",
+      "Cuts where Western animation would move the camera"
+    ],
+    "avoid": [
+      "Smooth 24 fps everywhere: the stillness is the style",
+      "Impact frames on small moves; they lose meaning",
+      "Looping background motion that competes with the held pose"
+    ],
+    "axes": {
+      "shape": "Clean line, flat cel colour, shapes simplified for few drawings; hair and cloth as separately moving pieces.",
+      "finish": "Flat cel colour with one hard shadow step; painted backgrounds more detailed than the characters.",
+      "palette": [
+        "#F2A45C",
+        "#3B6FB5",
+        "#F4EBD8",
+        "#1F2A44"
+      ],
+      "type": "Condensed gothic for titles; subtitles held still, two lines at most.",
+      "layout": "Close-ups and graphic compositions; negative space around the held pose for speed lines.",
+      "motion": "Animated on threes (8 fps, 125 ms per drawing); holds 0.5–3 s; fast moves in 3–4 frames; smears on frames 2–3; cuts on impact.",
+      "ui": "Transitions between screens may cut hard on the beat; the interface itself stays smooth so it stays usable."
+    },
+    "mood": [
+      "graphic",
+      "intense",
+      "stylized"
+    ],
+    "pairs": [
+      "smear-frame-action",
+      "manga"
+    ],
+    "make": [
+      "CSS steps(8) or steps(1) timing on sprite sheets; smears as a 2-frame scale-x stretch; impact frames as a 1-frame inverted overlay."
+    ]
+  },
+  {
+    "id": "cutout-motion",
+    "name": "Cut-out animation",
+    "label_vi": "Hoạt hình cắt dán",
+    "aliases": [
+      "paper cutout",
+      "cut-out animation",
+      "Monty Python animation",
+      "South Park style",
+      "cắt dán",
+      "giấy"
+    ],
+    "family": "animation",
+    "media": [
+      "motion",
+      "video",
+      "graphic",
+      "ui"
+    ],
+    "origin": "Flat puppet animation with a long folk history; Terry Gilliam's Monty Python titles (1969) made it a graphic language and South Park (1997) a series style.",
+    "idea": "Flat pieces pivot at joints: the joints show, the seams stay visible, and the charm is in the paper, not in smoothness.",
+    "signatures": [
+      "Flat layers with visible edges, grain or fibre",
+      "Rotation around hard joints; limbs do not bend",
+      "A slight shadow under each piece for depth",
+      "Stiff timing that never hides the mechanism"
+    ],
+    "avoid": [
+      "Smooth bending and 3D shading: that is not paper",
+      "Motion blur and gradients that erase the edges",
+      "Missing contact shadows, which make pieces float"
+    ],
+    "axes": {
+      "shape": "Pieces with clean cut contours and a tab at each joint; proportions exaggerated.",
+      "finish": "Paper or card texture, printed colour, a 1–2 px soft drop shadow per piece.",
+      "palette": [
+        "#F6EFE3",
+        "#D9462B",
+        "#2C6E8F",
+        "#E9B94A"
+      ],
+      "type": "Hand-lettered or typewriter cut-outs; words treated as paper pieces.",
+      "layout": "Layered planes with gaps; pieces enter and leave through the edges of the frame.",
+      "motion": "Pivots and slides, linear or ease-out 150–400 ms, stepped on twos (12 fps) when possible; never tween a bend.",
+      "ui": "Cards and tooltips may slide in as flat pieces with a hard shadow; buttons rotate slightly on press."
+    },
+    "mood": [
+      "witty",
+      "tactile",
+      "naive"
+    ],
+    "pairs": [
+      "paper-cutout",
+      "stop-motion-look"
+    ],
+    "make": [
+      "CSS transforms with transform-origin at each joint; a 1 px noise overlay; drop-shadow(2px 3px 0 rgba(0,0,0,.25)) on layers; steps(2) for a stepped feel."
+    ]
+  },
+  {
+    "id": "kinetic-typography",
+    "name": "Kinetic typography",
+    "label_vi": "Chữ chuyển động · kinetic typography",
+    "aliases": [
+      "moving type",
+      "type in motion",
+      "kinetic type",
+      "animated lettering",
+      "chữ chuyển động",
+      "typography động"
+    ],
+    "family": "animation",
+    "media": [
+      "motion",
+      "video",
+      "graphic",
+      "type",
+      "ui"
+    ],
+    "origin": "Saul Bass's titles (The Man with the Golden Arm, 1955) and Norman McLaren's Dots (1940) made letters moving shapes; music videos and title design since.",
+    "idea": "Letters are the actors: words arrive, split, collide and leave on the rhythm of speech or music, and the motion carries the meaning.",
+    "signatures": [
+      "Word or line-level reveals on the beat, not character by character",
+      "Scale and position carry emphasis; type is readable the moment it stops",
+      "Mask and wipe transitions that follow the reading direction",
+      "One typeface, two weights at most"
+    ],
+    "avoid": [
+      "Letter-by-letter pops everywhere; they slow reading and look childish",
+      "Type still moving while the viewer reads",
+      "Effects (glow, 3D extrusion) that do not serve the word"
+    ],
+    "axes": {
+      "shape": "Letterforms treated as shapes; counters and stems are the geometry of the piece.",
+      "finish": "Flat colour on a flat ground; a single contrast pair.",
+      "palette": [
+        "#F4F1E8",
+        "#1C1C1C",
+        "#E8432F",
+        "#F2B84B"
+      ],
+      "type": "One strong voice (grotesque, didone or slab), two weights; under 35 characters on a moving line.",
+      "layout": "Flush-left grids broken by one diagonal; line breaks chosen for rhythm.",
+      "motion": "Lines ease out in 250–450 ms with 80–120 ms stagger; masks slide along the reading direction; holds as long as reading takes (about 3 words per second).",
+      "ui": "Headline reveals on scroll are the only acceptable use in an interface; body text never animates."
+    },
+    "mood": [
+      "rhythmic",
+      "confident",
+      "graphic"
+    ],
+    "pairs": [
+      "title-sequence",
+      "swiss-grid-motion"
+    ],
+    "make": [
+      "CSS clip-path inset() or overflow-hidden wrappers for mask reveals; a beat map from the audio BPM in JavaScript drives the delays."
+    ]
+  },
+  {
+    "id": "title-sequence",
+    "name": "Title sequence",
+    "label_vi": "Phần tiêu đề · title sequence",
+    "aliases": [
+      "main titles",
+      "opening credits",
+      "film titles",
+      "title design",
+      "tiêu đề phim",
+      "opening"
+    ],
+    "family": "animation",
+    "media": [
+      "motion",
+      "video",
+      "graphic",
+      "type"
+    ],
+    "origin": "Saul Bass's titles for Otto Preminger and Alfred Hitchcock from 1955; Kyle Cooper's Se7en (1995) brought the scratched, typographic version.",
+    "idea": "Set the film's contract before it starts: one image system and one typographic voice that tell the genre, the era and the mood without a word of plot.",
+    "signatures": [
+      "One graphic system (a colour, a texture, a move) sustained for the whole sequence",
+      "Names legible for a fixed, generous time (about 2 s each)",
+      "Transitions that come from the content: the wipe is a window, the split a curtain",
+      "Ends on the title, held long enough to be read"
+    ],
+    "avoid": [
+      "A demo reel of effects unrelated to the film",
+      "Names too small or too brief",
+      "Type over busy footage with no scrim"
+    ],
+    "axes": {
+      "shape": "Simple graphic forms that stand for the film's world.",
+      "finish": "Print, scratched film, paper or screen: one material for the whole piece.",
+      "palette": [
+        "#111111",
+        "#E8E2D6",
+        "#C8362B",
+        "#2F4B7C"
+      ],
+      "type": "A voice that dates the film (condensed grotesque, didone, typewriter); caps for names.",
+      "layout": "Centred or asymmetric by design; one name at a time; the title as the largest thing.",
+      "motion": "Slow and deliberate: 800–2000 ms moves with ease-in-out, hard cuts on beats, a 2–3 s hold per name.",
+      "ui": "Applies to splash screens and onboarding intros only; always skippable."
+    },
+    "mood": [
+      "cinematic",
+      "formal",
+      "anticipating"
+    ],
+    "pairs": [
+      "kinetic-typography",
+      "noir"
+    ],
+    "make": [
+      "Remotion or CSS keyframes; type set in the chosen style's voice; the audio waveform to find beats; a contact sheet every 10 frames to check."
+    ]
+  },
+  {
+    "id": "data-story-motion",
+    "name": "Data storytelling",
+    "label_vi": "Kể chuyện bằng dữ liệu",
+    "aliases": [
+      "data viz animation",
+      "animated chart",
+      "data story",
+      "scrollytelling",
+      "biểu đồ chuyển động",
+      "kể chuyện dữ liệu"
+    ],
+    "family": "animation",
+    "media": [
+      "motion",
+      "graphic",
+      "ui",
+      "video"
+    ],
+    "origin": "Journalism and explanatory graphics: from Hans Rosling's animated Gapminder presentations in 2006 to newsroom scrollytelling in the 2010s.",
+    "idea": "Build the chart in front of the viewer in the order of the argument: each step adds one thing and says one sentence, and the numbers never lie.",
+    "signatures": [
+      "One change per step: an axis, a series, a highlight",
+      "Values ease to their exact number, then hold to be read",
+      "Direct labels instead of a legend where lines can be named",
+      "Annotation carried by a line, not by decoration"
+    ],
+    "avoid": [
+      "All series racing up at once",
+      "Overshoot or bounce on quantities; numbers settle exactly",
+      "Moving a chart that the viewer is reading"
+    ],
+    "axes": {
+      "shape": "Geometric marks (bars, lines, dots) in one consistent family.",
+      "finish": "Flat ink on a plain ground; one accent per step.",
+      "palette": [
+        "#FAFAF7",
+        "#1F2A37",
+        "#E4572E",
+        "#2A9D8F"
+      ],
+      "type": "Neutral sans with tabular figures; the callout in the accent.",
+      "layout": "The chart takes two-thirds; the sentence of the step sits above it, left aligned.",
+      "motion": "Axes fade in 200 ms; bars grow 600–900 ms ease-out; lines draw 1–1.5 s; numbers count 0.8–1.2 s; hold at least 0.5 s before the next step.",
+      "ui": "Scrollytelling: step changes in 400–500 ms, interruptible; reduced motion jumps to the final states."
+    },
+    "mood": [
+      "clear",
+      "credible",
+      "step by step"
+    ],
+    "pairs": [
+      "swiss-style",
+      "minimal"
+    ],
+    "make": [
+      "D3 transitions on SVG attributes; a tween on the displayed value for count-ups; prefers-reduced-motion skips to the end states."
+    ]
+  },
+  {
+    "id": "morph-liquid",
+    "name": "Morph and liquid motion",
+    "label_vi": "Biến dạng lỏng · morph",
+    "aliases": [
+      "shape morph",
+      "liquid animation",
+      "gooey",
+      "blob morph",
+      "metaball",
+      "biến dạng",
+      "morph"
+    ],
+    "family": "animation",
+    "media": [
+      "motion",
+      "ui",
+      "graphic",
+      "video"
+    ],
+    "origin": "Shape interpolation in motion graphics since the 1990s; the gooey, metaball version spread through interface design and loading animations in the 2010s.",
+    "idea": "One shape becomes another without a cut: mass flows, surfaces merge and separate like a liquid, so the continuity itself carries the meaning.",
+    "signatures": [
+      "Contour-to-contour morphs with matched vertex counts",
+      "Gooey effect from blur and threshold: shapes fuse as they near",
+      "Volume roughly conserved; nothing pops in or out",
+      "Slow surface tension, fast separation"
+    ],
+    "avoid": [
+      "Morphs between unrelated things (a circle into text) that read as glitches",
+      "Liquid everywhere: it is a transition, not a texture",
+      "Gooey filters on text"
+    ],
+    "axes": {
+      "shape": "Rounded, vertex-matched silhouettes with few points.",
+      "finish": "Flat or glossy single colour; no texture that would fight the contour.",
+      "palette": [
+        "#F5F1EA",
+        "#1B1B1F",
+        "#3B82F6",
+        "#F26B5E"
+      ],
+      "type": "Quiet sans; words change only after the shape has settled.",
+      "layout": "One shape at a time, centred with air around it.",
+      "motion": "300–600 ms with ease-in-out; gooey threshold set by blur radius; springs with high damping for the surface.",
+      "ui": "Between states of one control (play to pause, a card expanding); never between unrelated screens."
+    },
+    "mood": [
+      "fluid",
+      "continuous",
+      "satisfying"
+    ],
+    "pairs": [
+      "spring-microinteraction",
+      "minimal"
+    ],
+    "make": [
+      "SVG filter with feGaussianBlur and a feColorMatrix contrast step for goo; flubber or d3-interpolate-path for contour matching; clip-path polygons for simple morphs."
+    ]
+  },
+  {
+    "id": "spring-microinteraction",
+    "name": "Spring micro-interaction",
+    "label_vi": "Tương tác lò xo · vi tương tác",
+    "aliases": [
+      "spring animation",
+      "haptic UI",
+      "material motion",
+      "iOS spring",
+      "lò xo",
+      "vi tương tác",
+      "micro-interaction"
+    ],
+    "family": "animation",
+    "media": [
+      "ui",
+      "motion",
+      "game"
+    ],
+    "origin": "Physically based springs entered interfaces with iOS 7 and Material Design in the 2010s and became the default vocabulary of Material 3 Expressive and Apple platforms.",
+    "idea": "Controls respond like objects with mass: interruptible, velocity-aware springs that start from where the finger left them.",
+    "signatures": [
+      "Springs defined by stiffness, damping and mass, not durations",
+      "Interruptible: retarget from the current position and velocity",
+      "Slight overshoot only for playful brands; near-critical damping otherwise",
+      "A haptic tick on discrete changes"
+    ],
+    "avoid": [
+      "Bouncy overshoot on every button",
+      "Restarting a transition from zero when interrupted",
+      "Springs slower than about 400 ms on a control the user is waiting for"
+    ],
+    "axes": {
+      "shape": "Controls with a visible affordance to deform (a thumb, a knob, a card).",
+      "finish": "System materials; nothing to animate but state.",
+      "palette": [
+        "#F4F4F4",
+        "#1C1C1E",
+        "#3E8EF0",
+        "#F2A33A"
+      ],
+      "type": "System faces; labels never spring.",
+      "layout": "The control sits where the thumb or cursor is, with room to grow.",
+      "motion": "Snappy spring: stiffness 300, damping 30, mass 1 (about 300 ms); gentle: 200, 24; playful: 180, 12 with overshoot under 10%. Transitions under 400 ms.",
+      "ui": "This is the interface motion language itself: press, toggle, drag release; reduced motion gets a 120 ms crossfade."
+    },
+    "mood": [
+      "responsive",
+      "tactile",
+      "light"
+    ],
+    "pairs": [
+      "material-3-expressive",
+      "apple-hig"
+    ],
+    "make": [
+      "CSS linear() easing function sampled from a spring; Web Animations API springs; Framer Motion spring props in React."
+    ]
+  },
+  {
+    "id": "parallax-multilayer",
+    "name": "Parallax and multiplane",
+    "label_vi": "Parallax · nhiều lớp",
+    "aliases": [
+      "multiplane",
+      "2.5D",
+      "parallax scroll",
+      "depth layers",
+      "parallax",
+      "đa tầng",
+      "2.5d"
+    ],
+    "family": "animation",
+    "media": [
+      "motion",
+      "ui",
+      "video",
+      "game",
+      "graphic"
+    ],
+    "origin": "Disney's multiplane camera gave cartoons real depth from 1937; 2.5D parallax became a web and title-sequence staple in the 2010s.",
+    "idea": "Separate the scene into depth layers that move at different speeds so a flat image gains space; the camera, not the objects, travels.",
+    "signatures": [
+      "Three to five layers with clear value separation (foreground, middle, background)",
+      "Travel scaled by depth: foreground farthest, background least",
+      "Soft blur on the far layers to sell distance",
+      "One light direction shared by all layers"
+    ],
+    "avoid": [
+      "Parallax on text and controls; only the scene should move",
+      "Too many layers or extreme speed differences; it reads as sliding cardboard",
+      "Motion sickness: keep displacement under 20% of the viewport"
+    ],
+    "axes": {
+      "shape": "Each layer designed as a complete silhouette so holes never show.",
+      "finish": "Atmospheric perspective: background lower in contrast and cooler, foreground darker.",
+      "palette": [
+        "#1B2A3A",
+        "#3E6B7C",
+        "#D9A45B",
+        "#F2E8D0"
+      ],
+      "type": "Titles on the slowest layer, or fixed.",
+      "layout": "Layers overlap with intentional occlusion; the subject stays in the middle layer.",
+      "motion": "Scroll-linked: translateY by depth (0.3× to 2×) with 60–120 ms of smoothing; 300–600 ms for hover depth.",
+      "ui": "Hero scenes only; text, buttons and navigation stay on a fixed layer."
+    },
+    "mood": [
+      "spacious",
+      "cinematic",
+      "immersive"
+    ],
+    "pairs": [
+      "pastoral-fantasy",
+      "retro-anime-painted"
+    ],
+    "make": [
+      "CSS translate3d with will-change; scroll progress drives per-layer offsets; a low-pass filter (lerp) on the scroll value."
+    ]
+  },
+  {
+    "id": "rotoscope",
+    "name": "Rotoscope",
+    "label_vi": "Rotoscope · vẽ lại phim quay",
+    "aliases": [
+      "roto",
+      "rotoscoping",
+      "traced video",
+      "2D motion capture",
+      "vẽ theo phim",
+      "quay lại"
+    ],
+    "family": "animation",
+    "media": [
+      "motion",
+      "video",
+      "graphic",
+      "3d"
+    ],
+    "origin": "Max Fleischer patented the rotoscope in 1915 to trace live-action footage; A Scanner Darkly (2006) made digital rotoscoping a feature-film look.",
+    "idea": "Trace reality and then simplify it: real weight and timing kept, the line and the colour made graphic.",
+    "signatures": [
+      "Natural weight and timing from live footage",
+      "Stylised line work over realistic movement (boiling lines, flat colour)",
+      "Subtle unreal touches: drifting contours, drawn shadows",
+      "No camera moves that live footage could not make"
+    ],
+    "avoid": [
+      "Over-smoothed, cleaned frames: the boil and roughness are the look",
+      "Tracing without interpretation, which looks like bad motion capture",
+      "Wobble so strong that it reads as a mistake"
+    ],
+    "axes": {
+      "shape": "Human and animal forms with real proportion; the contour simplified to one line weight.",
+      "finish": "Flat colour blocks with edges that boil on a 2–3 frame cycle.",
+      "palette": [
+        "#2B2433",
+        "#C46A4A",
+        "#7AAE6A",
+        "#E8DFC8"
+      ],
+      "type": "Handwritten or typewriter; narration carries the voice.",
+      "layout": "Documentary framing with the subject dominant; backgrounds as flat tone planes.",
+      "motion": "Shot on video at 24 fps, then drawn on twos; holds where the actor held; cuts on live-action beats.",
+      "ui": "Not for controls; an intro or an explainer may use it for a human gesture."
+    },
+    "mood": [
+      "uncanny",
+      "grounded",
+      "psychological"
+    ],
+    "pairs": [
+      "anime-limited",
+      "ink"
+    ],
+    "make": [
+      "Shoot reference footage; trace in Blender Grease Pencil or OpenToonz; add a 2–3 frame line boil; flat colour fills per region."
+    ]
+  },
+  {
+    "id": "stop-motion-look",
+    "name": "Stop-motion look",
+    "label_vi": "Stop-motion · đất nặn",
+    "aliases": [
+      "claymation",
+      "clay animation",
+      "stop motion",
+      "on twos",
+      "Wallace and Gromit",
+      "đất nặn",
+      "stop-motion"
+    ],
+    "family": "animation",
+    "media": [
+      "motion",
+      "video",
+      "game",
+      "3d"
+    ],
+    "origin": "Clay and puppet animation: from Ladislas Starewich's puppets (1910s–20s) to Aardman's Wallace & Gromit (1989) and Laika's printed faces (Coraline, 2009).",
+    "idea": "A world made by hand and photographed one frame at a time: fingerprints, seams and the step of 12 fps are the proof of its making.",
+    "signatures": [
+      "Animation on twos (12 fps), visibly stepped",
+      "Fingerprints, seams and slightly uneven surfaces",
+      "Real materials: clay, wool, card, wire armatures",
+      "Practical light with small, real shadows"
+    ],
+    "avoid": [
+      "Smooth 60 fps; the stepping is the style",
+      "Perfect CG surfaces labelled stop-motion",
+      "Depth of field and bloom everywhere"
+    ],
+    "axes": {
+      "shape": "Chunky proportions, big hands and feet, simple jointed limbs.",
+      "finish": "Matte clay, felt, card; a little unevenness everywhere; no specular gloss.",
+      "palette": [
+        "#D9534F",
+        "#F2C14E",
+        "#5B8C5A",
+        "#F6EFE3"
+      ],
+      "type": "Hand-painted signs and letters on a slightly crooked baseline.",
+      "layout": "Sets built small: one table, one backdrop, props at their scale.",
+      "motion": "12 fps steps (steps(2) from 24), ease in and out per move, 2–4 frame anticipation; camera moves in small increments.",
+      "ui": "The interface takes the step and the matte finish (stepped toggles, paper switches), never the frame rate of the whole screen."
+    },
+    "mood": [
+      "handmade",
+      "warm",
+      "charming"
+    ],
+    "pairs": [
+      "clay-render",
+      "cozy"
+    ],
+    "make": [
+      "CSS steps(12) timing; a paper or felt texture at low contrast; hand-drawn fonts; camera moves at 12 fps in Remotion."
+    ]
+  },
+  {
+    "id": "pixel-sprite-animation",
+    "name": "Pixel sprite animation",
+    "label_vi": "Sprite pixel",
+    "aliases": [
+      "sprite sheet",
+      "sprite animation",
+      "8-bit animation",
+      "pixel animation",
+      "sprite",
+      "animation pixel"
+    ],
+    "family": "animation",
+    "media": [
+      "motion",
+      "game",
+      "graphic",
+      "ui"
+    ],
+    "origin": "Video-game sprite animation of the 1980s–90s: few frames on a fixed canvas, designed to loop on hardware that could not interpolate.",
+    "idea": "A few well-chosen frames on a fixed grid: the pose tells the action, the loop is seamless, and nothing moves below the pixel.",
+    "signatures": [
+      "Small frame counts: 2–6 for a loop, 8–16 for a one-shot",
+      "A fixed canvas per frame with the pivot on the same pixel",
+      "Whole-pixel translation; no sub-pixel motion",
+      "Clean loops: the last frame flows into the first"
+    ],
+    "avoid": [
+      "Sub-pixel movement and motion blur",
+      "The same bob for every character",
+      "Too many frames that lose the graphic punch"
+    ],
+    "axes": {
+      "shape": "Silhouettes designed to read at 1×; exaggerated key poses.",
+      "finish": "Limited palette (4–12 colours), 3 values per material, hard edges.",
+      "palette": [
+        "#1A1C2C",
+        "#B13E53",
+        "#EF7D57",
+        "#F4E4C1"
+      ],
+      "type": "A pixel font on the same grid; uppercase at small sizes for clarity.",
+      "layout": "Canvas of 16–48 px; the anchor pixel fixed; margins for the extreme pose.",
+      "motion": "8–12 fps; 2–4 frame anticipation; 1-frame smears as a stretched sprite; squash on impact by 1 pixel of the sprite box.",
+      "ui": "Pixel UI: cursor and focus states drawn as frames; hover in 2 frames; text in a crisp system face."
+    },
+    "mood": [
+      "retro",
+      "crisp",
+      "punchy"
+    ],
+    "pairs": [
+      "pixel",
+      "pixel-3d-hd2d"
+    ],
+    "make": [
+      "CSS image-rendering: pixelated; steps() timing; sprite sheet moved with background-position; crisp-edges as fallback."
+    ]
+  },
+  {
+    "id": "brutalist-motion",
+    "name": "Brutalist motion",
+    "label_vi": "Chuyển động thô sơ · brutalist",
+    "aliases": [
+      "harsh transitions",
+      "abrupt motion",
+      "anti-design motion",
+      "brutalist",
+      "thô sơ",
+      "cứng"
+    ],
+    "family": "animation",
+    "media": [
+      "motion",
+      "ui",
+      "graphic",
+      "video"
+    ],
+    "origin": "The motion counterpart to web brutalism of the mid-2010s: anti-design sites and experimental type let transitions be blunt, visible and mechanical.",
+    "idea": "Show the mechanism: hard cuts, visible jumps and unstyled states. Polish is withheld on purpose, and the honesty is the point.",
+    "signatures": [
+      "Hard cuts and instant state changes; no fades",
+      "Rectangular loading bars, visible scrolling, exposed structure",
+      "Type that snaps between sizes",
+      "High contrast, few colours"
+    ],
+    "avoid": [
+      "Brutalism as neglect: broken focus states and unreadable contrast are defects, not style",
+      "Adding easing because it feels unfinished",
+      "Borrowing it for a product whose users need calm"
+    ],
+    "axes": {
+      "shape": "Rectangles, rules and raw system controls.",
+      "finish": "No shadows, no gradients; 1–2 px borders.",
+      "palette": [
+        "#F2F2F2",
+        "#000000",
+        "#FF3B1F",
+        "#1D2DDB"
+      ],
+      "type": "System or condensed grotesque; raw links with underline; caps for labels.",
+      "layout": "Left aligned, dense, visible grid; small margins by choice.",
+      "motion": "0 ms or steps(1); scroll jumps; marquees linear; optional 80–120 ms blink (one frame off).",
+      "ui": "Keyboard focus must still be obvious; reduced motion is satisfied by default because nothing moves."
+    },
+    "mood": [
+      "blunt",
+      "raw",
+      "loud"
+    ],
+    "pairs": [
+      "web-brutalism",
+      "anti-design-web"
+    ],
+    "make": [
+      "CSS transition: none; scroll-behavior: auto; animation-timing-function: steps(1, end); visible scrollbars."
+    ]
+  },
+  {
+    "id": "swiss-grid-motion",
+    "name": "Swiss grid motion",
+    "label_vi": "Chuyển động theo lưới · Thụy Sĩ",
+    "aliases": [
+      "grid based motion",
+      "typographic grid motion",
+      "Swiss motion",
+      "editorial motion",
+      "lưới",
+      "chuyển động Thụy Sĩ"
+    ],
+    "family": "animation",
+    "media": [
+      "motion",
+      "ui",
+      "graphic",
+      "type"
+    ],
+    "origin": "International Typographic Style translated to the screen: the grid and type rules of Swiss designers, animated by editorial and web designers from the 2000s.",
+    "idea": "The grid moves: content lands on columns and baselines, reveals are masks that respect the grid, and nothing drifts.",
+    "signatures": [
+      "Elements align to a visible or implied column grid at rest",
+      "Mask reveals along an axis; no overshoot",
+      "Type sizes snap between scale steps",
+      "Generous white space as a timed element"
+    ],
+    "avoid": [
+      "Free-floating or rotated elements",
+      "Bouncy springs",
+      "Animating position where a mask would do"
+    ],
+    "axes": {
+      "shape": "Rectangles, rules, circles; geometry subordinate to the grid.",
+      "finish": "Flat ink on paper white; no texture.",
+      "palette": [
+        "#F4F4F2",
+        "#111111",
+        "#E8342A",
+        "#1D4ED8"
+      ],
+      "type": "A grotesque in a strict scale (12, 24, 48); flush left, ragged right.",
+      "layout": "12 columns, 8 px baseline, asymmetric placement.",
+      "motion": "Masks 300–600 ms with cubic-bezier(0.22, 1, 0.36, 1); stagger by column 60–80 ms; mask wipes instead of crossfades.",
+      "ui": "List and table reveals, dashboard modules that assemble on load and then stay still."
+    },
+    "mood": [
+      "ordered",
+      "precise",
+      "modern"
+    ],
+    "pairs": [
+      "swiss-style",
+      "kinetic-typography"
+    ],
+    "make": [
+      "CSS grid with a clip-path inset animation per element; IntersectionObserver to trigger on view; transforms on one axis only."
+    ]
+  },
+  {
+    "id": "glitch-transition",
+    "name": "Glitch transition",
+    "label_vi": "Chuyển cảnh glitch",
+    "aliases": [
+      "datamosh",
+      "glitch effect",
+      "digital distortion",
+      "pixel sorting",
+      "glitch",
+      "nhiễu kỹ thuật số"
+    ],
+    "family": "animation",
+    "media": [
+      "motion",
+      "video",
+      "graphic",
+      "ui"
+    ],
+    "origin": "Compression artefacts became aesthetics in 2000s video art and VJ culture; datamoshing reached a wide audience with Kanye West's 'Welcome to Heartbreak' video (2009).",
+    "idea": "Break the image on purpose, once: a frame tears, blocks shift, colour channels split, and the cut hides inside the break.",
+    "signatures": [
+      "Channel split (RGB offset) and displaced blocks for 2–4 frames",
+      "Scanline tearing that follows the direction of the cut",
+      "Calm before and calm after, so the break reads as an event",
+      "Used at a single moment, never looping"
+    ],
+    "avoid": [
+      "Glitch on every transition; it becomes noise",
+      "Flashing that exceeds three flashes per second",
+      "Glitch on text the user must read"
+    ],
+    "axes": {
+      "shape": "Rectangular slices and displaced blocks of the existing image.",
+      "finish": "Noise, scanlines, compression blocks; colours pushed to the palette's extremes.",
+      "palette": [
+        "#0A0A0A",
+        "#F2F2F2",
+        "#FF2D95",
+        "#00E5FF"
+      ],
+      "type": "System mono or the scene's type, briefly corrupted and restored.",
+      "layout": "Keep the subject's position through the transition so the eye keeps its anchor.",
+      "motion": "Bursts of 1–4 frames at 24 fps (under 170 ms), linear, never eased; the cut lands on frame 2.",
+      "ui": "Only in media players and games; reduced motion gets a hard cut instead; under three flashes per second."
+    },
+    "mood": [
+      "aggressive",
+      "digital",
+      "disruptive"
+    ],
+    "pairs": [
+      "vhs-analog",
+      "cyberpunk"
+    ],
+    "make": [
+      "CSS clip-path slices with translateX on pseudo-elements; SVG feDisplacementMap with animated scale; canvas pixel sorting; frame-accurate bursts."
+    ]
+  },
+  {
+    "id": "generative-flow",
+    "name": "Generative and flow-field motion",
+    "label_vi": "Sinh tạo · trường dòng",
+    "aliases": [
+      "generative art",
+      "flow field",
+      "creative coding",
+      "p5.js",
+      "generative",
+      "sinh tạo",
+      "creative coding"
+    ],
+    "family": "animation",
+    "media": [
+      "motion",
+      "graphic",
+      "video",
+      "ui"
+    ],
+    "origin": "Creative coding from the 1990s on (Processing in 2001, openFrameworks in 2005, p5.js in 2014) made the algorithm the animator.",
+    "idea": "Write the rule, not the frame: a seeded system evolves in time, and the designer's work is in the choice of rule, palette and constraint.",
+    "signatures": [
+      "Seeded randomness: the same seed, the same piece",
+      "A visible rule (attraction, noise, growth) rather than decoration",
+      "A palette of three to five colours with a ground",
+      "Slow evolution that rewards watching, with no loops"
+    ],
+    "avoid": [
+      "Particle soup: thousands of glowing dots with no behaviour",
+      "Randomness without a seed, so nothing can be reproduced",
+      "Generative systems as a background for text"
+    ],
+    "axes": {
+      "shape": "Agents with simple geometry (points, short strokes, cells).",
+      "finish": "Flat and matte; trails by a low-alpha fade (2–4% per frame).",
+      "palette": [
+        "#F4EFE6",
+        "#1B1B1B",
+        "#D94F3A",
+        "#2E6E8E"
+      ],
+      "type": "Quiet mono for captions; the system is the image.",
+      "layout": "Full bleed; a margin for the seed and title in a corner.",
+      "motion": "Continuous at 30–60 fps; time-based, not frame-based; noise scales 0.002–0.01; settling over 10–60 s.",
+      "ui": "Ambient layers, loading and success states; pause when off-screen or under reduced motion."
+    },
+    "mood": [
+      "emergent",
+      "organic",
+      "meditative"
+    ],
+    "pairs": [
+      "ink",
+      "minimal"
+    ],
+    "make": [
+      "Canvas 2D with a seeded PRNG and simplex noise; time-based deltas; mix-blend-mode: multiply trails; the seed in the URL for reproducibility."
+    ]
+  },
+  {
+    "id": "draw-on-explainer",
+    "name": "Draw-on explainer",
+    "label_vi": "Vẽ tay lên hình · explainer",
+    "aliases": [
+      "whiteboard animation",
+      "draw-on",
+      "RSA Animate",
+      "explainer video",
+      "vẽ tay",
+      "whiteboard"
+    ],
+    "family": "animation",
+    "media": [
+      "motion",
+      "video",
+      "graphic"
+    ],
+    "origin": "Whiteboard videos became a genre with RSA Animate (2010s); marker lines drawn in After Effects made the hand-drawn feel repeatable.",
+    "idea": "A hand draws the explanation in front of the viewer, in the order of the argument; the drawing time is the thinking time.",
+    "signatures": [
+      "Line reveals that follow real stroke order (left to right, top to bottom)",
+      "One idea per drawing, timed to a sentence",
+      "Visible paper or whiteboard with slight wobble",
+      "A hand or a marker tip leading the stroke"
+    ],
+    "avoid": [
+      "Draw-on for every element; it becomes slow",
+      "Lines that appear in a random order",
+      "Drawing at a different speed from the narration"
+    ],
+    "axes": {
+      "shape": "Simple line icons and diagrams with few strokes and rounded joints.",
+      "finish": "Marker ink, pencil, paper texture; a 1–3 px line with slight variation.",
+      "palette": [
+        "#FBF8F1",
+        "#1C1B19",
+        "#E0452E",
+        "#2A6E9E"
+      ],
+      "type": "Handwritten captions at reading size, not drawn stroke by stroke.",
+      "layout": "One drawing per sentence, composed to leave space for the next.",
+      "motion": "Stroke speed 300–600 px per second following the narration; hold while the sentence lands; 150 ms between strokes.",
+      "ui": "Empty states and onboarding illustrations may draw once on view; never loop."
+    },
+    "mood": [
+      "explanatory",
+      "personable",
+      "unhurried"
+    ],
+    "pairs": [
+      "marker-explainer",
+      "picture-book"
+    ],
+    "make": [
+      "SVG stroke-dasharray and dashoffset; total length divided by speed; a marker-tip element following the path; reduced motion shows the finished drawing."
+    ]
+  },
+  {
+    "id": "origami-fold",
+    "name": "Fold and origami motion",
+    "label_vi": "Gấp mở · origami",
+    "aliases": [
+      "paper folding",
+      "fold animation",
+      "origami",
+      "peel",
+      "gấp mở",
+      "origami"
+    ],
+    "family": "animation",
+    "media": [
+      "motion",
+      "ui",
+      "graphic",
+      "video"
+    ],
+    "origin": "Paper-folding transitions in print-derived motion graphics of the 2000s; origami principles (flat facets, hard creases) later shaped interfaces.",
+    "idea": "Surfaces behave like paper: flat facets, hard creases and one fold at a time, so a transition is a change of state the eye can follow.",
+    "signatures": [
+      "Two-tone paper: front and back differ",
+      "Hard creases with no curved bends",
+      "Light changes as a facet turns",
+      "One fold at a time, with a hold after landing"
+    ],
+    "avoid": [
+      "Bending or rubbery deformation; paper does not stretch",
+      "Complex shadows that break the flat look",
+      "Folds as random ornament"
+    ],
+    "axes": {
+      "shape": "Rectangles and polygons; crease lines planned before the motion.",
+      "finish": "Two matte papers (front lighter, back darker), a faint fibre texture, a sharp shadow along the crease.",
+      "palette": [
+        "#F6F1E7",
+        "#D9482B",
+        "#2C4C7A",
+        "#E9C46A"
+      ],
+      "type": "Sans serif on the flat side; never on a moving fold.",
+      "layout": "Composed on a square; creases on the thirds.",
+      "motion": "Each fold 400–600 ms with cubic-bezier(0.6, 0, 0.3, 1); staggered folds 80–120 ms apart; a 150 ms hold after each.",
+      "ui": "Expanding cards, drawers and menus that unfold from an edge; translateZ with backface-visibility for the back side."
+    },
+    "mood": [
+      "precise",
+      "calm",
+      "tactile"
+    ],
+    "pairs": [
+      "paper-cutout",
+      "minimal"
+    ],
+    "make": [
+      "CSS 3D transforms: perspective and rotateX/rotateY with transform-origin on the crease; backface-visibility: hidden for two-tone faces."
+    ]
+  },
+  {
+    "id": "smear-frame-action",
+    "name": "Smear frames and multiples",
+    "label_vi": "Khung kéo · multiples",
+    "aliases": [
+      "smear frame",
+      "motion smear",
+      "multiple image",
+      "speed lines",
+      "smear",
+      "khung kéo"
+    ],
+    "family": "animation",
+    "media": [
+      "motion",
+      "video",
+      "game",
+      "graphic"
+    ],
+    "origin": "A trick of fast 1930s–40s studio animation, later of manga and anime: a stretched or repeated drawing for one or two frames to show speed.",
+    "idea": "Show speed with drawing, not blur: one or two frames of stretched or repeated shapes stand in for motion blur and read faster than smooth in-betweens.",
+    "signatures": [
+      "One or two frames only, surrounded by clean drawings",
+      "Shape stretched along the motion path, leading end sharp",
+      "Multiples spaced by decreasing distances (ease-out)",
+      "Speed lines that follow the arc"
+    ],
+    "avoid": [
+      "Smears as a permanent texture",
+      "Blurs over the whole frame; the eye needs a stable point",
+      "Smears on slow moves, where they read as tearing"
+    ],
+    "axes": {
+      "shape": "Elongated silhouettes with blunt trailing edges.",
+      "finish": "The character's flat colour; one frame inverted or flat for impact.",
+      "palette": [
+        "#1A1A1A",
+        "#F2E9D8",
+        "#E63946",
+        "#2A9D8F"
+      ],
+      "type": "No type on smear frames; sound effects lettered afterwards.",
+      "layout": "Space along the path of motion for the stretch and the multiples.",
+      "motion": "2–3 frames at 24 fps (about 100 ms); spacing decreasing into the move and increasing out of it.",
+      "ui": "For fast list reorders and swipes: a 2-frame stretched ghost of the moving element."
+    },
+    "mood": [
+      "fast",
+      "graphic",
+      "energetic"
+    ],
+    "pairs": [
+      "anime-limited",
+      "squash-stretch-cartoon"
+    ],
+    "make": [
+      "SVG scaleX(2–3) with transform-origin at the leading edge for 2 frames; CSS steps(2); multiples as 3 offset copies at 0.5, 0.3 and 0.15 opacity."
+    ]
+  }
+]

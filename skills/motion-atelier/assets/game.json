@@ -1,0 +1,302 @@
+[
+  {
+    "id": "GM-01",
+    "name": "Điều hướng theo chặng",
+    "keywords": "adventure voyage navigation route fuel stars sky hud map turn based phiêu lưu nhiên liệu",
+    "sources": [
+      "UI26-04449",
+      "MX-0121"
+    ],
+    "event": "Chọn đường ở một chặng bay",
+    "composition": "Giữ tàu ở một phần ba trái, đích bên phải. Đặt tuyến ở đỉnh, sao và nhiên liệu cạnh nút tạm dừng, chi phí ngay trên nút.",
+    "feedback": "Ghi sao và nhiên liệu cùng lúc. Dời tàu theo hướng đi, chỉ mở lựa chọn kế tiếp sau khi chuyển cảnh. Khi hết chặng, nêu rõ số sao còn thiếu.",
+    "motion_ms": 520,
+    "reduced": "Giữ tàu và nền đứng yên. Đổi dấu mốc và số trực tiếp.",
+    "test": "Thử hai lựa chọn liên tiếp, tạm dừng giữa chặng, hết nhiên liệu, về đích thiếu sao và chơi lại."
+  },
+  {
+    "id": "GM-02",
+    "name": "Sinh lực và giáp",
+    "keywords": "health hearts damage armor shield combat hud máu giáp boss",
+    "sources": [
+      "UI26-04085",
+      "MX-1041"
+    ],
+    "event": "Đòn đánh trừ giáp trước khi trừ máu",
+    "composition": "Tách giáp hình thoi và máu hình tim. Giữ một con số thật trên nền tối cố định ngoài vùng ngắm.",
+    "feedback": "Trừ số ngay. Để vệt sáng bám mép cũ rồi rút về giá trị mới. Gộp nhiều đòn trong một nhịp. Không thay đổi thời điểm va chạm.",
+    "motion_ms": 220,
+    "reduced": "Cập nhật số và vạch ngay, kèm dấu gạch ở ô đã mất.",
+    "test": "Đánh hai lần trước khi vệt sáng tắt. Kiểm tra hồi máu giữa hai đòn và giá trị bằng 0."
+  },
+  {
+    "id": "GM-03",
+    "name": "Dấu báo đòn mạnh",
+    "keywords": "boss attack danger telegraph action dodge warning cảnh báo đòn né",
+    "sources": [
+      "UI26-01399",
+      "MX-0681"
+    ],
+    "event": "Địch chuẩn bị quét theo cung",
+    "composition": "Vẽ đường biên dày trên mặt đất theo hitbox. Chừa lối né, đánh dấu điểm xuất phát và vùng an toàn bằng nét khác nhau.",
+    "feedback": "Thu cung đếm về thời điểm sát thương do mô phỏng quy định. Hủy cả vòng cảnh báo nếu đòn bị ngắt. 800 ms là cửa sổ thử nghiệm.",
+    "motion_ms": 800,
+    "reduced": "Dùng vạch đếm rời và viền tĩnh, giữ nguyên cửa sổ né.",
+    "test": "So vùng vẽ với vùng trúng ở rìa, khi camera dịch, khi hủy đòn và khi tạm dừng."
+  },
+  {
+    "id": "GM-04",
+    "name": "Hồi chiêu",
+    "keywords": "ability cooldown skill mana combat hud phép năng lượng hồi chiêu",
+    "sources": [
+      "UI26-00405",
+      "MX-1161"
+    ],
+    "event": "Người chơi dùng phép",
+    "composition": "Giữ biểu tượng cố định, thêm mặt nạ quạt, số giây và chi phí năng lượng. Tách thiếu năng lượng khỏi đang hồi.",
+    "feedback": "Lấy tỷ lệ từ đồng hồ game. Mở khóa theo sự kiện sẵn sàng. Chỉ viền sáng chạy 160 ms.",
+    "motion_ms": 160,
+    "reduced": "Hiện dấu sẵn sàng thay mặt nạ.",
+    "test": "Cố dùng khi còn 0,1 giây và khi đủ thời gian nhưng thiếu năng lượng."
+  },
+  {
+    "id": "GM-05",
+    "name": "Vòng chọn trang bị",
+    "keywords": "weapon wheel controller radial equipment item selection tay cầm",
+    "sources": [
+      "UI26-07181",
+      "MX-1201"
+    ],
+    "event": "Giữ phím để mở, chỉ hướng để xem, thả để chọn",
+    "composition": "Neo tâm tại điểm nhấn trong vùng an toàn. Dùng vùng chết giữa và bộ chọn dạng danh sách cho người không giữ được phím.",
+    "feedback": "Hiện nhãn trước khi bung các cung. Chỉ đổi trang bị khi xác nhận mục hợp lệ. Trả tiêu điểm về nút gốc khi hủy.",
+    "motion_ms": 150,
+    "reduced": "Hiện tất cả cung ngay, chọn bằng viền và tên.",
+    "test": "Thử sát góc máy, buông ở giữa, mất kết nối tay cầm và mở bằng bàn phím."
+  },
+  {
+    "id": "GM-06",
+    "name": "Túi đồ và so sánh",
+    "keywords": "inventory loot equip compare rpg item bag kho đồ hành trang",
+    "sources": [
+      "UI26-00908",
+      "MX-0081"
+    ],
+    "event": "Chọn vật phẩm thay thế",
+    "composition": "Neo lưới vào cùng một vị trí cuộn. Đặt chỉ số hiện có và chênh lệch có dấu ở cột thứ hai. Trên điện thoại dùng ngăn kéo.",
+    "feedback": "Giữ vị trí ô trống trong lúc kéo. Đổi hai ô cùng lúc khi hệ thống xác nhận. Trả đồ nếu thả sai.",
+    "motion_ms": 180,
+    "reduced": "Đổi nhãn trạng thái và thông báo đã trang bị.",
+    "test": "Thử túi đầy, vật phẩm bị khóa, hủy kéo và thao tác chỉ dùng phím."
+  },
+  {
+    "id": "GM-07",
+    "name": "Nhận thưởng",
+    "keywords": "reward chest loot gacha unlock collectible pickup treasure rương quà vật phẩm",
+    "sources": [
+      "UI26-05423",
+      "MX-0761"
+    ],
+    "event": "Hệ thống đã cấp vật phẩm",
+    "composition": "Đặt món chính trên bục, số lượng bằng chữ số rõ và nút bỏ qua sẵn từ đầu.",
+    "feedback": "Chỉ trình diễn sau khi cập nhật kho. Xòe lớp bọc rồi chốt số lượng. Bỏ qua kết thúc hình ảnh ngay.",
+    "motion_ms": 460,
+    "reduced": "Hiện thẳng biên nhận và tổng sở hữu.",
+    "test": "Bấm bỏ qua liên tục, tải lại và kiểm tra chỉ cấp thưởng một lần."
+  },
+  {
+    "id": "GM-08",
+    "name": "Bản đồ và điểm đến",
+    "keywords": "map minimap waypoint open world exploration navigation bản đồ la bàn",
+    "sources": [
+      "UI26-02747",
+      "MX-0881"
+    ],
+    "event": "Đánh dấu điểm ngoài tầm nhìn",
+    "composition": "Đường đồng mức mảnh, biểu tượng đích rỗng ruột, kim Bắc cố định, khoảng cách nằm cạnh điểm.",
+    "feedback": "Vẽ đoạn đường hợp lệ tiếp theo. Nếu mất đường, đổi thành nhãn chưa có lối đi. Giữ kim ở cạnh khi đích ra ngoài vùng nhìn.",
+    "motion_ms": 250,
+    "reduced": "Đổi đường ngay và ghi khoảng cách.",
+    "test": "Thử hai mốc trùng nhau, xoay bản đồ, đổi mục tiêu và đích không có đường tới."
+  },
+  {
+    "id": "GM-09",
+    "name": "Đua và xếp hạng",
+    "keywords": "race racing speed leaderboard nitro position đua xe tốc độ",
+    "sources": [
+      "UI26-04943",
+      "MX-0201"
+    ],
+    "event": "Vượt đối thủ tại cổng",
+    "composition": "Ưu tiên tốc độ gần đáy. Đặt thứ hạng và vòng đua ở góc, chừa đường đua phía trước xe.",
+    "feedback": "Hoán đổi hai dòng xếp hạng sau khi xác nhận. Giữ phông số rộng đều, thời gian lấy từ đồng hồ cuộc đua.",
+    "motion_ms": 200,
+    "reduced": "Thay thứ hạng tại chỗ bằng mũi tên và số.",
+    "test": "Thử đồng hạng, vượt liên tiếp và vào đích khi dòng đang đổi."
+  },
+  {
+    "id": "GM-10",
+    "name": "Hội thoại phân nhánh",
+    "keywords": "dialogue npc subtitles narrative choice phụ đề hội thoại",
+    "sources": [
+      "UI26-00800",
+      "MX-0001"
+    ],
+    "event": "Nhân vật kết thúc một câu thoại",
+    "composition": "Đặt tên người nói và tối đa hai dòng phụ đề trong vùng an toàn. Dành chỗ cho phương án dài nhất.",
+    "feedback": "Lần nhấn đầu hiện hết câu đang gõ, lần sau mới tiếp tục. Khóa lựa chọn trong lúc đổi nút truyện.",
+    "motion_ms": 120,
+    "reduced": "Hiện trọn câu, chuyển tiêu điểm có chủ đích.",
+    "test": "Thử tiếng Việt dài, quyền đọc lại, nhấn giữ và bỏ qua lời thoại."
+  },
+  {
+    "id": "GM-11",
+    "name": "Tạm dừng và cài đặt",
+    "keywords": "pause settings accessibility resume menu controls tạm dừng cài đặt",
+    "sources": [
+      "UI26-05912",
+      "MX-1081"
+    ],
+    "event": "Người chơi tạm dừng hoặc chuyển tab",
+    "composition": "Đặt tiếp tục ở vị trí đầu, chơi lại cách xa. Giữ cảnh cũ trong nền. Chỉ lớp trên nhận input.",
+    "feedback": "Đóng băng mô phỏng trước khi mở bảng. Trả tiêu điểm và giữ nguyên thời gian còn lại khi tiếp tục. Với game mạng, mô tả đúng việc trận vẫn chạy.",
+    "motion_ms": 140,
+    "reduced": "Bật bảng ngay trên nền mờ tĩnh.",
+    "test": "Mở bằng phím, đổi tab, quay lại, bấm Escape và đảm bảo không phát sinh hành động trong game."
+  },
+  {
+    "id": "GM-12",
+    "name": "Thất bại và chơi lại",
+    "keywords": "retry game over defeat victory results summary restart kết quả thua thắng",
+    "sources": [
+      "UI26-04449",
+      "MX-0961"
+    ],
+    "event": "Kết quả trận đã chốt",
+    "composition": "Hiện mục tiêu, kết quả và nguyên nhân. Đặt chơi lại gần ngón cái. Đưa số liệu phụ xuống dưới.",
+    "feedback": "Hiện nút chơi lại ngay. Tách nhịp công bố điểm khỏi khả năng thao tác. Hủy mọi bộ đếm khi tạo trận mới.",
+    "motion_ms": 300,
+    "reduced": "Kết quả cuối hiện đầy đủ ngay.",
+    "test": "Khởi động lại mười lần, không nhân đôi vòng cập nhật, điểm và quyền điều khiển trở về ban đầu."
+  },
+  {
+    "id": "GM-13",
+    "name": "Ghép trận và sẵn sàng",
+    "keywords": "matchmaking lobby network party ready co op online multiplayer sảnh chờ",
+    "sources": [
+      "UI26-04085",
+      "MX-0161"
+    ],
+    "event": "Nhận danh sách người chơi mới",
+    "composition": "Giữ trống vị trí người chưa vào, đánh dấu sẵn sàng bằng chữ và dấu kiểm. Nút rời phòng luôn rõ.",
+    "feedback": "Cập nhật từng chỗ theo mã người chơi. Chỉ đếm ngược sau tín hiệu máy chủ. Nếu mất người thì hủy đếm.",
+    "motion_ms": 180,
+    "reduced": "Hiện số lượng và trạng thái từng người.",
+    "test": "Thử rời sát lúc bắt đầu, gói tin cũ, mất mạng và tái kết nối."
+  },
+  {
+    "id": "GM-14",
+    "name": "Mua và chế tạo",
+    "keywords": "crafting shop purchase currency cost build nguyên liệu cửa hàng chế tạo",
+    "sources": [
+      "UI26-01142",
+      "MX-1121"
+    ],
+    "event": "Chọn số lượng và xác nhận",
+    "composition": "Hiện giá mỗi món, tổng và số dư sau mua. Tách nút tăng số lượng khỏi xác nhận. Cho phép xác nhận bằng phím.",
+    "feedback": "Đánh dấu đang xử lý, chặn lặp giao dịch, cập nhật số dư từ kết quả. Giữ công thức khi thiếu vật liệu.",
+    "motion_ms": 180,
+    "reduced": "Đổi nhãn trạng thái ngay.",
+    "test": "Thử số dư vừa đủ, giao dịch lỗi, gửi lặp và kho đầy."
+  },
+  {
+    "id": "GM-15",
+    "name": "Thẻ bài chiến thuật",
+    "keywords": "strategy deck hand card drag tactics bài lượt chiến thuật",
+    "sources": [
+      "UI26-05527",
+      "MX-1201"
+    ],
+    "event": "Ngắm mục tiêu cho lá bài",
+    "composition": "Xòe bài theo chiều ngang trong tầm tay. Nâng lá chọn lên trên ngón tay. Dùng đường viền phân biệt mục tiêu hợp lệ.",
+    "feedback": "Tách xem trước khỏi cam kết. Chỉ rút điểm hành động sau xác nhận. Hủy chọn giữ nguyên thứ tự bài.",
+    "motion_ms": 190,
+    "reduced": "Cố định hàng bài, thể hiện lựa chọn bằng nét đôi.",
+    "test": "Thử chọn bằng phím, kéo ra ngoài sân, đổi mục tiêu và hết lượt khi đang kéo."
+  },
+  {
+    "id": "GM-16",
+    "name": "Nhịp và chuỗi điểm",
+    "keywords": "combo score hit streak rhythm puzzle timing nhịp chuỗi điểm",
+    "sources": [
+      "UI26-06583",
+      "MX-1001"
+    ],
+    "event": "Chấm một lần nhấn theo mốc thời gian",
+    "composition": "Đặt vạch phán định cố định và kết quả ngay cạnh. Chừa vùng tiếp cận cho nhịp sau.",
+    "feedback": "Chấm bằng dấu thời gian input. Phản hồi độ lệch sớm hoặc muộn bằng nhãn rõ. Chỉ đổi cỡ chữ thưởng.",
+    "motion_ms": 100,
+    "reduced": "Hiện chữ và dấu lệch tĩnh.",
+    "test": "Kiểm tra cùng một dấu thời gian ở 30 và 120 khung hình mỗi giây, tạm dừng và đổi độ trễ."
+  },
+  {
+    "id": "GM-17",
+    "name": "Lạc Vân · khối chính",
+    "keywords": "model súng gun weapon blaster prop 3d hard surface fantasy sci fi silhouette mô hình",
+    "sources": [
+      "UI26-04293",
+      "MX-0081"
+    ],
+    "event": "Người chơi xem một vật phẩm viễn tưởng từ nhiều góc",
+    "composition": "Vẽ ba bóng đen khác nhau. Ở mẫu Lạc Vân, ghép mũi dài hình nêm với đuôi ngắn, lõi phát sáng tròn và cán chéo. Giữ khoảng trống giữa các khối.",
+    "feedback": "Để người xem xoay quanh trọng tâm. Đưa các mảng sáng nhất gần lõi, tránh để chi tiết ở mép thu hút hơn.",
+    "motion_ms": 250,
+    "reduced": "Đổi giữa ba góc tĩnh.",
+    "test": "Xem hai phía và góc chéo. Thu còn 96 px, kiểm tra hình dáng, tỷ lệ, chi tiết nổi và mặt xuyên nhau."
+  },
+  {
+    "id": "GM-18",
+    "name": "Skin · chất liệu và đồ họa",
+    "keywords": "skin súng gun weapon prop 3d material paint wrap cosmetic pbr màu sơn",
+    "sources": [
+      "UI26-00908",
+      "MX-1201"
+    ],
+    "event": "Chuyển giữa các skin cho cùng một vật phẩm",
+    "composition": "Giữ lại khối chính. Chọn câu chuyện, biểu tượng lớn, vật liệu, nhịp họa tiết và vùng để trống riêng cho từng bản.",
+    "feedback": "Đặt cùng góc nhìn và ánh sáng cho mọi phương án. Đổi vật liệu đồng thời. Cho phép hoàn tác về bản đang trang bị.",
+    "motion_ms": 120,
+    "reduced": "Chuyển tức thời.",
+    "test": "Tắt màu, xem thu nhỏ, ánh sáng trung tính và trong cảnh chơi. Kiểm tra họa tiết hai phía, đường ráp và vùng phát sáng."
+  },
+  {
+    "id": "GM-19",
+    "name": "Nhân vật · trang phục",
+    "keywords": "character outfit costume silhouette hero style nhân vật thiết kế trang phục",
+    "sources": [
+      "UI26-05527",
+      "MX-0841"
+    ],
+    "event": "Chọn bộ trang phục nhân vật",
+    "composition": "Phân biệt phần đầu, vai, dáng người và một đạo cụ. Đặt mảng tương phản ở khuôn mặt. Chốt khớp nào được phép biến dạng.",
+    "feedback": "So tư thế nghỉ và khi hoạt động. Dùng độ trễ của vạt áo theo chuyển động chính. Tránh che tay và hướng nhìn.",
+    "motion_ms": 200,
+    "reduced": "Hiện hai tư thế cạnh nhau.",
+    "test": "Kiểm tra đường viền đen ở cỡ thật trong game, các khớp gập và tương phản với môi trường."
+  },
+  {
+    "id": "GM-20",
+    "name": "Môi trường · chỉ đường bằng ánh sáng",
+    "keywords": "environment level art world building scene lighting background cảnh quan môi trường",
+    "sources": [
+      "UI26-02253",
+      "MX-0001"
+    ],
+    "event": "Người chơi tìm đường đi trong bối cảnh mới",
+    "composition": "Chia tiền cảnh tối, trung cảnh hoạt động và hậu cảnh ít tương phản. Nhắc lại hình của đích tại các ngã rẽ.",
+    "feedback": "Chuyển nguồn sáng dẫn hướng sau khi mở đường mới. Giữ phần còn lại đủ yên để thấy lối đi.",
+    "motion_ms": 450,
+    "reduced": "Dùng mốc hình học cố định có ký hiệu.",
+    "test": "Kiểm tra khi bỏ màu và đổi hướng tiếp cận. Chụp từ camera chơi, kiểm tra vật cản che đích."
+  }
+]

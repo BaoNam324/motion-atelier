@@ -1,0 +1,4 @@
+interface:
+  display_name: "Motion Atelier"
+  short_description: "Design UI, motion, original game art and 3D skins"
+  default_prompt: "Use $motion-atelier to create an original design for my brief, adapt a relevant visual principle, and verify the result at its intended size."

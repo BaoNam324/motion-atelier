@@ -50,6 +50,8 @@ Với công cụ AI khác hỗ trợ Agent Skills, cài nguyên thư mục [skil
 
 ## Tra cứu và phối phong cách
 
+![Sáu minh họa chuyển động trong thư viện MX](docs/motion.gif)
+
 Mở `skills/motion-atelier/assets/gallery.html` sau khi tải về. Trên GitHub, tệp HTML hiển thị ở dạng mã. Bộ sưu tập có **21.440 cấu hình từ 78 thiết kế nền tảng**. UI26 giữ 20.000 cấu hình thuộc 42 nhóm giao diện. MX có 36 thiết kế bổ sung với 10 bảng màu và 4 nhịp chuyển động mỗi thiết kế. 20 hướng dẫn GM và 7 mô hình 3D được tính riêng.
 
 ```sh

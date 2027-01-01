@@ -1,0 +1,1724 @@
+[
+  {
+    "id": "flat-design",
+    "name": "Flat design",
+    "label_vi": "Phẳng · Flat design",
+    "aliases": [
+      "flat ui",
+      "metro",
+      "ios 7",
+      "flat",
+      "thiết kế phẳng",
+      "giao diện phẳng"
+    ],
+    "family": "ui",
+    "media": [
+      "ui",
+      "graphic",
+      "motion",
+      "type"
+    ],
+    "origin": "Microsoft Metro (Windows Phone 2010) and Swiss typography, then iOS 7 (2013) and Material (2014); the dominant interface language of the 2010s.",
+    "idea": "The interface is printed, not modelled: colour fields, type and icons sit flat on a strict grid with no gradients, shadows or textures. Hierarchy comes from scale, weight and space.",
+    "signatures": [
+      "Solid colour fields, no bevels, no highlights, no long shadows",
+      "Simple geometric icons built from circles, squares and strokes of one weight",
+      "Bold sans serif at a few fixed sizes, large and light weights for contrast",
+      "Cards and buttons as plain rectangles or slightly rounded blocks; one accent colour",
+      "Hierarchy by whitespace and alignment on a visible grid, not by decoration"
+    ],
+    "avoid": [
+      "Flat with no affordance: clickable elements that look like labels (hint borders or a tint on hover)",
+      "Thin light type on coloured fields; keep 4.5:1 even in large sizes",
+      "Skeuomorphic leftovers such as glossy buttons or stitched leather"
+    ],
+    "axes": {
+      "shape": "Rectangles with 0–4 px radius, full-bleed colour blocks, geometric icons on a 24 px grid; nothing is bevelled or extruded; illustrations are flat silhouettes and circles.",
+      "finish": "Matte solid fills, no gradients, no shadows; a single accent per screen; crisp edges; photography is used flat in square or rectangular crops.",
+      "palette": [
+        "#FFFFFF",
+        "#1E1E1E",
+        "#E7352B",
+        "#2B6FD6",
+        "#F2B705",
+        "#F2F2F2"
+      ],
+      "type": "Geometric or neo-grotesque sans (Segoe, Roboto, Helvetica), heavy weights at large sizes with 32–48 px titles; body 16–18 px with line height 1.5; no more than three sizes per screen.",
+      "layout": "A strict 8 px grid with generous margins; large hero type or a flat illustration, then cards of equal size; section breaks by colour field instead of dividers.",
+      "motion": "Fast, simple and flat: slides, fades and colour changes of 150–250 ms with ease-out; no bounces, no shadows, no parallax; the element stays flat while moving.",
+      "ui": "Buttons are solid colour rectangles or outlines; inputs show a flat underline or a 1 px box; toggles and sliders are geometric; active state is a bolder colour, hover a 10 percent tint."
+    },
+    "mood": [
+      "clean",
+      "clear",
+      "modern",
+      "efficient"
+    ],
+    "pairs": [
+      "swiss-style",
+      "minimal",
+      "material-3-expressive"
+    ],
+    "make": [
+      "CSS: solid background colours, border 0, border-radius 4 px, SVG icons stroke 2 px with round caps.",
+      "Show state with a darker fill or 2 px underline; avoid default browser shadows."
+    ]
+  },
+  {
+    "id": "material-3-expressive",
+    "name": "Material 3 Expressive",
+    "label_vi": "Material 3 Expressive",
+    "aliases": [
+      "material you",
+      "material design 3",
+      "m3",
+      "material 3",
+      "material expressive",
+      "thiết kế material"
+    ],
+    "family": "ui",
+    "media": [
+      "ui",
+      "motion",
+      "graphic"
+    ],
+    "origin": "Google Material Design 3 (2021, Material You colour) extended by Material 3 Expressive (2025): bolder shapes and springy physical motion.",
+    "idea": "A token-driven system: colour derived from wallpaper or brand seed, tonal surfaces, rounded shapes with expressive silhouettes, and motion that behaves like a spring. Components are big, soft and responsive.",
+    "signatures": [
+      "Tonal surface roles (primary container, surface container) from a seed colour",
+      "Rounded corners from 4 to 28 px and pill, scalloped or cookie shapes for emphasis",
+      "Large touch targets, bold weights, expressive shapes on key actions",
+      "Physical, springy transitions with expressive easing and shape morphs",
+      "Icons filled or outlined at a consistent 24 px grid, weight and optical size"
+    ],
+    "avoid": [
+      "Using the default purple seed and calling it a brand; derive tones from a real seed",
+      "Shadows as decoration; elevation is shown by surface tone, not by blur",
+      "Mixed corner radii without a rule (one scale: 4, 8, 12, 16, 28)"
+    ],
+    "axes": {
+      "shape": "Rounded rectangles from 12 to 28 px, pills for chips and buttons, a few asymmetric or scalloped shapes for emphasis; icons rounded at corners.",
+      "finish": "Matte tonal surfaces; no gloss; subtle top highlight on primary buttons; illustrations are flat with soft shapes and one accent.",
+      "palette": [
+        "#F3EDF7",
+        "#1D1B20",
+        "#65558F",
+        "#E8DEF8",
+        "#7D5260",
+        "#FFD8E4"
+      ],
+      "type": "Roboto Flex or a variable sans with optical sizes; titles 22–32 px in medium weight, label styles in 500 weight; body 16 px at line height 1.5; system type scale roles (display, headline, title, body, label).",
+      "layout": "12-column responsive grid with 16–24 px margins; large top app bars and FABs; cards as tonal containers with 12–16 px inner padding; content max width 1040 px.",
+      "motion": "Spring physics: emphasized decelerate and accelerate curves, 300–600 ms; containers morph shape (corner radius) between states; shared-axis transitions for lists to detail; nothing floats or bobs.",
+      "ui": "Filled, tonal and outlined buttons; switches and sliders with a thick handle; chips as pills; navigation bar or rail with an active pill indicator; dialogs with 28 px radius."
+    },
+    "mood": [
+      "friendly",
+      "expressive",
+      "playful",
+      "modern"
+    ],
+    "pairs": [
+      "flat-design",
+      "spring-microinteraction",
+      "morph-liquid"
+    ],
+    "make": [
+      "CSS custom properties for surface roles, set from a brand seed with tonal palettes (HCT or HSL tone maps).",
+      "Animate with spring curves (overshoot 4–10 percent) and animate border-radius for shape morphs."
+    ]
+  },
+  {
+    "id": "apple-hig",
+    "name": "Apple HIG",
+    "label_vi": "Hướng dẫn Apple · Apple HIG",
+    "aliases": [
+      "apple design",
+      "ios",
+      "macos",
+      "sf pro",
+      "cupertino",
+      "apple style",
+      "phong cách apple",
+      "giao diện ios"
+    ],
+    "family": "ui",
+    "media": [
+      "ui",
+      "motion",
+      "graphic",
+      "type"
+    ],
+    "origin": "Apple's Human Interface Guidelines: iOS 7 (2013), the SF fonts (2015), large titles (2017), continuous corners; clarity, deference, depth.",
+    "idea": "Clarity first: legible type at every size, generous space, a few translucent layers for depth, and controls that respond directly. Content is the interface; chrome recedes.",
+    "signatures": [
+      "SF Pro or SF Compact with large bold titles (34 px) that shrink into the bar on scroll",
+      "8 pt spacing grid, content margins 16–20 px, and continuous rounded corners",
+      "Translucent materials and vibrancy that adapt to what is behind them",
+      "One accent colour (system blue by default) on otherwise monochrome controls",
+      "Direct manipulation: elements respond to touch with spring-based motion"
+    ],
+    "avoid": [
+      "The blue accent by default on a brand that is not blue; set an accent",
+      "Glass everywhere; translucency belongs to bars and overlays, not content",
+      "Borderless clickable text without a tint; links need the accent colour"
+    ],
+    "axes": {
+      "shape": "Continuous-corner rounded rectangles (10–14 px controls, 20 px cards), circular buttons, hairline separators; icons in a rounded, slightly playful outline.",
+      "finish": "Matte with selective translucency: blur behind bars and modals, a 0.5 px hairline border, no heavy shadows; photos at full saturation; little texture.",
+      "palette": [
+        "#FFFFFF",
+        "#1D1D1F",
+        "#007AFF",
+        "#8E8E93",
+        "#F2F2F7",
+        "#0B0B0F"
+      ],
+      "type": "SF Pro (or a humanist grotesque such as Inter at optical sizes); large title 34 px bold, title 2 22 px, body 17 px at line height 1.3, caption 12 px; dynamic type scales up to 3.1x.",
+      "layout": "Single column on phones, split view or sidebar on tablets; a navigation bar with a back chevron; grouped lists with inset rounded sections; 16–20 pt margins; bottom tab bar.",
+      "motion": "Swift and physical: 250–400 ms with spring easing, sheets that slide from the bottom, shared element zooms, parallax in the navigation bar, cross-fades between screens.",
+      "ui": "Filled and tinted buttons, switches with a green 'on' colour, segmented controls, swipe actions, pull to refresh, context menus with a preview; controls hit 44 pt or larger."
+    },
+    "mood": [
+      "clean",
+      "calm",
+      "refined",
+      "readable"
+    ],
+    "pairs": [
+      "minimal",
+      "spring-microinteraction",
+      "glassmorphism"
+    ],
+    "make": [
+      "CSS: system-ui or Inter; margins 16–20 px; border-radius 12 px; backdrop-filter for bars only; prefers-reduced-motion honored.",
+      "Use a single accent custom property and apply it to links, toggles and progress."
+    ]
+  },
+  {
+    "id": "glassmorphism",
+    "name": "Glassmorphism",
+    "label_vi": "Kính mờ · Glassmorphism",
+    "aliases": [
+      "glass",
+      "frosted glass",
+      "glass ui",
+      "glass card",
+      "acrylic",
+      "mica",
+      "aero glass",
+      "thủy tinh",
+      "kính mờ"
+    ],
+    "family": "ui",
+    "media": [
+      "ui",
+      "motion",
+      "graphic"
+    ],
+    "origin": "Translucent layers from Mac OS X and Windows Vista Aero (2006), refined in iOS 7, macOS Yosemite and Windows 11; named 'glassmorphism' as a trend around 2020–2021.",
+    "idea": "Depth through translucent layers: a blurred, lightly tinted surface floats over colourful content, edged with a thin highlight so the eye reads thickness without a heavy shadow.",
+    "signatures": [
+      "Backdrop blur (20–40 px) on a surface tinted at 10–25 percent",
+      "A 1 px inner highlight border, brighter at the top edge",
+      "Vivid colour or imagery behind the glass so the blur has something to show",
+      "Soft large shadow for lift; no outlines, no flat fills",
+      "A few glass layers only; content behind stays abstract"
+    ],
+    "avoid": [
+      "Glass cards on flat grey or white: nothing blurs, only haze remains",
+      "A whole page of glass panels; use one or two layers over a vivid field",
+      "Low-contrast text on translucent surfaces (verify contrast against the blurred backdrop)"
+    ],
+    "axes": {
+      "shape": "Rounded rectangles of 20–30 px radius, floating bars and sheets; soft circles for colour fields behind the glass; nothing sharp.",
+      "finish": "Frosted translucency with blur, 10–25 percent white or dark tint, 1 px light border at 30–60 percent alpha, and a wide soft shadow at low opacity.",
+      "palette": [
+        "#F2F8FF",
+        "#15202B",
+        "#2EC4B6",
+        "#FF9F1C",
+        "#FFD166",
+        "#BFE9FF"
+      ],
+      "type": "Humanist grotesque (Inter, SF Pro) in medium and semibold; titles 24–40 px; body 16–18 px; white text on dark glass, near-black on light glass.",
+      "layout": "Centred or left-aligned card or panel of 360–520 px over a full-bleed gradient or photo; content grouped in one glass area; the field behind carries the colour.",
+      "motion": "Slow drift of the colour field behind the glass (10–20 s loops), parallax between layers, 200–300 ms spring on hover; reduced motion stops the drift.",
+      "ui": "Glass nav bar, glass card, glass toolbar and modals; buttons are solid for contrast on the glass; inputs get a faint inner shadow; keep hit areas 44 px."
+    },
+    "mood": [
+      "airy",
+      "soft",
+      "layered",
+      "modern"
+    ],
+    "pairs": [
+      "apple-hig",
+      "frutiger-aero",
+      "dark-saas-minimal"
+    ],
+    "make": [
+      "CSS: background: rgba(255,255,255,.14); backdrop-filter: blur(24px) saturate(1.4); border: 1px solid rgba(255,255,255,.35).",
+      "Place blurred colour fields or a photo behind; without them the glass reads as a grey box."
+    ]
+  },
+  {
+    "id": "neumorphism",
+    "name": "Neumorphism",
+    "label_vi": "Giao diện mềm · Neumorphism · Soft UI",
+    "aliases": [
+      "soft ui",
+      "neomorphic",
+      "embossed ui",
+      "neumorph",
+      "giao diện mềm",
+      "thiết kế tân hình thái"
+    ],
+    "family": "ui",
+    "media": [
+      "ui",
+      "motion",
+      "3d",
+      "graphic"
+    ],
+    "origin": "'Soft UI' spreadsheets and shots on Dribbble in 2019–2020; controls extruded from a monochrome surface with paired light and dark shadows.",
+    "idea": "Elements are moulded from the same material as the background: one colour, lit from the top left, so controls look pressed into or raised from a soft plastic sheet.",
+    "signatures": [
+      "One background colour for surface and element, varied by 4–10 percent lightness",
+      "Two shadows: light top-left, dark bottom-right, both short and soft",
+      "Rounded, convex controls with faint, low-contrast icons",
+      "A low-contrast, monochrome palette; state shown by pressing in, not by colour",
+      "A plain, tintless page: the plastic sheet is the whole design"
+    ],
+    "avoid": [
+      "Low contrast that hides state: an active toggle needs a strong accent dot or a label",
+      "Busy backgrounds; the effect needs a flat, single-tone surface",
+      "Combining with glass, gradients or long shadows"
+    ],
+    "axes": {
+      "shape": "Rounded squares and pills with 16–24 px radius, raised or inset; icons thin and rounded; everything sized from a 48 px grid.",
+      "finish": "Matte soft plastic: same colour as the background, two soft shadows (light -6px -6px, dark 6px 6px at about 20 percent); inset shadows for pressed states.",
+      "palette": [
+        "#E0E5EC",
+        "#2D3242",
+        "#5A7EFF",
+        "#FF6B6B",
+        "#F0F0F3"
+      ],
+      "type": "Rounded geometric sans (Nunito, Montserrat, Poppins) at medium weight; titles 22–28 px; body 14–16 px; text colour a 60 percent grey of the surface.",
+      "layout": "A centred control panel or card on a plain field, generous padding (24–32 px), elements separated by at least 24 px so shadows do not collide.",
+      "motion": "Press feedback: shadows collapse in 100–150 ms on press and return with a short spring; nothing else moves; no fades or slides.",
+      "ui": "Buttons and toggles look extruded; the active state is inset with a coloured dot; inputs are shallow inset wells with placeholder only; sliders have raised thumbs."
+    },
+    "mood": [
+      "soft",
+      "tactile",
+      "calm",
+      "toylike"
+    ],
+    "pairs": [
+      "skeuomorphism",
+      "claymorphism",
+      "overcast-soft"
+    ],
+    "make": [
+      "CSS: background and element share one colour; box-shadow: -6px -6px 12px rgba(255,255,255,.8), 6px 6px 12px rgba(0,0,0,.15).",
+      "Inset variant: inset 4px 4px 8px light, inset -4px -4px 8px dark; add a 2 px accent for 'on'."
+    ]
+  },
+  {
+    "id": "skeuomorphism",
+    "name": "Skeuomorphism",
+    "label_vi": "Mô phỏng vật liệu · Skeuomorphism",
+    "aliases": [
+      "skeuomorphic",
+      "skeuomorph",
+      "rich ui",
+      "ios 6",
+      "aqua",
+      "giả vật liệu",
+      "mô phỏng thật"
+    ],
+    "family": "ui",
+    "media": [
+      "ui",
+      "graphic",
+      "3d",
+      "motion"
+    ],
+    "origin": "Desktop metaphors from Xerox and Apple, Mac OS X Aqua (2001) and iOS before version 7 (2007–2013): leather, linen and green felt drawn by hand.",
+    "idea": "Interface objects imitate real materials so a first-time user already knows what they do: a button looks pressable, a notebook looks bound, a switch looks like a switch. Craft is in the material rendering.",
+    "signatures": [
+      "Real materials: stitched leather, linen, brushed metal, wood, green felt",
+      "Glossy highlights and inner shadows; bevels on every control",
+      "Detailed icons with perspective, light source top left",
+      "Metaphor-bound layout: bookshelves, calendars, notepads",
+      "Grain, subtle noise and vignette so surfaces do not look plastic"
+    ],
+    "avoid": [
+      "Gloss and leather with no metaphor; decoration needs a reason to exist",
+      "Heavy textures under body text; keep the reading surface plain",
+      "Decorating every element; quiet zones between the rendered objects"
+    ],
+    "axes": {
+      "shape": "Bevelled rounded rectangles with a light top edge and dark bottom edge, pill switches with highlights, book-like pages; icons drawn as miniature objects.",
+      "finish": "Rendered textures: leather grain, linen weave, brushed metal, felt; glossy top highlight on buttons; inner and outer bevels; subtle noise; 1–2 px highlights.",
+      "palette": [
+        "#E8E1D3",
+        "#3B2F23",
+        "#B03A2E",
+        "#6C8A3A",
+        "#C9A227",
+        "#F5F0E6"
+      ],
+      "type": "Humanist serif for reading (Palatino, Georgia) and a glossy embossed sans for labels; embossed text with a 1 px white shadow below; titles 22–32 px.",
+      "layout": "Object-based: a shelf, a page, a calendar grid; controls grouped on the material they belong to; padding 12–20 px inside each object; no abstract grid on the surface.",
+      "motion": "Physical and direct: a page curl, a switch that clicks with a 150 ms snap, a button that depresses 1–2 px; slow cross-fades between objects.",
+      "ui": "Glossy pill buttons with highlights, switches that look mechanical, tab bars like a leather tray, sliders with knurled thumbs; controls sized 44 pt or larger."
+    },
+    "mood": [
+      "tactile",
+      "rich",
+      "crafted",
+      "nostalgic"
+    ],
+    "pairs": [
+      "neumorphism",
+      "frutiger-aero",
+      "claymorphism"
+    ],
+    "make": [
+      "CSS: layered gradients (top highlight, body, bottom shade) plus inset shadows; SVG noise as a texture overlay at 10 percent.",
+      "Render icons with a consistent top-left light; keep one metaphor per screen."
+    ]
+  },
+  {
+    "id": "claymorphism",
+    "name": "Claymorphism",
+    "label_vi": "Đất nặn · Claymorphism",
+    "aliases": [
+      "clay ui",
+      "clay illustration",
+      "clay 3d",
+      "soft 3d",
+      "clay render",
+      "đất nặn",
+      "như đất nặn"
+    ],
+    "family": "ui",
+    "media": [
+      "ui",
+      "3d",
+      "graphic",
+      "motion"
+    ],
+    "origin": "Plasticine characters and Blender clay renders met interface design around 2021: rounded cards with inner highlight and deep shadow look hand-moulded.",
+    "idea": "Everything is a soft object: thick rounded shapes with a light inner rim and a deep outer shadow read as handmade clay. Friendly, weighty and a little imperfect.",
+    "signatures": [
+      "Thick, rounded shapes; corner radii of 24–48 px and pill elements",
+      "Inner highlight along the top edges and a dark shadow below (double shadow)",
+      "Saturated but soft colours with no gradients on the surface",
+      "A slightly uneven, handmade wobble in lines and blobs",
+      "Simple faces and rounded 3D-like characters"
+    ],
+    "avoid": [
+      "Sharp corners, thin lines and flat fills: they break the moulded look",
+      "Glass or gloss; clay is matte with a soft sheen",
+      "Cramming: each object needs space for its shadow"
+    ],
+    "axes": {
+      "shape": "Blob and pebble shapes, 32–48 px radii, thick strokes of 6–10 px, rounded caps; icons look like small toys; asymmetry of 2–3 degrees.",
+      "finish": "Matte clay with an inner top highlight (2–4 px, white at 60 percent) and a drop shadow below (0 8 px 0 darker tone plus a soft shadow); faint grain optional.",
+      "palette": [
+        "#FFF4E0",
+        "#3D2C2E",
+        "#FF8A5C",
+        "#6EC6CA",
+        "#FFD166",
+        "#B5E48C"
+      ],
+      "type": "Rounded geometric sans (Baloo 2, Fredoka, Quicksand) in bold; titles 28–40 px, body 16–18 px; letterforms rounded, no sharp terminals.",
+      "layout": "Big rounded cards on a light field with 24–32 px gaps; playful tilt of 1–2 degrees; centred composition with one character or illustration per view.",
+      "motion": "Squash and stretch: elements land with a 10 percent squish and settle with a spring (400–600 ms); hover lifts by 4 px and grows 3 percent; looping idle breathing.",
+      "ui": "Pill buttons with a thick bottom shadow that compresses on press; toggles like pebbles; cards with inner highlight; avatars as clay faces."
+    },
+    "mood": [
+      "playful",
+      "tactile",
+      "friendly",
+      "joyful"
+    ],
+    "pairs": [
+      "clay-render",
+      "neumorphism",
+      "squash-stretch-cartoon"
+    ],
+    "make": [
+      "CSS: box-shadow: inset 0 3px 0 rgba(255,255,255,.6), 0 8px 0 <darker>, 0 14px 24px rgba(0,0,0,.2); radius 32 px.",
+      "Three.js: MeshStandardMaterial roughness .8, a rim light from above and a soft key light; bevel all edges."
+    ]
+  },
+  {
+    "id": "bento-grid",
+    "name": "Bento grid",
+    "label_vi": "Lưới bento · Bento grid",
+    "aliases": [
+      "bento",
+      "bento box layout",
+      "modular grid",
+      "widget grid",
+      "lưới bento",
+      "bento box"
+    ],
+    "family": "ui",
+    "media": [
+      "ui",
+      "graphic",
+      "motion"
+    ],
+    "origin": "Named after the compartmented Japanese lunch box; product pages and app marketing from about 2020–2023 made it the default layout for feature overviews.",
+    "idea": "A set of rounded, equal-height compartments of two or three sizes, each holding one message: one feature, one number, one image. The grid reads at a glance as a whole and part by part.",
+    "signatures": [
+      "Rounded rectangles (16–28 px) separated by 8–12 px gutters",
+      "Cells in a 2×, 3× or 4× unit pattern; a few large cells anchor the grid",
+      "One idea per cell: a big number, a short line, a crop of the product",
+      "Consistent inner padding and a shared radius across all cells",
+      "Quiet backgrounds with one accent cell"
+    ],
+    "avoid": [
+      "Equal cells of identical content: that is a card row, not a bento",
+      "Text-heavy cells; if a cell needs more than 40 words, it is a section",
+      "Nested grids inside cells; keep two levels at most"
+    ],
+    "axes": {
+      "shape": "Rounded rectangles on a strict unit grid (unit 1, spans 2 and 3); all outer corners share one radius; inner content clipped to the cell.",
+      "finish": "Matte flat cells on a contrasting field; one or two cells carry a gradient, a product render or a photo; soft shadow optional only on the highlighted cell.",
+      "palette": [
+        "#F5F5F7",
+        "#1D1D1F",
+        "#FF6B35",
+        "#2EC4B6",
+        "#FFD166",
+        "#FFFFFF"
+      ],
+      "type": "Neutral grotesque (Inter, SF Pro) with a tight display size 40–64 px in the anchor cell, 20–28 px in the others, body 14–16 px; numbers very large.",
+      "layout": "CSS grid of 4–6 columns on desktop, 2 on tablets, 1 on phones; cell height from 120 to 360 px; content centred or top-left; whole grid max width 1200 px.",
+      "motion": "Cells reveal in sequence with 60–80 ms stagger (fade and 12 px rise, 300 ms ease-out); hover scales the content 2 percent inside a fixed cell; numbers count up once.",
+      "ui": "Dashboard widgets, feature grids, pricing summaries; each cell is a self-contained component with its own micro-interaction (a toggle, a sparkline, a progress ring)."
+    },
+    "mood": [
+      "ordered",
+      "modern",
+      "clear",
+      "efficient"
+    ],
+    "pairs": [
+      "swiss-style",
+      "swiss-grid-motion",
+      "apple-hig"
+    ],
+    "make": [
+      "CSS: display:grid; grid-template-columns: repeat(4,1fr); gap: 12px; cells with grid-column: span 2; aspect-ratio or fixed heights.",
+      "Each cell: padding 24 px, radius 24 px, one headline number and one caption."
+    ]
+  },
+  {
+    "id": "web-brutalism",
+    "name": "Web brutalism (neo-brutalism)",
+    "label_vi": "Tân thô sơ trên web · Neo-brutalism",
+    "aliases": [
+      "neo-brutalism",
+      "neubrutalism",
+      "brutalist web",
+      "web brutalism",
+      "thô sơ",
+      "tân thô sơ",
+      "brutalism web"
+    ],
+    "family": "ui",
+    "media": [
+      "ui",
+      "graphic",
+      "motion",
+      "type"
+    ],
+    "origin": "Raw early-web pages and grunge typography, revived by sites such as Balenciaga's (2020) and Gumroad (2022): thick borders, loud flat colour, hard shadows.",
+    "idea": "Honest structure over polish: thick borders, raw blocks of saturated colour, type in your face. The construction is shown; nothing is softened. Rules are broken on purpose and visibly.",
+    "signatures": [
+      "2–4 px black borders on every block and control",
+      "Hard offset shadows (4–8 px, solid black, no blur)",
+      "Saturated flat colours: acid green, hot pink, yellow, electric blue",
+      "Oversized display type, often all caps, with tight leading",
+      "Asymmetric collage layout; default underlines; visible grid"
+    ],
+    "avoid": [
+      "Rounded soft corners and gradients: they dilute the rawness (radius 0–6 px at most)",
+      "Random chaos without hierarchy; one element still dominates",
+      "Thin light fonts on loud colours; keep contrast high"
+    ],
+    "axes": {
+      "shape": "Rectangles with square or 6 px corners, 2–4 px outlines, underlined links, default-style buttons; collage of rotated blocks; nothing bevelled.",
+      "finish": "Flat and unfiltered: solid fills, solid black shadows offset 4–8 px, no blur, no gloss; dithered or halftone images; visible 1 px dividers.",
+      "palette": [
+        "#FDF6E3",
+        "#111111",
+        "#FF4D00",
+        "#FFD400",
+        "#00A8A8",
+        "#FF3D8A"
+      ],
+      "type": "Heavy grotesque or wide mono (Archivo Black, Space Grotesk, Lexend); display 48–120 px, line height .9, uppercase or mixed; body 16–18 px mono or grotesque; underlined links.",
+      "layout": "Asymmetric, grid broken deliberately, overlapping elements, full-bleed blocks; text flush to edges with 16 px margins; marquees and stickers as accents.",
+      "motion": "Snappy and mechanical: hard cuts, instant state changes, hover shifts 4 px with the shadow collapsing; marquees; no easing softness, no fades longer than 150 ms.",
+      "ui": "Buttons with thick borders and hard shadows that depress on click; form fields with visible 2 px borders; checkboxes raw; nav as a bold text list."
+    },
+    "mood": [
+      "brash",
+      "raw",
+      "irreverent",
+      "loud"
+    ],
+    "pairs": [
+      "brutalism",
+      "brutalist-motion",
+      "art-brut"
+    ],
+    "make": [
+      "CSS: border: 3px solid #111; box-shadow: 6px 6px 0 #111; on active translate(6px,6px) with shadow none.",
+      "Use a 4-colour palette on cream; one display face at 96 px; keep radius 0."
+    ]
+  },
+  {
+    "id": "anti-design-web",
+    "name": "Anti-design web",
+    "label_vi": "Chống thiết kế · Anti-design",
+    "aliases": [
+      "anti design",
+      "ugly design",
+      "anti-design",
+      "chống thiết kế",
+      "xấu có chủ ý",
+      "thiết kế chống thị giác"
+    ],
+    "family": "ui",
+    "media": [
+      "ui",
+      "graphic",
+      "type",
+      "motion"
+    ],
+    "origin": "Punk cut-ups and 1990s grunge typography, revived around 2020–2021 in portfolios and galleries as a refusal of polished template design.",
+    "idea": "The conventions of good design are refused on purpose: clashing colours, default fonts, broken grids, random spacing. The result asks for attention by being uncomfortable and honest about the medium.",
+    "signatures": [
+      "Clashing saturated colours with no hierarchy by colour",
+      "Default system fonts, Times New Roman or Comic Sans on purpose",
+      "Misaligned, overlapping or rotated text and images",
+      "Raw browser elements: unstyled lists, default blue links, visible scrollbars",
+      "Empty space in odd places and crowding elsewhere"
+    ],
+    "avoid": [
+      "Randomness without intent; each broken rule should be a choice you can defend",
+      "Illegible body text; the refusal is in the frame, not in the reading",
+      "Turning it into a decoration set; anti-design is a stance, not a sticker pack"
+    ],
+    "axes": {
+      "shape": "Mixed: default rectangles, circles, raw form controls; collage of images at different sizes; rotations of 1–8 degrees; irregular spacing.",
+      "finish": "Unprocessed: solid colours, no shadows, visible borders, default link underlines and blue; images uncompressed or dithered; hard edges.",
+      "palette": [
+        "#FFFFFF",
+        "#000000",
+        "#FF00FF",
+        "#00FF00",
+        "#0000FF",
+        "#FFFF00"
+      ],
+      "type": "Times New Roman, Arial, Courier or Comic Sans at default sizes (16 px body, 24–32 px headings); mismatched sizes; text underlined in blue or highlighted in yellow.",
+      "layout": "Broken or absent grid; elements overlap or sit in corners; lists run unstyled; paragraphs at odd widths; long single pages.",
+      "motion": "Abrupt: blinking, marquees, instant swaps, cursor trails used sparingly and knowingly; no smooth easing; scroll jumps rather than glides.",
+      "ui": "Default buttons and inputs, or deliberately clashing ones; blue links; no hover states or extreme ones; scrollbars visible; hit areas still adequate."
+    },
+    "mood": [
+      "subversive",
+      "raw",
+      "provocative",
+      "irreverent"
+    ],
+    "pairs": [
+      "grunge",
+      "dada-collage",
+      "maximalism"
+    ],
+    "make": [
+      "CSS: font-family: 'Times New Roman', serif; default link blue #0000EE underlined; body at 16 px; a background in one saturated colour.",
+      "Break one rule per view (a rotated heading, a centred list, a magenta button) and keep the rest default."
+    ]
+  },
+  {
+    "id": "y2k-web",
+    "name": "Y2K web",
+    "label_vi": "Web Y2K · Y2K",
+    "aliases": [
+      "y2k",
+      "y2k design",
+      "2000s web",
+      "metallic ui",
+      "bubble ui",
+      "y2k",
+      "thập niên 2000",
+      "web y2k"
+    ],
+    "family": "ui",
+    "media": [
+      "ui",
+      "graphic",
+      "motion",
+      "type"
+    ],
+    "origin": "The web of about 1998–2004: Flash intros, glossy Aqua buttons, chrome text and pixel fonts, with the candy colours of the iMac G3 (1998).",
+    "idea": "Optimistic technology: shiny chrome, translucent candy colours, bubble shapes and glossy buttons that look wet. The future as imagined around 2000, playful and bright.",
+    "signatures": [
+      "Chrome and silver gradients on text and logos; lens-flare highlights",
+      "Glossy pill buttons with a white highlight across the top half",
+      "Translucent candy colours: lime, tangerine, grape, blueberry",
+      "Pixel and bubble fonts, italic condensed display type",
+      "Sparkles, bubbles, wire globes and orbiting rings"
+    ],
+    "avoid": [
+      "Flat matte surfaces; the shine is the style",
+      "Modern minimalist type with no gloss or outline",
+      "Overloading every corner; pick two or three glossy elements"
+    ],
+    "axes": {
+      "shape": "Pills, bubbles, rounded 3D-looking tabs, rings and orbit lines; icons glossy with a white highlight; bubbly blobs as illustrations.",
+      "finish": "Glossy gradients (white highlight at the top 30 percent, saturated middle, dark bottom), chrome (grey-blue-grey bands), a 1 px light outline; lens flares and sparkles.",
+      "palette": [
+        "#F0F4FF",
+        "#1B1B3A",
+        "#FF6EC7",
+        "#39D2FF",
+        "#C6FF00",
+        "#FFB347"
+      ],
+      "type": "Italic condensed display (Eurostile, Microgramma) or pixel and bubble fonts; chrome or outlined titles; body in a small sans (Verdana, Tahoma) at 11–12 px; captions in pixel type.",
+      "layout": "Centred composition with symmetrical elements, a Flash-like hero with orbit rings, navigation as glossy tabs; clutter tolerated; content max 800 px.",
+      "motion": "Looping, shiny: spinning rings, pulsing sparkles, marquee text, spinning 'new' badges; 200 ms glossy hover highlight; reduced-motion stops all loops.",
+      "ui": "Glossy pill buttons with highlights, bubble toggles, chrome bars, bevelled panels with a light outline; cursor trails as an accent; hit areas 44 px."
+    },
+    "mood": [
+      "nostalgic",
+      "flashy",
+      "optimistic",
+      "playful"
+    ],
+    "pairs": [
+      "vaporwave",
+      "googie",
+      "psychedelic-lettering"
+    ],
+    "make": [
+      "CSS: background: linear-gradient(#fff 0%, #dfe9f5 45%, #a9c7e8 50%, #e8f1fb 100%); border-radius 999 px; text-shadow 0 1 px 0 white.",
+      "Chrome text: background-clip text with grey-white-grey bands plus a thin white top highlight."
+    ]
+  },
+  {
+    "id": "frutiger-aero",
+    "name": "Frutiger Aero",
+    "label_vi": "Frutiger Aero · Thủy tinh và cỏ",
+    "aliases": [
+      "frutiger aero",
+      "aero",
+      "windows 7",
+      "windows vista",
+      "frutiger",
+      "thủy tinh và cỏ",
+      "windows vista",
+      "windows 7"
+    ],
+    "family": "ui",
+    "media": [
+      "ui",
+      "graphic",
+      "motion",
+      "photo"
+    ],
+    "origin": "About 2004–2013: Vista and 7 Aero glass, glossy icons, early iOS and Xbox 360 blades; glass, water and green nature. Named later by online aesthetic researchers.",
+    "idea": "Technology as clean nature: translucent glass, water droplets, green grass and blue skies behind glossy buttons. A humanist typeface, soft depth and a calm optimism that computers are friendly.",
+    "signatures": [
+      "Translucent glass frames with blur and a light rim (Aero glass)",
+      "Glossy rounded buttons with a white highlight along the top",
+      "Nature imagery: grass, water, leaves, sky, fish, bubbles",
+      "Humanist sans (Frutiger, Segoe UI, Tahoma) and soft blue tones",
+      "A glow and a sense of air, not neon"
+    ],
+    "avoid": [
+      "Dark neon and chrome; Aero is daylight, not nightclub",
+      "Flat colours with no gloss; the highlight is the signature",
+      "Sharp geometric grids; the look is soft and rounded"
+    ],
+    "axes": {
+      "shape": "Rounded rectangles (6–10 px), pill buttons, glossy spheres and bubbles, organic leaf and wave shapes; icons as small detailed objects.",
+      "finish": "Glass with blur and transparency, glossy highlights, soft gradients from sky blue to white, water droplet speculars, gentle glow; photos of nature saturated and bright.",
+      "palette": [
+        "#EAF4FB",
+        "#1F3B5A",
+        "#8FD14F",
+        "#5FA9E8",
+        "#BFE8FF",
+        "#F2FAFF"
+      ],
+      "type": "Segoe UI, Frutiger or Tahoma; title 24–32 px regular weight with a soft white shadow below; body 13–15 px; captions 11 px; no condensed or heavy faces.",
+      "layout": "Centred window with a glass frame and a glossy toolbar; content on a white or sky panel; generous padding (16–24 px); nav as glossy buttons; a nature background image.",
+      "motion": "Smooth and buoyant: window fades and zooms 200–250 ms, buttons brighten on hover, gentle looping shimmer; a droplet ripple on click; no bounce.",
+      "ui": "Glass window frames, glossy command buttons with highlight, progress bars as glass tubes with a shine, switches as sliders with glossy knobs, tabs rounded and glossy."
+    },
+    "mood": [
+      "clean",
+      "optimistic",
+      "airy",
+      "nostalgic"
+    ],
+    "pairs": [
+      "y2k-web",
+      "corporate-memphis",
+      "vaporwave"
+    ],
+    "make": [
+      "CSS: background: linear-gradient(#fdfdfd, #e8f3fb 50%, #cfe6f7 50%, #eaf5fc); border-radius 6 px; border 1 px solid rgba(255,255,255,.8); highlight overlay.",
+      "Window frame: rgba(255,255,255,.45) with backdrop-filter blur(12 px) and a 1 px light border."
+    ]
+  },
+  {
+    "id": "cyberpunk-ui",
+    "name": "Cyberpunk UI",
+    "label_vi": "Giao diện cyberpunk · Cyberpunk UI",
+    "aliases": [
+      "cyberpunk interface",
+      "hacker ui",
+      "neon ui",
+      "glitch ui",
+      "cyberpunk",
+      "giao diện cyberpunk",
+      "giao diện neon"
+    ],
+    "family": "ui",
+    "media": [
+      "ui",
+      "motion",
+      "graphic",
+      "game",
+      "type"
+    ],
+    "origin": "Blade Runner (1982), Akira, Ghost in the Shell (1995) and games such as Deus Ex and Cyberpunk 2077 (2020): neon, holograms, glitch and dense data in a rainy night city.",
+    "idea": "The street finds its own interface: hacked-together panels over a dark city, cyan and magenta holograms, scanlines, glitch and unreadable-on-purpose data. Function wears the look of a machine that has seen too much.",
+    "signatures": [
+      "Cyan, magenta and acid yellow on near-black; strong glow",
+      "Thin frames, corner brackets, angled cuts, barcode and katakana accents",
+      "Scanlines, CRT flicker, glitch slices, chromatic aberration",
+      "Monospace data readouts and tiny uppercase labels",
+      "Holographic panels and wireframe grids in perspective"
+    ],
+    "avoid": [
+      "Purple-blue gradients as a shortcut; this neon is cyan and magenta on black with yellow",
+      "Glow on body text; keep reading surfaces dark and sharp",
+      "Random katakana with no meaning; use real strings or none"
+    ],
+    "axes": {
+      "shape": "Panels with cut corners (12–20 px chamfers), thin 1 px frames, bracket corners, angled dividers, hex grids; icons as line schematics.",
+      "finish": "Glow (drop-shadow in the accent colour), scanlines, noise, chromatic aberration on headers; glass-dark panels (rgba black .6); holographic lines with blur.",
+      "palette": [
+        "#0A0A12",
+        "#00F0FF",
+        "#FF2A6D",
+        "#FCEE0A",
+        "#05D1A5",
+        "#D1D1E0"
+      ],
+      "type": "Monospace (Share Tech Mono, JetBrains Mono) for data and labels, a wide techno display (Orbitron, Rajdhani) for titles; all caps with 8–12 percent tracking; body 14–16 px.",
+      "layout": "Asymmetric dashboard with stacked panels, a central hologram, side readouts, a bottom timeline; information density high but grouped; 12 px inner padding.",
+      "motion": "Glitch transitions (100–150 ms slices), typing readouts, scanning lines, flicker on panels entering, slow drift of holograms; respect reduced motion (no glitch, static glow).",
+      "ui": "Outlined buttons with chamfered corners and glow on hover, bracket-framed inputs, meters as segmented bars, toggles as illuminated switches, alerts flashing in yellow or red."
+    },
+    "mood": [
+      "neon",
+      "urban",
+      "dark",
+      "restless"
+    ],
+    "pairs": [
+      "cyberpunk",
+      "hud-fui",
+      "neon-night-rain"
+    ],
+    "make": [
+      "CSS: clip-path polygon for chamfered corners; border 1 px; text-shadow 0 0 8 px in the accent; a repeating-linear-gradient scanline overlay at 6 percent.",
+      "Glitch: two offset colour-shifted copies clipped to 2–6 px slices for 120 ms."
+    ]
+  },
+  {
+    "id": "cassette-futurism-ui",
+    "name": "Cassette Futurism UI",
+    "label_vi": "Tương lai cassette · Cassette Futurism",
+    "aliases": [
+      "cassette futurism",
+      "used future",
+      "retro-futurism 70s",
+      "alien nostromo",
+      "crt terminal",
+      "tương lai thập niên 80",
+      "cassette futurism"
+    ],
+    "family": "ui",
+    "media": [
+      "ui",
+      "graphic",
+      "game",
+      "motion",
+      "type"
+    ],
+    "origin": "The imagined future of 1970s–80s film (Alien 1979, Star Wars): green and amber CRTs, chunky keys, toggle banks, beige plastic and printed readouts.",
+    "idea": "The future built with the technology of 1979: computers are boxes with switches, tape decks and monochrome screens. Information is sparse, blinking and physical; the machine is worn and has been used for years.",
+    "signatures": [
+      "Green or amber phosphor monochrome on black, with scanlines and bloom",
+      "Chunky beige and dark grey panels, toggle switches, chunky keys, rotary knobs",
+      "All-caps dot and stroke lettering, amber and red status lamps",
+      "Readouts as short coded lines: status, coordinate, time codes",
+      "Wear: scratches, labels, stencilled part numbers"
+    ],
+    "avoid": [
+      "Sleek glass or touch screens; the look is mechanical and matte",
+      "Full colour and smooth gradients; one phosphor colour per screen",
+      "Modern minimal spacing; controls are packed and labelled"
+    ],
+    "axes": {
+      "shape": "Rectangular panels with 4–8 px corners, raised bezels, rows of square keys, round knobs and toggles; display windows inset with rounded corners.",
+      "finish": "Matte beige and grey plastic with subtle texture, engraved labels, LED lamps with a soft glow, CRT with scanlines, bloom and slight curvature; scratches and dust.",
+      "palette": [
+        "#D9D2C0",
+        "#2A2622",
+        "#FFB000",
+        "#39FF14",
+        "#7A7468",
+        "#C8102E"
+      ],
+      "type": "A dot-matrix or technical face (VT323, Share Tech Mono, IBM Plex Mono); all caps, tracking 4–8 percent; readouts 18–28 px in phosphor colour; engraved labels 11 px in dark grey.",
+      "layout": "Control panel: screen top-left, toggle banks and keys to the right, label strip at the bottom; tight 8–12 px padding; functions grouped in bordered sub-panels.",
+      "motion": "Blinking status lights (1 Hz), characters typing in at 30–60 ms, a brief phosphor flicker on load, knobs rotating 200 ms with detents; no smooth glides.",
+      "ui": "Keys depress 2 px, toggles flip, lamps light in state, readouts are the only feedback text; nothing is draggable; every control has a stencilled label."
+    },
+    "mood": [
+      "retro-futurist",
+      "industrial",
+      "worn",
+      "space-age"
+    ],
+    "pairs": [
+      "cassette-futurism",
+      "retro-windows-ui",
+      "terminal-monospace"
+    ],
+    "make": [
+      "CSS: beige panel with inset 1 px dark and 1 px light edges; toggle as a 44×24 px rounded rect with a square thumb; text-shadow 0 0 6 px in the phosphor colour.",
+      "Scanlines: repeating-linear-gradient(0deg, rgba(0,0,0,.25) 0 1px, transparent 1px 3px)."
+    ]
+  },
+  {
+    "id": "terminal-monospace",
+    "name": "Terminal and monospace",
+    "label_vi": "Dòng lệnh · Terminal monospace",
+    "aliases": [
+      "terminal ui",
+      "monospace ui",
+      "cli",
+      "command line",
+      "dos",
+      "developer ui",
+      "giao diện dòng lệnh",
+      "terminal"
+    ],
+    "family": "ui",
+    "media": [
+      "ui",
+      "type",
+      "motion",
+      "graphic"
+    ],
+    "origin": "Unix and DOS terminals of the late 1970s and 1980s (VT100 1978, IBM PC 1981); revived since about 2020 by developer tools that use monospace type as the brand.",
+    "idea": "The page is a terminal: one monospace face, a strict character grid, ASCII rules and box-drawing frames, and content revealed line by line. Nothing is rounded, nothing is decorated; structure is visible as characters.",
+    "signatures": [
+      "A single monospace family from title to caption, with tracking tuned to the grid",
+      "ASCII and box-drawing rules: dashes, pipes, plus signs and corners",
+      "Black, grey and one accent; underbars as highlights; no shadows",
+      "Line-by-line reveal and a blinking block cursor",
+      "Prefixes and codes: $, >, #, [ok], timestamps"
+    ],
+    "avoid": [
+      "A second proportional font in titles; use size and weight within the mono family",
+      "Rounded corners and gradients; radius 0–2 px",
+      "Emoji as icons; use ASCII glyphs or line icons at the grid size"
+    ],
+    "axes": {
+      "shape": "Square corners, 1 px frames in text colour, underlined headings, block cursor; tables drawn with pipes and dashes; square brackets around labels.",
+      "finish": "Flat matte: black on white, or phosphor green or amber on near-black; no shadows, no gradients; a faint scanline or flicker only in the retro variant.",
+      "palette": [
+        "#0C0C0C",
+        "#33FF66",
+        "#E8E8E8",
+        "#8A8A8A",
+        "#FFB000"
+      ],
+      "type": "JetBrains Mono, IBM Plex Mono, Berkeley Mono or a bitmap font at 14–16 px, line height 1.5; headings 20–24 px bold mono; all caps at 10 percent tracking for labels; tabular figures.",
+      "layout": "Character grid: 80–100 columns, left-aligned, content in one column with a wide left margin; sections separated by ASCII rules; nav as a text list with index numbers.",
+      "motion": "Typewriter reveal (15–30 ms per character), a 1 Hz blinking cursor, instant state changes, short 100 ms flicker on data refresh; no easing curves, no transforms.",
+      "ui": "Buttons as bracketed text [ run ] with an inverse block on hover; inputs as a prompt line; checkboxes as [x] and [ ]; progress as ASCII bars of hashes and dashes."
+    },
+    "mood": [
+      "technical",
+      "stark",
+      "precise",
+      "deadpan"
+    ],
+    "pairs": [
+      "typewriter-mono",
+      "cassette-futurism-ui",
+      "ui-grotesque"
+    ],
+    "make": [
+      "CSS: font-family monospace at 15 px, letter-spacing 0; headings with border-bottom 1 px solid; buttons 'padding 0 4 px' and background currentColor with inverted text on hover.",
+      "Render rules and boxes with box-drawing characters (─ │ ┌ ┐ └ ┘) in a pre-formatted block."
+    ]
+  },
+  {
+    "id": "retro-windows-ui",
+    "name": "Retro desktop (Windows 9x)",
+    "label_vi": "Máy tính để bàn cổ · Windows 9x",
+    "aliases": [
+      "windows 95",
+      "windows 98",
+      "retro windows",
+      "win95 ui",
+      "winamp",
+      "classic mac",
+      "windows 95",
+      "windows 98",
+      "giao diện windows cổ"
+    ],
+    "family": "ui",
+    "media": [
+      "ui",
+      "graphic",
+      "motion",
+      "type"
+    ],
+    "origin": "Windows 95 and 98 (1995–1998): grey bevelled windows, a teal desktop, pixel icons and MS Sans Serif; rebuilt for the web by 98.css (2021).",
+    "idea": "A desktop inside the page: windows with title bars and buttons, bevelled grey controls, a taskbar and pixel icons. Everything looks clickable because it looks raised, and pressed because it looks sunken.",
+    "signatures": [
+      "Grey (#C0C0C0) 3D bevels: white top-left, dark bottom-right edges",
+      "Navy to blue gradient title bar with white bold title and three square buttons",
+      "Pixel icons at 16 or 32 px with hard edges and a 1 px dark outline",
+      "Teal desktop, Start button and taskbar with a clock",
+      "MS Sans Serif 8 pt (or Tahoma) and solid 1 px black focus outlines"
+    ],
+    "avoid": [
+      "Smooth corners and soft shadows; the bevel is the style",
+      "Modern gradients beyond the title bar and Start button",
+      "Antialiased vector icons at 64 px; draw pixel icons or none"
+    ],
+    "axes": {
+      "shape": "Square-cornered windows and controls with 2 px bevels, resize handles as diagonal ridges, check marks as pixel glyphs; window buttons 16×14 px.",
+      "finish": "Flat grey with light and dark 1–2 px edges, title bar gradient, pixel icons with a dark outline, a dotted focus rectangle inside controls; a teal desktop with optional cloud wallpaper.",
+      "palette": [
+        "#008080",
+        "#C0C0C0",
+        "#000080",
+        "#FFFFFF",
+        "#000000",
+        "#FF0000"
+      ],
+      "type": "MS Sans Serif, Tahoma or W95FA at 11 px; title bar bold white 11–12 px; menus 11 px with underlined accelerator letters; dialogs in bold for the main sentence.",
+      "layout": "Windows stacked on a desktop, each with title bar, menu bar, content and status bar; inner padding 8–12 px; dialog buttons bottom-right; taskbar 28 px with a Start button and clock.",
+      "motion": "Mechanical: windows appear instantly or with a 100 ms title-bar flash, menus drop instantly with a dotted hover bar, progress bars fill in blocks; nothing glides.",
+      "ui": "Raised buttons that look sunken when pressed, checkbox and radio with a recessed white well, text fields sunken with a 2 px inner edge, tabs as folder tabs, combo boxes with a raised arrow button."
+    },
+    "mood": [
+      "nostalgic",
+      "mechanical",
+      "quirky",
+      "retro-digital"
+    ],
+    "pairs": [
+      "cassette-futurism-ui",
+      "pixel",
+      "terminal-monospace"
+    ],
+    "make": [
+      "CSS: background #C0C0C0; border-top/left #FFFFFF, border-bottom/right #808080, with a second dark/light pair 1 px inside; title bar linear-gradient(90deg, #000080, #1084d0).",
+      "Use 98.css or hand-built pixel icons on a 16 px grid with a black outline."
+    ]
+  },
+  {
+    "id": "hand-drawn-ui",
+    "name": "Hand-drawn UI",
+    "label_vi": "Vẽ tay · Hand-drawn UI",
+    "aliases": [
+      "sketchy ui",
+      "hand drawn",
+      "excalidraw",
+      "rough",
+      "whiteboard",
+      "vẽ tay",
+      "phác thảo",
+      "như vẽ tay"
+    ],
+    "family": "ui",
+    "media": [
+      "ui",
+      "graphic",
+      "motion",
+      "type"
+    ],
+    "origin": "Wireframe sketches (Balsamiq, 2008) and whiteboard drawings; Rough.js and Excalidraw (about 2019–2020) made wobbly lines a deliberate style for friendly tools.",
+    "idea": "The interface looks sketched with a felt pen: wobbly outlines, slightly crooked frames, handwriting labels and paper texture. It lowers the stakes, invites editing and makes the tool feel made by a person.",
+    "signatures": [
+      "Rough, slightly doubled outlines on boxes and arrows",
+      "Handwriting or marker fonts for labels; casual sizes",
+      "Warm paper background with faint grid or dotted texture",
+      "Sketchy arrows, underlines, circles and sticky-note highlights",
+      "Slight rotation and offset in everything; no perfect alignment"
+    ],
+    "avoid": [
+      "Smooth vector edges mixed in; one icon set, all drawn",
+      "Fine hairlines and 300 weight type; the pen is 2–3 px wide",
+      "Over-textured paper that fights the text"
+    ],
+    "axes": {
+      "shape": "Wobbly rounded rectangles (radius 8–12 px with 1–2 px jitter), sketchy arrows with hand-drawn heads, scribble fills at 20 percent; icons as quick doodles.",
+      "finish": "Ink strokes with slight variation in width, warm off-white paper with a dot grid at 6 percent, marker highlights behind headings, no shadows; crisp scan-like flatness.",
+      "palette": [
+        "#FFFEF8",
+        "#2B2B2B",
+        "#FF8A5C",
+        "#4A90D9",
+        "#FFD166"
+      ],
+      "type": "Handwriting (Caveat, Kalam, Patrick Hand) for headings and labels at 24–32 px; body in a humanist sans at 16 px for reading; underline with a wavy stroke, never a straight rule.",
+      "layout": "Loose two-column or free canvas; cards tilted 1–2 degrees; annotations in the margins with arrows pointing to elements; spacing generous and irregular.",
+      "motion": "Lines draw on (stroke-dashoffset, 400–700 ms) on load; hover wobbles the outline slightly; a 3–5 s idle redraw so it never looks static; reduced motion shows the final frame.",
+      "ui": "Buttons as sketchy outlined pills that get scribble-filled on hover; inputs with a wobbly underline; toggles as a circled word; tooltips on sticky notes."
+    },
+    "mood": [
+      "handmade",
+      "friendly",
+      "provisional",
+      "playful"
+    ],
+    "pairs": [
+      "pencil-sketch",
+      "marker-explainer",
+      "paper-cutout"
+    ],
+    "make": [
+      "Use Rough.js (rough.rectangle, rough.svg) for every shape with roughness 1.5–2 and bowing 1; fillStyle 'hachure' at 15 percent.",
+      "CSS: a dotted paper background and a handwriting font for labels; animate stroke-dashoffset for the draw-on."
+    ]
+  },
+  {
+    "id": "spatial-ui",
+    "name": "Spatial UI",
+    "label_vi": "Giao diện không gian · Spatial UI",
+    "aliases": [
+      "spatial computing",
+      "visionos",
+      "vision pro",
+      "xr ui",
+      "ar ui",
+      "immersive ui",
+      "không gian",
+      "thực tế hỗn hợp",
+      "spatial"
+    ],
+    "family": "ui",
+    "media": [
+      "ui",
+      "motion",
+      "3d",
+      "game"
+    ],
+    "origin": "Spatial computing interfaces of Apple Vision Pro (visionOS, 2024) and Meta Quest headsets: glass panels floating in 3D space, gaze and pinch input, depth as hierarchy.",
+    "idea": "Windows are objects in the room: glass volumes at fixed sizes that stay legible, arranged around the user, never clipped by the head. Input is look and tap; motion is physical; depth shows what is in front.",
+    "signatures": [
+      "Translucent glass volumes that dim the world behind them rather than block it",
+      "Windows placed around the user with soft depth and real perspective",
+      "Hover highlights before selection; eyes target, fingers confirm",
+      "Legible at any distance: fixed sizes, high contrast, large type",
+      "Orbs and subtle head-anchored references instead of hard frames"
+    ],
+    "avoid": [
+      "Tiny text: below about 1 degree of visual angle it fails; set a legibility floor",
+      "Fast head-locked motion or long scrolls; motion must be in world space",
+      "Heavy chrome; the window is a volume with minimal controls at its bottom edge"
+    ],
+    "axes": {
+      "shape": "Rounded volumes with 24–48 px continuous corners, floating toolbars as pills, concentric 'look and tap' controls, glass sheets of fixed real-world size; shadows as depth cues.",
+      "finish": "Frosted translucent material with strong blur and specular rim, a dark or light adaptive tint, parallax dimming of the environment, soft volumetric glow; no flat opaque panels.",
+      "palette": [
+        "#0E0F14",
+        "#F2F4F8",
+        "#5E8BFF",
+        "#9B7BFF",
+        "#4CC9F0"
+      ],
+      "type": "System rounded sans (SF Pro Rounded) in semibold at 17–28 px, generous leading; a minimum size in points of view; contrast of 7:1 against the dimmed scene.",
+      "layout": "Windows anchored in world space at 2–4 m, main content centred, secondary panels to the sides; no scrolling columns taller than a comfortable gaze sweep; controls along the bottom edge.",
+      "motion": "Physical and direct: elements scale up 10 percent under the gaze (120 ms), material shifts on selection, windows spring open 400 ms with depth, scroll with inertial damping in world space; reduced motion = cross-fade.",
+      "ui": "Gaze hover highlight, pinch select, drag with pinch and move, window bar with close and resize handles; toggles and buttons large (48 pt or more); haptic-like visual feedback on tap."
+    },
+    "mood": [
+      "immersive",
+      "weightless",
+      "clean",
+      "spatial"
+    ],
+    "pairs": [
+      "glassmorphism",
+      "hud-fui",
+      "morph-liquid"
+    ],
+    "make": [
+      "Web preview: fixed-size glass panels with backdrop-filter, perspective transforms and a simulated head parallax of 2–4 degrees.",
+      "Scale hover with a 120 ms spring; keep every panel at a fixed size and give it a 24–40 px radius."
+    ]
+  },
+  {
+    "id": "automotive-hmi",
+    "name": "Automotive HMI",
+    "label_vi": "Giao diện ô tô · Automotive HMI",
+    "aliases": [
+      "car ui",
+      "hmi",
+      "cluster ui",
+      "vehicle ui",
+      "ev dashboard",
+      "idrive",
+      "giao diện xe",
+      "ô tô",
+      "cửa sổ trực quan"
+    ],
+    "family": "ui",
+    "media": [
+      "ui",
+      "motion",
+      "graphic"
+    ],
+    "origin": "Car interfaces from BMW iDrive (2001) and the Tesla Model S touchscreen (2012) to Audi's Virtual Cockpit (2015) and Mercedes MBUX (2018): glanceable, large, dark.",
+    "idea": "Read in a glance, not a read: the driver has about two seconds per look, so a car interface shows three things large (speed, energy, navigation) and everything else on demand, with no small text and no novelty motion while driving.",
+    "signatures": [
+      "Dark surfaces by default with high-contrast dials and one accent per function",
+      "Two or three large instruments: speed, power flow, range or next turn",
+      "Wide, horizontal composition matched to the screen's aspect and to the driver",
+      "Progress rings and arcs for battery, power and range instead of numbers alone",
+      "Calm motion: state changes cross-fade; no motion unrelated to driving"
+    ],
+    "avoid": [
+      "Small text below about 20 px equivalent or dense lists while moving",
+      "Decorative animation and parallax; every motion must carry driving information",
+      "Pure colour coding for warnings; pair colour with shape and text"
+    ],
+    "axes": {
+      "shape": "Wide panoramic panels, arcs and rings for gauges, rounded rectangles with 16–24 px radius, chunky flat icons, a central instrument flanked by two dials.",
+      "finish": "Matte dark surfaces with a soft gradient toward the edges, fine ticks and numerals, subtle depth on the rings; no gloss reflections; high luminance for the primary readout.",
+      "palette": [
+        "#0B0D10",
+        "#E8ECEF",
+        "#00D4B8",
+        "#FF8A3D",
+        "#FF3B30"
+      ],
+      "type": "A wide geometric sans with tabular figures; speed 80–120 px, secondary readouts 28–40 px, labels 18–20 px caps at 6 percent tracking; maximum two weights.",
+      "layout": "Three zones: left dial, centre map or media, right dial; information ranked top to bottom; controls along the bottom edge; nothing within the extreme corners (glare zones).",
+      "motion": "Dials ease with the value (150 ms), screens slide horizontally 250 ms as if the car turns, battery ring drains smoothly, warning pulses at 1.5 Hz then holds; no loops.",
+      "ui": "Large flat touch targets (48 px minimum) with strong pressed states, physical-feel rotary menus as ring selectors, sliders as arcs, turn-by-turn arrow 64 px and up."
+    },
+    "mood": [
+      "engineered",
+      "glanceable",
+      "confident",
+      "modern"
+    ],
+    "pairs": [
+      "hud-fui",
+      "swiss-style",
+      "dark-saas-minimal"
+    ],
+    "make": [
+      "Canvas or SVG arcs for gauges: stroke-linecap round, tick marks generated, numbers in a tabular-figure font at 96 px.",
+      "Layout with three columns (1fr 2fr 1fr) on a 16:6 canvas; use one accent per function."
+    ]
+  },
+  {
+    "id": "hud-fui",
+    "name": "HUD and fictional UI (FUI)",
+    "label_vi": "Màn hình nhìn thẳng · HUD / FUI",
+    "aliases": [
+      "fui",
+      "hud",
+      "holographic ui",
+      "sci-fi interface",
+      "avengers ui",
+      "jarvis",
+      "hud",
+      "giao diện viễn tưởng",
+      "màn hình hiển thị"
+    ],
+    "family": "ui",
+    "media": [
+      "ui",
+      "motion",
+      "graphic",
+      "game",
+      "type"
+    ],
+    "origin": "Heads-up displays in military aviation (1970s on) and the fictional interfaces of film and games: Minority Report (2002), Iron Man (2008), Tron: Legacy (2010).",
+    "idea": "The screen behaves like an instrument that reads the world: targeting brackets, sweeping radar, waveform, telemetry. It must feel fast, technical and legible at a glance, even when the data is invented.",
+    "signatures": [
+      "Corner brackets, reticles, rings and thin technical frames around the content",
+      "One accent colour (cyan, green, amber or red) on a dark translucent ground",
+      "Telemetry: coordinates, timestamps, percentages, tiny caps labels",
+      "Data visualisations as rings, waveforms, radar sweeps and grids in perspective",
+      "Elements lock onto targets and track with a slight lag"
+    ],
+    "avoid": [
+      "Random numbers with no meaning; every readout should react to something real",
+      "Glow everywhere; glow on active elements only, body data stays crisp",
+      "Static screenshots; the style is its motion"
+    ],
+    "axes": {
+      "shape": "Circles, arcs and brackets with 1–2 px strokes, chamfered panels, tick rings, crosshairs and triangular markers; icons as line glyphs.",
+      "finish": "Translucent dark panels (rgba black .55) with a 1 px accent frame, soft glow on active elements, fine grid lines at 10 percent, chromatic edge on fast motion; no fills heavier than 20 percent.",
+      "palette": [
+        "#03101C",
+        "#7DF9FF",
+        "#FFB000",
+        "#F0F4F8",
+        "#39FF14"
+      ],
+      "type": "Monospace or wide techno sans (Rajdhani, Orbitron, Share Tech Mono); readouts 13–16 px tabular, labels 10–11 px caps at 12 percent tracking; titles 24–32 px.",
+      "layout": "Centre reticle or main data ring with side panels for telemetry, a bottom timeline or progress track, top status strip; asymmetry by role; 12 px padding inside frames.",
+      "motion": "Continuous and purposeful: radar sweep 2 s per turn, counters count, brackets snap to targets with 80–120 ms ease-out, boot sequences 600–900 ms line by line; reduced motion keeps static frames.",
+      "ui": "Controls as bracketed targets, sliders as arc segments, meters as segmented bars, alerts as flashing brackets with text, selection as a rotating ring."
+    },
+    "mood": [
+      "technical",
+      "fast",
+      "precise",
+      "cinematic"
+    ],
+    "pairs": [
+      "wireframe-3d",
+      "cyberpunk",
+      "sci-fi"
+    ],
+    "make": [
+      "SVG with stroke-only groups: circle r=60 stroke-dasharray for segmented rings; corners drawn as four L paths.",
+      "Animate with requestAnimationFrame: counters, sweep rotation, dash offsets; keep glow to active nodes."
+    ]
+  },
+  {
+    "id": "signage-wayfinding",
+    "name": "Transit signage and wayfinding",
+    "label_vi": "Biển chỉ dẫn · Wayfinding",
+    "aliases": [
+      "wayfinding",
+      "transit signage",
+      "airport signage",
+      "signage system",
+      "biển chỉ dẫn",
+      "chỉ dẫn giao thông",
+      "signage"
+    ],
+    "family": "ui",
+    "media": [
+      "ui",
+      "graphic",
+      "type",
+      "motion"
+    ],
+    "origin": "Transit systems: Vignelli's New York (1966), Frutiger's Charles de Gaulle (1975), UK rail signs (1965) and AIGA's airport symbols (1974–79): one glance, one message.",
+    "idea": "A sign is read in one second by someone moving, stressed and perhaps reading a second language. One message per panel, high contrast, large mixed-case type, arrows in the direction of travel and pictograms for the rest.",
+    "signatures": [
+      "One high-contrast pairing: black or white ground, one or two code colours",
+      "Large mixed-case sans (Helvetica, Frutiger, Johnston) with sentence case",
+      "Arrows that point in the direction of travel; the destination first",
+      "Pictograms of the AIGA or ISO family, square, single weight",
+      "A fixed grid and a legend of colour codes per line or zone"
+    ],
+    "avoid": [
+      "All caps for names, thin or condensed weights and tight leading; these slow reading",
+      "More than about four lines of text on one panel",
+      "Colour as the only code; add a letter or a number to each line"
+    ],
+    "axes": {
+      "shape": "Rectangular panels in standard sizes, square corners, arrows with a standard shaft and head, flat pictograms in a square frame; dividers between columns.",
+      "finish": "Matte printed or backlit panel, flat colours, no shadows, no gradients; high-contrast screen version with crisp edges and generous whitespace.",
+      "palette": [
+        "#F4F1EA",
+        "#111111",
+        "#003DA5",
+        "#E8302A",
+        "#FFD200",
+        "#007A33"
+      ],
+      "type": "Helvetica Neue, Frutiger or Johnston; names 48–96 px equivalent with x-height prioritised, line height 1.1–1.2, sentence case, one weight per level; letter spacing normal to +2 percent.",
+      "layout": "Left-aligned column: arrow, destination, distance; secondary information below in a smaller size; at least one letter-height of space between lines; colour band as a code.",
+      "motion": "On screens: flip or instant swap of the line, never fades longer than 200 ms; scrolling only for long lists; nothing decorative moves.",
+      "ui": "A list of destinations with arrows; pictogram buttons of 48 px; line codes as coloured pills with a letter; statuses in words, not colour alone."
+    },
+    "mood": [
+      "clear",
+      "objective",
+      "universal",
+      "measured"
+    ],
+    "pairs": [
+      "swiss-style",
+      "constructivist-type",
+      "dot-matrix-ui"
+    ],
+    "make": [
+      "CSS: rows as a grid of arrow | name | detail; colour as a left band or pill with the line letter; contrast at least 7:1.",
+      "Use the AIGA or ISO 7001 symbol set (or draw your own at the same weight) for the non-text actions."
+    ]
+  },
+  {
+    "id": "dot-matrix-ui",
+    "name": "Dot-matrix UI",
+    "label_vi": "Màn chấm · Dot-matrix",
+    "aliases": [
+      "dot matrix",
+      "led matrix",
+      "flip dot",
+      "p10",
+      "led sign",
+      "màn chấm",
+      "bảng led",
+      "dot matrix"
+    ],
+    "family": "ui",
+    "media": [
+      "ui",
+      "type",
+      "motion",
+      "graphic"
+    ],
+    "origin": "Dot-matrix printers and LED signs of the late 1970s and 1980s (bus destination boards, stock tickers, Casio watches) and the in-game pixel UIs that borrowed them.",
+    "idea": "Everything is a grid of dots: information at the lowest resolution that still reads. The constraint is the style; legibility at distance comes from a few large dot-built characters, not small type.",
+    "signatures": [
+      "A visible dot grid; text built from 5×7 or 8×8 dot glyphs",
+      "One emissive colour on black (amber, red, green, white) or grey flip-dots",
+      "Marquee text and counters that tick by whole dots",
+      "Status shown by blinking, inverse blocks or filled bars of dots",
+      "No anti-aliasing, no thin strokes, no sub-pixel detail"
+    ],
+    "avoid": [
+      "Smooth type below 16 px; snap everything to the dot grid",
+      "Multiple colours; one emissive colour per panel unless the hardware is truly RGB",
+      "Rounded shapes other than the dot itself"
+    ],
+    "axes": {
+      "shape": "Square dots on a strict grid (3–6 px pitch), blocky glyphs, square frames, bars of dots; arrows as stepped pixel glyphs; no curves except stepped.",
+      "finish": "Emissive dots with a slight bloom on black (LED) or matte black and cream discs (flip-dot); 1 px gaps between dots; no gradients, no shadows.",
+      "palette": [
+        "#0B0B0B",
+        "#FF3B1F",
+        "#FFB000",
+        "#39FF14",
+        "#C9C4B4"
+      ],
+      "type": "DotGothic16, Press Start 2P or a real 5×7 dot font; body 16–24 px, titles 32–48 px built from larger dots; upper-case only where the font is; letter spacing one dot.",
+      "layout": "A single message per panel, centred or left-aligned on the dot grid; 2–4 dot margin; secondary line in smaller dots; panels stacked vertically like destination boards.",
+      "motion": "Mechanical: whole dots flip one by one (20–40 ms per dot, top-left to bottom-right), marquee scroll at a constant speed in whole dots, 1 Hz blink; never smooth easing.",
+      "ui": "Buttons as inverse-dot blocks, selected item shown by a row of dots filled, meters as bars of dots, alerts blinking at 2 Hz with words."
+    },
+    "mood": [
+      "retro-digital",
+      "mechanical",
+      "blunt",
+      "loud"
+    ],
+    "pairs": [
+      "dot-matrix-type",
+      "retro-windows-ui",
+      "terminal-monospace"
+    ],
+    "make": [
+      "CSS: a dot font at a multiple of its native size; background black; text-shadow 0 0 4 px in the dot colour; animate a marquee by whole dot steps.",
+      "Flip-dot: draw discs on a grid, toggled by a 20 ms stagger from the top-left."
+    ]
+  },
+  {
+    "id": "dark-saas-minimal",
+    "name": "Dark SaaS minimalism",
+    "label_vi": "Tối giản tối màu · Dark SaaS",
+    "aliases": [
+      "dark saas",
+      "linear style",
+      "vercel style",
+      "dark landing page",
+      "developer landing",
+      "dark mode",
+      "tối giản tối màu",
+      "landing page tối"
+    ],
+    "family": "ui",
+    "media": [
+      "ui",
+      "graphic",
+      "motion",
+      "type"
+    ],
+    "origin": "Developer-tool marketing since about 2019 (Linear, Vercel): near-black pages, hairline borders, one soft glow, tiny caps labels and product screenshots as the hero.",
+    "idea": "A dark, quiet page where the product is the brightest thing: hairline separators, muted grey text, one accent glow at the top and a large screenshot or terminal. Restrained, engineered, confident.",
+    "signatures": [
+      "Near-black ground (#0A0A0A) with hairline borders at 8 percent white",
+      "Text in white, grey and dim grey tiers; one accent, used sparingly",
+      "One soft radial glow or grid fade behind the hero",
+      "Tiny uppercase labels with wide tracking, 11–12 px",
+      "Large product screenshot, terminal or code block as the hero image"
+    ],
+    "avoid": [
+      "Several glows, gradients and colours; this look earns restraint",
+      "The default Inter plus purple gradient; choose a different grotesque and accent",
+      "Grey text under 4.5:1 against the dark ground"
+    ],
+    "axes": {
+      "shape": "Rectangles with 8–12 px radius, 1 px borders, pills for tags, simple line icons; screenshots in a 1 px frame with 12 px radius; nothing thick.",
+      "finish": "Matte near-black with subtle vertical gradient, hairlines at 6–10 percent white, one soft radial glow at 10–20 percent; no gloss, no heavy shadows.",
+      "palette": [
+        "#0A0A0A",
+        "#F5F5F7",
+        "#8E8E93",
+        "#6E8EF7",
+        "#2A2A33"
+      ],
+      "type": "A neutral grotesque (Geist, IBM Plex Sans, Manrope); headline 48–72 px medium, tracking −2 percent, line height 1.05; body 16–18 px in grey; labels 11 px caps at 10 percent tracking.",
+      "layout": "Centred single column (max 1100 px) for the hero, then three or four short sections; generous vertical spacing (120–160 px); a two-column feature split with code on the right.",
+      "motion": "Subtle: fade and 8 px rise on scroll (400 ms ease-out), glow drift of 10 s, tabs switch with 150 ms cross-fade; nothing bounces; everything off under reduced motion.",
+      "ui": "Buttons: white primary on black text, outlined secondary; inputs with 1 px border and 8 px radius; code blocks with a line highlight; nav links dim then brighten."
+    },
+    "mood": [
+      "precise",
+      "engineered",
+      "restrained",
+      "modern"
+    ],
+    "pairs": [
+      "ui-grotesque",
+      "glassmorphism",
+      "data-story-motion"
+    ],
+    "make": [
+      "CSS: background #0A0A0A; borders rgba(255,255,255,.08); a radial-gradient glow behind the hero at 15 percent opacity.",
+      "Tier text: #F5F5F7, #8E8E93, dim grey at 55 percent opacity, each verified against the ground."
+    ]
+  },
+  {
+    "id": "playful-kid-ui",
+    "name": "Playful kids UI",
+    "label_vi": "Giao diện thiếu nhi · Kids UI",
+    "aliases": [
+      "kids ui",
+      "children app",
+      "duolingo style",
+      "gamified ui",
+      "kid friendly",
+      "thiếu nhi",
+      "trẻ em",
+      "vui nhộn"
+    ],
+    "family": "ui",
+    "media": [
+      "ui",
+      "graphic",
+      "motion",
+      "type"
+    ],
+    "origin": "Children's apps: Scratch (2007), Toca Boca (2010), Duolingo (2012) and YouTube Kids (2015); big targets, few choices, a mascot and a voice instead of text.",
+    "idea": "A child cannot read much, cannot aim well and gives up fast: large targets, one action per screen, a friendly character who talks, and instant, generous feedback. Bright without being noisy.",
+    "signatures": [
+      "Oversized rounded buttons (64 px and up) with thick outlines and a hard bottom shadow",
+      "Friendly rounded type, short words, often read aloud by the app",
+      "A mascot that reacts, celebrates and demonstrates the next step",
+      "Saturated primary colours with soft gradients; chunky illustration",
+      "Rewards as stars, badges and sounds; mistakes are gentle"
+    ],
+    "avoid": [
+      "Menus, settings and text instructions on the child's screens",
+      "Timers, failure states and competitive pressure for young children",
+      "Small targets, swipe gestures as the only input, ads or store links in reach"
+    ],
+    "axes": {
+      "shape": "Pills and circles with 24–48 px radius, thick 3–4 px outlines, characters built from a few rounded shapes; nothing pointed or thin.",
+      "finish": "Saturated flat colours with a soft top highlight, solid offset shadows (0 6 px 0 in a darker tone), subtle paper grain; 3D renders soft and matte.",
+      "palette": [
+        "#FFF7E6",
+        "#3B2F2F",
+        "#58CC02",
+        "#1CB0F6",
+        "#FFC800",
+        "#FF4B4B"
+      ],
+      "type": "Rounded bold sans (Baloo 2, Fredoka, Nunito) at 20–28 px, short sentences of 4–6 words, lowercase-friendly; numbers very large; voice replaces most text.",
+      "layout": "One activity per screen with a big central area, a mascot in a corner, and 2–3 large buttons at the bottom; a home button always in the same corner.",
+      "motion": "Exaggerated: squash and stretch on tap (150 ms down, 300 ms spring back), mascot jumps and cheers for 800 ms, confetti or stars burst; reduced motion keeps the colour change only.",
+      "ui": "Buttons min 64 px with a bottom shadow that compresses when pressed; progress as a path with pictures; no scrollbars; a parent gate for settings or purchases."
+    },
+    "mood": [
+      "cheerful",
+      "friendly",
+      "bouncy",
+      "sugar-coated"
+    ],
+    "pairs": [
+      "squash-stretch-cartoon",
+      "corporate-memphis",
+      "flat-vector"
+    ],
+    "make": [
+      "CSS: button with border 3 px solid <dark>, border-radius 24 px, box-shadow 0 6 px 0 <dark>; on active translateY(6 px) and shadow none.",
+      "Mascot as an SVG with 4–6 shapes and swap faces with a 100 ms cross-fade."
+    ]
+  },
+  {
+    "id": "e-ink-low-power",
+    "name": "E-ink and low-power UI",
+    "label_vi": "Mực điện tử · E-ink",
+    "aliases": [
+      "e-ink",
+      "e paper",
+      "epaper",
+      "kindle ui",
+      "low power ui",
+      "mực điện tử",
+      "giấy điện tử",
+      "e-ink"
+    ],
+    "family": "ui",
+    "media": [
+      "ui",
+      "graphic",
+      "type",
+      "motion"
+    ],
+    "origin": "Electrophoretic e-paper from MIT (1997) and E Ink, Sony's LIBRIe (2004) and the Kindle (2007); e-readers, watches and shelf labels: slow, monochrome, ultra-low power.",
+    "idea": "Design for a surface that is slow, monochrome and almost free to keep lit: strong black on light grey, few grey levels, no motion, and states that are legible even when the screen ghosts. Battery life is the main feature.",
+    "signatures": [
+      "Black on a light grey ground with 4–16 grey levels and no colour",
+      "Bold weights and generous size; hairlines and light weights disappear",
+      "Full refresh flashes and partial-refresh ghosting as accepted behaviour",
+      "No animation, no hover, no scrolling inertia; static states",
+      "Information density kept low; the screen updates only when data changes"
+    ],
+    "avoid": [
+      "Thin fonts below 400 weight, 1 px hairlines and sub-30 percent greys",
+      "Colour, gradients and glows; only monochrome exists (colour e-ink is the exception)",
+      "Continuous updates such as timers or spinners; they drain the battery and flicker"
+    ],
+    "axes": {
+      "shape": "Square or 4–6 px corners, 2 px rules, filled black icons with generous counters; bars as solid blocks of grey steps; simple silhouettes.",
+      "finish": "Flat monochrome: black, white and 2–3 greys at clearly separated values; a faint ghost of the previous frame is part of the medium; no shadows or gradients beyond stepped grey.",
+      "palette": [
+        "#E9E7DC",
+        "#1A1A1A",
+        "#6F6D66",
+        "#B9B6A8",
+        "#FFFFFF"
+      ],
+      "type": "A sturdy text face with a tall x-height (Literata, Bookerly, or a humanist sans at 400–700); body 18–20 px, line height 1.4; headers 24–32 px bold; no light or condensed cuts.",
+      "layout": "Single column, wide margins, 12–16 px spacing, toolbar as a row of large solid icons; dialogs as a bordered box with two large buttons; status in a corner in bold.",
+      "motion": "None: states swap with a full refresh (a 300 ms flash) or partial update; no transitions, no cursors blinking; progress shown as discrete steps.",
+      "ui": "Buttons as black bars with white text or 2 px outlined boxes; toggles as filled/unfilled squares; lists with a black selection bar and inverted text; no hover state."
+    },
+    "mood": [
+      "quiet",
+      "plain",
+      "patient",
+      "readable"
+    ],
+    "pairs": [
+      "ink",
+      "typewriter-mono",
+      "minimal"
+    ],
+    "make": [
+      "CSS: colors only #000, #555, #999 and the paper ground; borders 2 px; font-weight 500+; no transitions; update text in place instead of animating.",
+      "Test by converting a screenshot to greyscale with 4 levels (posterize) and checking every element survives."
+    ]
+  },
+  {
+    "id": "clinical-accessible",
+    "name": "Clinical and accessible UI",
+    "label_vi": "Rõ ràng và tiếp cận được · Accessible",
+    "aliases": [
+      "accessible ui",
+      "inclusive design",
+      "gov uk style",
+      "nhs ui",
+      "wcag first",
+      "plain ui",
+      "tiếp cận được",
+      "rõ ràng",
+      "dễ đọc"
+    ],
+    "family": "ui",
+    "media": [
+      "ui",
+      "type",
+      "graphic",
+      "motion"
+    ],
+    "origin": "GOV.UK (2013) and NHS online services, WCAG 2.1 and 2.2 (2018, 2023) and Microsoft's inclusive design (2016): plain words, big targets, high contrast, nothing decorative.",
+    "idea": "Services that everyone must be able to use: plain language, one question per page, large well-labelled targets, visible focus and high contrast. Decorations are removed not for style but because they cost attention and comprehension.",
+    "signatures": [
+      "Plain words, short sentences, one question or task per page",
+      "Black text at 4.5:1 or more, a large body size (19 px in GOV.UK), real labels above fields",
+      "Large targets (24 px minimum, 44 px preferred) with a visible focus ring",
+      "No meaning carried by colour alone; errors summarised at the top and linked to fields",
+      "System or a highly legible sans; no text in images; nothing blinks"
+    ],
+    "avoid": [
+      "Placeholder text as a label, icon-only buttons without names, disabled submit buttons with no reason",
+      "Low contrast grey body text and thin light weights",
+      "Animation that moves content or blocks reading; respect reduced motion always"
+    ],
+    "axes": {
+      "shape": "Square or 2–4 px corners, 2 px solid borders, large checkboxes and radios, a thick 3 px focus outline; plain list and table structures.",
+      "finish": "Flat, matte, untextured: white or off-white ground, black text, one link blue (#0B5CAB) and one error red; no shadows, gradients or imagery that is not informative.",
+      "palette": [
+        "#FFFFFF",
+        "#1F2933",
+        "#0B5CAB",
+        "#D43518",
+        "#F3F4F6",
+        "#FFDD00"
+      ],
+      "type": "System sans, Arial or a humanist grotesque at 400 and 700 only; body 19 px, line height 1.3 (1.5–1.6 on wide columns); headings 24–48 px bold with real heading levels; no justified text.",
+      "layout": "Single column max 40 English characters wide (about 630 px), one thing per page, back link top-left, green action button bottom-right; labels above inputs; 10 px spacing minimum.",
+      "motion": "None by default; if used, short (150–250 ms), never autoplaying longer than 5 s and off under prefers-reduced-motion; no parallax; scroll to the error summary instantly.",
+      "ui": "Buttons 46 px tall with a clear active state; inputs with a 2 px border and visible focus; checkboxes 24 px minimum; errors in text with the field; a skip link; proper ARIA roles."
+    },
+    "mood": [
+      "clear",
+      "readable",
+      "trustworthy",
+      "honest"
+    ],
+    "pairs": [
+      "swiss-style",
+      "ui-grotesque",
+      "signage-wayfinding"
+    ],
+    "make": [
+      "Test contrast (4.5:1 text, 3:1 UI), zoom to 200 percent, keyboard-only use and a screen reader on each flow.",
+      "HTML: label for every input, button elements for actions, aria-describedby for hints, a focus-visible outline of 3 px in the accent."
+    ]
+  }
+]

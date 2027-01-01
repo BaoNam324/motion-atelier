@@ -1,0 +1,1292 @@
+[
+  {
+    "id": "kodachrome",
+    "name": "Kodachrome",
+    "label_vi": "Kodachrome · phim đảo ảnh",
+    "aliases": [
+      "kodachrome look",
+      "slide film",
+      "phim đảo ảnh",
+      "1970s slide",
+      "chrome film",
+      "kodak slide"
+    ],
+    "family": "photo-film",
+    "media": [
+      "photo",
+      "video",
+      "graphic",
+      "motion"
+    ],
+    "origin": "Kodak's Kodachrome (1935–2009), the first successful colour reversal film, processed in a special K-14 line; the last lab closed in 2010.",
+    "idea": "A slide on a light table: saturated but accurate reds and yellows, deep cobalt skies, fine grain and shadows that stay dark.",
+    "signatures": [
+      "Rich, slightly warm reds and golden yellows: the 'Kodachrome red'",
+      "Deep cobalt sky, not cyan; shadows cool but not blue-shifted",
+      "Very fine grain at ISO 25–64; detail holds in the dark tones",
+      "High saturation with a contrasty S-curve; no halation",
+      "Neutral skin with a slight yellow warmth"
+    ],
+    "avoid": [
+      "Faded yellow-brown 'vintage' wash: Kodachrome was the opposite, saturated and stable",
+      "Brown sepia plus grain and vignette on everything; that is a faded print, not a slide",
+      "Over-exposed pastel look; Kodachrome holds its blacks",
+      "Calling any warm film look Kodachrome; it is sharp, saturated and clean"
+    ],
+    "axes": {
+      "shape": "Simplified, graphic shapes; the saturation reads best with a few large colour masses. Keep outlines crisp, no soft edges.",
+      "finish": "Grain 1–2% fine; S-curve with blacks at 5–8% and whites at 95–98%; saturation +10–20%; warm shift R +5%, B –5%; greens toward yellow; no halation; vignette 10–15%. Palette order: shadows, mids, highs, skin, accent.",
+      "palette": [
+        "#232B3A",
+        "#C48A5A",
+        "#F7E8C8",
+        "#D9A27A",
+        "#C8322B"
+      ],
+      "type": "Mid-century grotesque or a serif in wide-tracked caps; type in white or black on a flat colour block.",
+      "layout": "Slide frame: image full-bleed with a thin dark border, caption outside in small text; one saturated colour as the anchor.",
+      "motion": "Held compositions with slow lateral pans and push-ins of 4–8 s; dissolves 800–1200 ms, slide-projector rhythm; no fast zooms.",
+      "ui": "Cards as slides: image inside a 2 px dark frame, text on a neutral panel below. State cues by a warm highlight bar; no glow on type."
+    },
+    "mood": [
+      "vivid",
+      "sunlit",
+      "nostalgic"
+    ],
+    "make": [
+      "CSS/SVG: feColorMatrix for saturation 1.15 and a warm shift, feComponentTransfer S-curve table, feTurbulence grain baseFrequency 0.9 opacity 0.04, vignette via a radial-gradient overlay.",
+      "three.js: post pass with saturation 1.15, contrast 1.1, a 5%/–5% R/B shift and 0.04 grain; no bloom. Shoot: stock discontinued in 2009; emulate with low ISO, daylight WB and a warm grade."
+    ],
+    "pairs": [
+      "ektachrome-slide",
+      "portra-film"
+    ]
+  },
+  {
+    "id": "portra-film",
+    "name": "Kodak Portra",
+    "label_vi": "Portra · phim âm bản",
+    "aliases": [
+      "portra",
+      "portra 400",
+      "kodak portra",
+      "phim âm bản",
+      "portrait film",
+      "natural colour negative"
+    ],
+    "family": "photo-film",
+    "media": [
+      "photo",
+      "video",
+      "graphic",
+      "motion"
+    ],
+    "origin": "Kodak Professional Portra, introduced in 1998 as a family of colour negative films rated for skin tones under mixed light.",
+    "idea": "Colour negative built for skin: creamy highlights, warm lifted blacks and colours held just under saturation so nothing fights the face.",
+    "signatures": [
+      "Creamy, peachy skin with no red blotches: the reference 'Portra skin'",
+      "Lifted blacks that are warm, not grey; low overall contrast",
+      "Muted greens and blues, a soft yellow-cream cast in highlights",
+      "Very fine grain (160) to fine (400); generous highlight latitude",
+      "No halation; vignette minimal"
+    ],
+    "avoid": [
+      "Faded yellow-brown and heavy grain: Portra is clean, low-contrast and only slightly warm",
+      "Pushing saturation on a Portra look; colours stay under-saturated",
+      "Crushed blacks; the shadows must stay open and warm",
+      "Cool-blue shadows; the cast is warm throughout"
+    ],
+    "axes": {
+      "shape": "Soft, organic shapes; Portra carries portraits, fabric and foliage. Keep edges gentle, nothing metallic or sharp.",
+      "finish": "Grain fine (1–2% at 400); blacks lifted to 6–10%; saturation –10–15%; soft S-curve; highlights R +3%, B –4% toward cream; shadows warm (R +2%, G +1%); no halation; vignette minimal. Palette order: shadows, mids, highs, skin, accent.",
+      "palette": [
+        "#3A302A",
+        "#9C8E7E",
+        "#F5E6D0",
+        "#E8B89A",
+        "#A8B08C"
+      ],
+      "type": "Humanist sans or a light serif at regular weight, generous line height; type warm dark grey, never black.",
+      "layout": "Portrait-centred, shallow depth of field, 4:5 or square crop; negative space warm and soft; captions small.",
+      "motion": "Held compositions, slow dolly and handheld drift 6–10 s; dissolves 600–1000 ms; shallow focus pulls 400–800 ms; a gentle pace.",
+      "ui": "Panels in cream with warm grey text; controls soft-edged, 6–8 px radius; selected state by a peach fill, no harsh outlines."
+    },
+    "mood": [
+      "gentle",
+      "warm",
+      "clean"
+    ],
+    "make": [
+      "CSS/SVG: feColorMatrix saturation 0.85 with a warm shift, feComponentTransfer linear slope 0.9 intercept 0.04 to lift blacks, feTurbulence grain baseFrequency 0.95 opacity 0.06.",
+      "three.js: post pass with saturation 0.85, lifted blacks (lift 0.04) and a warm gain. Shoot: Portra 400 rated at 200 (+1 stop), daylight, no filter, exposed for the shadows so highlights roll off cream."
+    ],
+    "pairs": [
+      "kodachrome",
+      "overcast-soft",
+      "golden-hour"
+    ]
+  },
+  {
+    "id": "cinestill-800t",
+    "name": "CineStill 800T",
+    "label_vi": "CineStill 800T · phim đèn sợi đốt",
+    "aliases": [
+      "cinestill",
+      "800t",
+      "tungsten film",
+      "vision 3",
+      "phim đèn sợi đốt",
+      "red halation"
+    ],
+    "family": "photo-film",
+    "media": [
+      "photo",
+      "video",
+      "graphic",
+      "motion"
+    ],
+    "origin": "CineStill 800T (from 2012–13): tungsten motion-picture film repackaged for still cameras; with the anti-halation backing removed, highlights bloom red.",
+    "idea": "A motion-picture stock in a still camera: tungsten-balanced neon nights, cyan shadows and a red glow around every bright light.",
+    "signatures": [
+      "Red halation around highlights: street lights, neon, candles glow red",
+      "Tungsten balance 3200 K: warm amber practicals, deep blue shadows under mixed light",
+      "Saturated neon colours, cyan and magenta especially",
+      "Medium grain at 800 ISO; moderate contrast with open shadows",
+      "Daylight scenes turn blue unless an 85B filter is used"
+    ],
+    "avoid": [
+      "Red halation spread over mid-tones; it belongs only at highlights above 85% luminance",
+      "Cyan and magenta everywhere plus halos on every edge: one light source should dominate",
+      "Tungsten look in daylight without the blue shift; that is a mistake, not a look",
+      "Grain as heavy as Tri-X pushed; 800T is medium"
+    ],
+    "axes": {
+      "shape": "Night city geometry: vertical signs, reflections, wet surfaces. Keep shapes simple and let the colour do the work.",
+      "finish": "Grain 3–5% medium; contrast moderate; saturation +10–15%; black point 4–6%; halation on highlights above 85% luminance, blur 8–16 px, red +20–30%; vignette 15–20%; WB tungsten 3200 K. Palette order: shadows, mids, highs, skin, accents.",
+      "palette": [
+        "#1E2A3E",
+        "#C4884A",
+        "#F5D5B8",
+        "#C89078",
+        "#2E8C8C",
+        "#C83A6A"
+      ],
+      "type": "Neon-sign script or a grotesque with wide tracking; type in warm white on a dark panel, no glow on text.",
+      "layout": "Light source as the focal point, halation framing it; subject off-centre; a warm/cool split across the frame.",
+      "motion": "Handheld with gentle float, slow push-ins 4–8 s, focus pulls 300–600 ms; cuts on the beat in music work; dissolves 500–800 ms.",
+      "ui": "Dark panels with warm white text; accent from one neon colour (cyan or magenta, not both); selected state by a warm bar; text never over halation."
+    },
+    "mood": [
+      "neon",
+      "nocturnal",
+      "cinematic"
+    ],
+    "make": [
+      "CSS/SVG: feColorMatrix warm shift (R +0.1, B –0.15), feTurbulence grain 0.05; halation: extract luminance above 0.85, feGaussianBlur stdDeviation 6, tint red, feBlend screen.",
+      "three.js: bright-pass threshold 0.8, Gaussian blur, red tint, additive blend for halation; tungsten WB shift. Shoot: CineStill 800T rated 800, tungsten light, C-41; 85B filter in daylight."
+    ],
+    "pairs": [
+      "neon-night-rain",
+      "cyberpunk",
+      "teal-orange-grade"
+    ]
+  },
+  {
+    "id": "ektachrome-slide",
+    "name": "Ektachrome",
+    "label_vi": "Ektachrome · phim đảo ảnh E-6",
+    "aliases": [
+      "ektachrome",
+      "e-6 slide",
+      "e100",
+      "phim đảo ảnh E-6",
+      "kodak ektachrome",
+      "slide film"
+    ],
+    "family": "photo-film",
+    "media": [
+      "photo",
+      "video",
+      "graphic",
+      "motion"
+    ],
+    "origin": "Kodak's Ektachrome, from the 1940s: a colour reversal film processable outside the factory, on the E-6 process since the late 1970s; relaunched as E100 in the late 2010s.",
+    "idea": "A clean, cool slide: accurate saturated colour, a neutral-to-cool cast, high contrast with little latitude and very fine grain.",
+    "signatures": [
+      "Clean saturated colour with a neutral to slightly cool cast",
+      "Deep Ektachrome blue in skies, true greens, no warm vintage shift",
+      "High contrast with hard highlights: over-expose half a stop and the detail is gone",
+      "Very fine grain at ISO 100; no halation",
+      "Deep blacks and crisp detail; a technical, unromantic look"
+    ],
+    "avoid": [
+      "Warm, faded 'retro' wash: Ektachrome is cool and accurate",
+      "Lifted blacks and vignette as 'slide look'; slides are deep and clean",
+      "Over-saturating to neon; the palette is true, not boosted",
+      "Soft focus or glow; reversal film is sharp"
+    ],
+    "axes": {
+      "shape": "Crisp, well-defined shapes and hard edges; the look rewards clear subjects and graphic composition.",
+      "finish": "Grain 0.5–1%, very fine; contrast high with blacks at 2–4% and whites at 98–100%; saturation +5–10%; cool shift B +3%, R –2%; no halation; vignette none. Palette order: shadows, mids, highs, skin, accent.",
+      "palette": [
+        "#1A2438",
+        "#7F8C8A",
+        "#F0F4F4",
+        "#D9A583",
+        "#2E5C8A"
+      ],
+      "type": "Swiss-style grotesque or a technical sans; neutral black on white or the reverse, tabular numerals.",
+      "layout": "Full-bleed image with a crisp white or black slide frame; caption small in a corner; the subject sharp and centred.",
+      "motion": "Long held shots 6–12 s, slow lateral pans, dissolves 1000–1500 ms, no handheld drift; zooms slow and deliberate.",
+      "ui": "Crisp white panels with black text, 0–2 px radius, hairline borders; selected state by a deep blue fill; no textures."
+    },
+    "mood": [
+      "clean",
+      "cool",
+      "precise"
+    ],
+    "make": [
+      "CSS/SVG: feColorMatrix saturation 1.08 with a cool shift (B +0.03, R –0.02), feComponentTransfer steep S-curve, feTurbulence grain baseFrequency 1.2 opacity 0.03; no vignette.",
+      "Shoot: Ektachrome E100 rated 100, daylight, E-6; expose for the highlights (–1/3 stop) to protect them. Digitally: keep blacks deep, no halation, grain almost invisible."
+    ],
+    "pairs": [
+      "kodachrome",
+      "golden-hour"
+    ]
+  },
+  {
+    "id": "tri-x-bw",
+    "name": "Tri-X black and white",
+    "label_vi": "Tri-X · đen trắng",
+    "aliases": [
+      "tri-x",
+      "kodak tri-x",
+      "black and white film",
+      "đen trắng",
+      "35mm bw",
+      "photojournalism"
+    ],
+    "family": "photo-film",
+    "media": [
+      "photo",
+      "video",
+      "graphic",
+      "motion"
+    ],
+    "origin": "Kodak Tri-X (1954): the photojournalist's 35 mm black-and-white film, often pushed to 1600 in dim light; the look of the street-photography tradition.",
+    "idea": "The working press film: visible grain, deep blacks that keep shadow detail, bright whites, and a long tone scale that survives bad light.",
+    "signatures": [
+      "Visible grain in mid-tones and skies, coarser when pushed",
+      "Deep blacks with open shadow detail; bright whites that roll off",
+      "Slight glow around hard light sources (halation)",
+      "Neutral to slightly warm greys; no colour cast",
+      "Long tonal scale: mid-grey dominates, contrast moderate"
+    ],
+    "avoid": [
+      "Desaturation alone: Tri-X has grain, a specific curve and halation",
+      "Pure black and white clipping: the shadow detail must survive",
+      "Monochrome plus digital noise: film grain is clumpy, not pixel noise",
+      "Blue or sepia toning: Tri-X is neutral"
+    ],
+    "axes": {
+      "shape": "Documentary shapes: honest, unarranged; the grain wants real texture in walls, cloth and skin. No vector edges.",
+      "finish": "Grain 5–8% at 400 (12% pushed to 1600); blacks 3–6%, whites 95–99%; moderate contrast; halation soft 2–4 px around light sources; vignette 10–15%; gamma 0.9. Palette order: shadows, mids, highs, skin, accent.",
+      "palette": [
+        "#141414",
+        "#6E6E6A",
+        "#E8E6E0",
+        "#A8A49C",
+        "#B23A2E"
+      ],
+      "type": "Typewriter mono or a news grotesque, caps for captions; black on white; tabular figures for dates.",
+      "layout": "Frame-edge compositions, tilted horizons allowed, subject anywhere; caption as a cut line; white border of a print.",
+      "motion": "Handheld documentary: follow focus, quick reframes, 1–3 s shots; whip pans and hard cuts; 180° shutter, natural motion blur.",
+      "ui": "White paper panels with black type, 0 radius, hairline rules; states by a black fill or a red accent (safelight). No soft shadows."
+    },
+    "mood": [
+      "gritty",
+      "honest",
+      "urgent"
+    ],
+    "make": [
+      "CSS: filter: grayscale(1) contrast(1.15) brightness(1.02). SVG: feColorMatrix saturate 0, feComponentTransfer S-curve, feTurbulence grain baseFrequency 0.8 numOctaves 3, blended multiply at 0.08.",
+      "Shoot: Tri-X 400 rated 400 or pushed to 1600 in D-76 or HC-110; expose for the shadows. Motion: 180° shutter, handheld follow focus, 1–3 s shots."
+    ],
+    "pairs": [
+      "high-contrast-bw",
+      "noir",
+      "bleach-bypass"
+    ]
+  },
+  {
+    "id": "high-contrast-bw",
+    "name": "High-contrast black and white",
+    "label_vi": "Đen trắng tương phản cao",
+    "aliases": [
+      "high contrast bw",
+      "noir photography",
+      "đen trắng tương phản cao",
+      "hard bw",
+      "graphic bw",
+      "chiaroscuro photo"
+    ],
+    "family": "photo-film",
+    "media": [
+      "photo",
+      "video",
+      "graphic",
+      "motion",
+      "ui"
+    ],
+    "origin": "Hard-printed black and white of modernist and press photography (Bill Brandt, W. Eugene Smith, 1930s–60s), and the graphic contrast of film noir.",
+    "idea": "Black and white with almost nothing between: shapes read as ink, shadows go to solid black and the few greys are only transitions.",
+    "signatures": [
+      "Solid black shadows and clean white highlights; mid-tones under 20% of the frame",
+      "Hard light: one source, sharp shadow edges, silhouettes as the main shape",
+      "Graphic composition: diagonals, strong negative space, few elements",
+      "Grain visible but finer than the shapes; detail traded for mass",
+      "No halation, no vignette: the frame is cut like a print"
+    ],
+    "avoid": [
+      "Grey fog and muddy mid-tones; it must commit to black and white",
+      "HDR-style detail recovery in shadows and highlights: let them clip",
+      "Desaturate plus a contrast slider, which produces noisy grey mid-tones",
+      "Soft light: the look needs a hard source"
+    ],
+    "axes": {
+      "shape": "Reduce the subject to 2–3 big masses with a clean silhouette; everything inside a shadow disappears. Shapes must survive as a stencil.",
+      "finish": "Grain 4–6% fine; blacks 0–2%, whites 98–100%; gamma 0.8 compressing mid-tones; clarity +20–30%; halation none; vignette 10–15%. Palette order: black, dark grey, light grey, white, accent.",
+      "palette": [
+        "#000000",
+        "#4A4A4A",
+        "#B0B0B0",
+        "#FFFFFF",
+        "#B23A2E"
+      ],
+      "type": "Heavy grotesque or Didone in caps; white on black or black on white; no grey type.",
+      "layout": "Diagonal or split frame: the subject in one half, black in the other; type set large and aligned to an edge.",
+      "motion": "Hard cuts, snap zooms, static graphic frames with 400–800 ms holds; motion only as a fast pan that ends in a still; no dissolves.",
+      "ui": "Black and white blocks with no radius; buttons invert on hover; one red accent as the only state cue; text at 100% contrast, no shadows."
+    },
+    "mood": [
+      "stark",
+      "graphic",
+      "dramatic"
+    ],
+    "make": [
+      "CSS: filter: grayscale(1) contrast(2) brightness(0.95). SVG: feColorMatrix saturate 0, feComponentTransfer gamma 0.7, feTurbulence grain opacity 0.06; no blur.",
+      "Shoot: hard side or back light, expose –1/3 stop, print on high-contrast paper or raise contrast in the mono profile; let the shadows clip."
+    ],
+    "pairs": [
+      "tri-x-bw",
+      "noir",
+      "ink"
+    ]
+  },
+  {
+    "id": "lomography",
+    "name": "Lomography",
+    "label_vi": "Lomography · chụp bừa",
+    "aliases": [
+      "lomo",
+      "lomography",
+      "lc-a",
+      "chụp bừa",
+      "toy camera",
+      "light leak"
+    ],
+    "family": "photo-film",
+    "media": [
+      "photo",
+      "video",
+      "graphic",
+      "motion"
+    ],
+    "origin": "The Lomographic Society (Vienna, 1992) built around the Soviet LOMO LC-A camera (1984): shoot without thinking, embrace the flaws.",
+    "idea": "A cheap camera's defects as a style: heavy vignette, over-saturated colour, light leaks and crooked framing, taken fast and unedited.",
+    "signatures": [
+      "Heavy dark vignette from a small lens, corners losing 25–35% brightness",
+      "Over-saturated colour with a slight colour shift toward the edges",
+      "Light leaks in orange or yellow along an edge, from worn seals",
+      "Soft, low-resolution corners, visible flare, crooked horizon",
+      "Casual, unplanned framing: the subject off-centre, anything goes"
+    ],
+    "avoid": [
+      "The same light-leak stripe over every frame; a leak is an accident, one frame in ten",
+      "Just saturation plus vignette and calling it Lomo: the flaws must vary",
+      "Digital sharpness and clean edges; the corners should be soft",
+      "Staged perfect composition; the style is the snapshot"
+    ],
+    "axes": {
+      "shape": "Snapshot geometry: square or 3:2 frames, tilted, cropped through objects, foreground blocking part of the view; no studio arrangement.",
+      "finish": "Grain 4–6%; saturation +20–30%; vignette corners –25–35%; light leak orange at 10–25% on one edge; corner softness 2–4 px blur; contrast moderate; white balance off. Palette order: shadows, mids, highs, skin, accent.",
+      "palette": [
+        "#2A1F3C",
+        "#2E8C8C",
+        "#E8E07A",
+        "#C8763A",
+        "#E86A2E"
+      ],
+      "type": "Handwritten marker or a chunky display, tilted 2–4°, on a coloured strip; casual caps.",
+      "layout": "Collage of overlapping square prints on a cork board or a plain wall; white borders 3–4 px, random rotation, captions handwritten.",
+      "motion": "Snappy, unsteady: 1–2 s shots, whip pans, random zoom; light leaks flicker in on cuts; no slow dissolves, flash freezes motion.",
+      "ui": "Print-style cards with white borders and a drop shadow, slight rotation on hover; states by a coloured tape strip; text short and bold."
+    },
+    "mood": [
+      "spontaneous",
+      "vivid",
+      "playful"
+    ],
+    "make": [
+      "CSS: radial-gradient vignette at 30%, filter: saturate(1.3) contrast(1.05), an orange linear-gradient overlay with mix-blend-mode: screen at 0.2 opacity, corner blur via mask.",
+      "Shoot: LOMO LC-A or a toy camera, ISO 200–400 colour negative, direct flash, do not meter; let worn seals leak."
+    ],
+    "pairs": [
+      "polaroid-instant",
+      "cross-processed",
+      "double-exposure"
+    ]
+  },
+  {
+    "id": "polaroid-instant",
+    "name": "Polaroid instant",
+    "label_vi": "Polaroid · ảnh chụp liền",
+    "aliases": [
+      "polaroid",
+      "instant film",
+      "sx-70",
+      "ảnh chụp liền",
+      "600 film",
+      "integral film"
+    ],
+    "family": "photo-film",
+    "media": [
+      "photo",
+      "video",
+      "graphic",
+      "motion",
+      "ui"
+    ],
+    "origin": "Edwin Land's Polaroid Land Camera (1948), the folding SX-70 (1972) and the boxy 600 cameras: a print that develops in a minute.",
+    "idea": "The print as an object: a milky, low-contrast image inside a thick white frame, still developing, with chemistry unevenness as part of the picture.",
+    "signatures": [
+      "Square image in a white frame with a wide bottom band",
+      "Milky whites, lifted blacks, low contrast, slightly green or blue cast",
+      "Uneven development: blotches, blue where it was cold, yellow where hot",
+      "Soft detail with a faint texture from the chemistry",
+      "Fingerprints and a hand-written date in the bottom band"
+    ],
+    "avoid": [
+      "Pure white frame and pure black image: Polaroid is milky and lifted",
+      "A brown sepia wash; the cast is cool green-blue, not warm",
+      "The same perfect frame on every image; development varies",
+      "Sharp digital detail; the print is soft"
+    ],
+    "axes": {
+      "shape": "Square 1:1 image area inside a 4:3.4 print; frame 8% of the width, bottom band 2.5× the side. Rounded corners of 4 mm, a thick card.",
+      "finish": "No grain but chemistry mottling 2–3%; whites #E6E8E0, blacks lifted 8–12%; contrast –20%; softness 1–2 px blur; cast green in mids (G +5%), blue in shadows (B +4%); vignette 5–10%. Palette order: shadows, mids, highs, skin, accent.",
+      "palette": [
+        "#2E2E30",
+        "#8E9288",
+        "#E6E8E0",
+        "#C8A48C",
+        "#2E6E9C"
+      ],
+      "type": "Handwritten or a rounded sans for the caption in the bottom band, small; dates as digits, casual.",
+      "layout": "Print centred on a dark table or pinned to a wall; several prints stacked with 1–2 cm of frame visible; the image low in the frame.",
+      "motion": "Held static shots 3–6 s; the development reveal animates from white to image over 60–90 s in reality, 2–4 s digitally; shake the print, do not wave it.",
+      "ui": "Cards as Polaroid prints: white frame, square image, caption below; rotation ±2°; selected state by a paper clip or tape, not a glow."
+    },
+    "mood": [
+      "intimate",
+      "soft",
+      "imperfect"
+    ],
+    "make": [
+      "CSS: container with 8% side padding and 2.5× at the bottom, background #E6E8E0, box-shadow 2px 3px 6px rgba(0,0,0,.3); image filter: saturate(0.85) contrast(0.9) brightness(1.05) hue-rotate(-6deg).",
+      "SVG: feColorMatrix saturate 0.85 with a green/blue shift, feGaussianBlur 1, feTurbulence baseFrequency 0.02 for mottling. Shoot: SX-70 or 600 camera, warm develop for yellow, cold for blue."
+    ],
+    "pairs": [
+      "lomography",
+      "cross-processed",
+      "cozy"
+    ]
+  },
+  {
+    "id": "infrared-film",
+    "name": "Infrared film",
+    "label_vi": "Phim hồng ngoại",
+    "aliases": [
+      "infrared photography",
+      "ir film",
+      "phim hồng ngoại",
+      "white foliage",
+      "kodak hie",
+      "aerochrome"
+    ],
+    "family": "photo-film",
+    "media": [
+      "photo",
+      "video",
+      "graphic",
+      "motion"
+    ],
+    "origin": "Robert W. Wood's first infrared photographs (1910), Kodak infrared emulsions from the 1930s for aerial survey, then the white-foliage look of fine-art photography.",
+    "idea": "Record what the eye cannot see: foliage glows white, skies go black, skin turns ghostly and the halation blooms, with a focus shift that makes everything dreamlike.",
+    "signatures": [
+      "Foliage and grass white or pink (the Wood effect); sky and water black",
+      "Ghostly pale skin with dark veins and near-black eyes",
+      "Strong halation: highlights bleed into a soft glow",
+      "Heavy grain and a soft focus from the infrared focus shift",
+      "Colour IR swaps channels: pink foliage, blue sky (Aerochrome)"
+    ],
+    "avoid": [
+      "Purple sky and pink leaves painted on: the look comes from a channel swap, not a hue shift",
+      "Even foliage glow: leaves need direct sun to glow, shaded foliage stays dark",
+      "Sharp digital infrared with no halation and no grain",
+      "Keeping the sky blue; without a swap it must go black"
+    ],
+    "axes": {
+      "shape": "Simplified into masses of white foliage and black sky; silhouettes matter more than interior detail. Shoot into the sun for the strongest glow.",
+      "finish": "Grain 8–12% coarse; blacks 0–3%, whites 96–100%; halation 6–12 px around highlights; softness 1–2 px; over-expose +1 stop for white foliage; deep red (R72) filter for the full effect, orange for less. Palette order: shadows, mids, highs, skin, accent.",
+      "palette": [
+        "#0A0A0A",
+        "#6E6E68",
+        "#F4F4F0",
+        "#E8D5C8",
+        "#E87A9C"
+      ],
+      "type": "Light serif or a humanist sans with airy tracking; type dark on the white foliage areas or light on black sky.",
+      "layout": "Landscape and figure against a black sky; horizon high or low, foliage filling one side; strong graphic masses.",
+      "motion": "Slow pans and handheld drift 5–10 s; dissolves 1000–1500 ms; focus pulls slow and soft; a dreamlike tempo.",
+      "ui": "Black and white with one pink accent for state; panels flat with no shadow; text large and airy."
+    },
+    "mood": [
+      "eerie",
+      "dreamlike",
+      "otherworldly"
+    ],
+    "make": [
+      "Canvas: swap R and B channels, blend a blurred luminance copy for halation, boost contrast, add coarse grain. three.js: channel-swap pass, bright-pass blur for halation, 0.1 grain.",
+      "Shoot: Kodak or Rollei IR film with an R72 filter, over-expose +1 stop, focus slightly closer than the mark; or a converted camera with a visible-blocking filter."
+    ],
+    "pairs": [
+      "high-contrast-bw",
+      "double-exposure",
+      "dreamcore"
+    ]
+  },
+  {
+    "id": "tilt-shift",
+    "name": "Tilt-shift",
+    "label_vi": "Tilt-shift · mô hình thu nhỏ",
+    "aliases": [
+      "tilt shift",
+      "miniature effect",
+      "mô hình thu nhỏ",
+      "miniature faking",
+      "diorama effect",
+      "shift lens"
+    ],
+    "family": "photo-film",
+    "media": [
+      "photo",
+      "video",
+      "graphic",
+      "motion",
+      "ui"
+    ],
+    "origin": "Tilt and swing on large-format cameras (Scheimpflug principle, 1904); the miniature-faking look became a photography trend in the 2000s.",
+    "idea": "A high view over a real scene with a narrow focus band: the eye reads anything seen from above with tiny depth of field as a model.",
+    "signatures": [
+      "A sharp horizontal or slightly tilted focus band, 10–20% of the frame",
+      "Blur rising steeply above and below the band, not a linear ramp",
+      "High angle: 45–60° down onto streets, crowds, rail yards",
+      "Saturation and contrast pushed 15–25% toward a toy look",
+      "Smooth round bokeh and few depth cues beyond the blur"
+    ],
+    "avoid": [
+      "A linear blur gradient from top to bottom: the band must be sharp and the falloff steep",
+      "Using it on eye-level portraits; the miniature needs height",
+      "Saturation alone; it works only with the band and the angle",
+      "Mistaking a smooth gradient blur for the lens; real tilt is a flat plane of focus"
+    ],
+    "axes": {
+      "shape": "Real-world geometry seen small: cars, platforms, crowds become the 'props'. Keep the band on the story, the rest as soft mass.",
+      "finish": "Focus band 10–20% of the height; blur radius 15–25 px at 1080p outside the band, transition within 10–15% of height; saturation +15–25%; contrast +5–10%; no halation; bokeh smooth and round. Palette order: shadows, mids, highs, skin, accent.",
+      "palette": [
+        "#1E2A3E",
+        "#5A8A3C",
+        "#F4F0E4",
+        "#E8B49A",
+        "#D95A3A"
+      ],
+      "type": "Rounded sans or a model-kit label style; small, centred, on a pale strip.",
+      "layout": "Band on the lower third or the main action; 3:2 or 16:9 frame; the top and bottom as blurred 'stage'.",
+      "motion": "Slow orbital moves of 8–12 s and time-lapse with strobing subjects (12–24 fps from intervals); smooth ease-in-out, no handheld; speed ramps on the band.",
+      "ui": "Only a band of the viewport in focus; text kept inside the sharp band; controls flat, saturated, 4 px radius; selected by a saturated fill."
+    },
+    "mood": [
+      "playful",
+      "model-like",
+      "curious"
+    ],
+    "make": [
+      "CSS: two stacked copies of the image, the lower blurred 8–12 px, the upper sharp and masked by a linear-gradient mask with a flat plateau; filter: saturate(1.2) contrast(1.1).",
+      "three.js: BokehPass with focus on the band and maxblur 0.01, or a two-layer mask pass. Shoot: tilt lens tilted 8° from 45–60° above, wide open (f/2.8–f/4), manual focus on the band."
+    ],
+    "pairs": [
+      "miniature-diorama",
+      "voxel",
+      "cozy"
+    ]
+  },
+  {
+    "id": "double-exposure",
+    "name": "Double exposure",
+    "label_vi": "Phơi sáng kép · double exposure",
+    "aliases": [
+      "double exposure",
+      "phơi sáng kép",
+      "multiple exposure",
+      "silhouette portrait",
+      "superimposition",
+      "double image"
+    ],
+    "family": "photo-film",
+    "media": [
+      "photo",
+      "video",
+      "graphic",
+      "motion"
+    ],
+    "origin": "Spirit photographs of the 1860s, avant-garde photomontage of the 1920s and in-camera double exposures, revived as a silhouette-portrait trend in the 2010s.",
+    "idea": "Two exposures share one frame so that light adds: a silhouette filled with a landscape, or two scenes merged where the brighter areas win.",
+    "signatures": [
+      "Two images in one frame, one living inside the other: a profile filled with a forest",
+      "Densities add: highlights of one open up the other, shadows stack to black",
+      "Low-contrast inputs so the blend keeps detail in both",
+      "Edges soft where the two meet; no cut-out line",
+      "Often monochrome or a limited palette so the two layers read as one"
+    ],
+    "avoid": [
+      "A 50/50 ghosted overlay: it reads as a mistake, not a double exposure",
+      "Two similar images stacked; the pairing should contrast texture and shape",
+      "Hard masks and visible edges between the layers",
+      "Opposite colour casts on the two layers; they must share a palette"
+    ],
+    "axes": {
+      "shape": "A strong dark silhouette (profile, hand, bottle) as the container, with a textured scene inside; keep the container's edge clean.",
+      "finish": "Grain 3–5%; contrast low in each layer (black 8%, white 92%); blend by luminance key (lighter wins) or screen; silhouette mask with a 2–4 px soft edge; halation none. Palette order: shadows, mids, highs, skin, accent.",
+      "palette": [
+        "#0E0E10",
+        "#7A746C",
+        "#F4F2EC",
+        "#C8A48C",
+        "#E8A070"
+      ],
+      "type": "Light serif or a thin sans, wide tracking; small caps in a corner, on the darkest mass.",
+      "layout": "Container shape centred, filling 60–70% of the frame; ground dark or flat white; one focal area inside the silhouette.",
+      "motion": "Long dissolves 1200–2000 ms as the layers trade; slow parallax where the inner image moves inside the still silhouette (8–12 s loops); slow push-ins.",
+      "ui": "Cards as silhouettes filled with an image; text outside the silhouette; hover shifts the inner image 5–10 px; selected state by a lighter inner image."
+    },
+    "mood": [
+      "poetic",
+      "layered",
+      "mysterious"
+    ],
+    "make": [
+      "CSS: two layers with mix-blend-mode: screen (or lighten), the top layer clipped by a silhouette mask (mask-image), 2–4 px feather via mask blur; both layers filter: contrast(0.9).",
+      "Canvas: composite = 1 – (1 – a)(1 – b) per channel for the in-camera add, or a luminance key; add 3% grain. Shoot: expose the same frame twice, each at –1 stop, first a dark ground with a bright silhouette gap."
+    ],
+    "pairs": [
+      "light-painting",
+      "surrealism",
+      "infrared-film"
+    ]
+  },
+  {
+    "id": "light-painting",
+    "name": "Light painting",
+    "label_vi": "Vẽ bằng ánh sáng",
+    "aliases": [
+      "light painting",
+      "light drawing",
+      "vẽ bằng ánh sáng",
+      "long exposure light",
+      "steel wool",
+      "light trail"
+    ],
+    "family": "photo-film",
+    "media": [
+      "photo",
+      "video",
+      "graphic",
+      "motion"
+    ],
+    "origin": "Chronophotography of Marey and Demeny (1889), Man Ray's Space Writing (1935) and Gjon Mili's Picasso light drawings for LIFE (1949).",
+    "idea": "A moving light recorded over seconds in darkness: the path is the drawing, its brightness set by speed, and nothing else in the frame needs to exist.",
+    "signatures": [
+      "Continuous light trails on a near-black ground; the light source itself is not visible",
+      "Trail brightness varies with speed: fast strokes faint, slow strokes bright",
+      "Fine grain, long exposure, deep blacks with no ambient detail",
+      "Colour from the source: warm torch, saturated LED, orange steel-wool sparks",
+      "A small glow around the trail; no other light"
+    ],
+    "avoid": [
+      "Glowing lines composited over a daylight photo; the ground must be dark",
+      "Uniform-brightness neon lines; real trails dim with speed",
+      "Heavy bloom on every stroke; only a small halo",
+      "A visible stick or torch; only the trail is in the frame"
+    ],
+    "axes": {
+      "shape": "One or two continuous strokes as the whole composition: loops, spirals, a horizon line of dots. Nothing else drawn.",
+      "finish": "Grain 3–5%; blacks 0–2%; trail width 2–8 px; halo 3–6 px; exposure 2–30 s at f/8–f/16, ISO 100; saturation full, contrast high; no vignette. Palette order: shadows, mids, highs, skin (a figure lit by the trail), accent.",
+      "palette": [
+        "#0A0A0C",
+        "#3E8EFF",
+        "#F4F4F0",
+        "#C8A48C",
+        "#FF3E3E"
+      ],
+      "type": "Handwritten light script or a thin sans in the trail colour; type drawn as a light stroke itself.",
+      "layout": "Trail centred or diagonal across a black frame; a dim ground line at the bottom for context; 20% empty black.",
+      "motion": "Trails draw on over 1–3 s, following a hand-drawn path with ease-in-out; long shots 3–10 s, no cuts inside a stroke; loops and replays.",
+      "ui": "Buttons drawn as light strokes on black; hover extends the stroke; text as light line lettering; one accent colour per trail."
+    },
+    "mood": [
+      "dazzling",
+      "playful",
+      "nocturnal"
+    ],
+    "make": [
+      "Canvas: globalCompositeOperation 'lighter', fade the canvas each frame with rgba(0,0,0,0.08) for trails, draw the path with lineWidth varying by speed; glow via shadowBlur 8.",
+      "three.js: TubeGeometry along a CatmullRomCurve3, MeshBasicMaterial with AdditiveBlending, reveal by drawRange. Shoot: tripod, manual focus, ISO 100, f/11, 2–30 s in a dark space."
+    ],
+    "pairs": [
+      "double-exposure",
+      "generative-flow",
+      "op-art"
+    ]
+  },
+  {
+    "id": "hyperreal-hdr",
+    "name": "Hyperreal HDR",
+    "label_vi": "HDR thái quá",
+    "aliases": [
+      "hdr look",
+      "over-processed hdr",
+      "hdr thái quá",
+      "tone mapping",
+      "luminous landscape",
+      "real-estate hdr"
+    ],
+    "family": "photo-film",
+    "media": [
+      "photo",
+      "video",
+      "graphic",
+      "motion"
+    ],
+    "origin": "Bracketed-exposure HDR from Debevec's radiance-mapping work (1997) and Photoshop's Merge to HDR (2005); the over-processed look is a late-2000s cliché.",
+    "idea": "Every tone in the frame pushed to the middle: shadows lifted, highlights pulled down and local contrast cranked, so nothing is allowed to be simply dark or light.",
+    "signatures": [
+      "Luminous grey shadows and pulled-down highlights: nothing reaches black or white",
+      "Halos along light/dark edges from local tone mapping",
+      "Over-saturated colour and a deep blue to purple 'HDR sky' with glowing clouds",
+      "Grain-free, over-sharpened texture: every brick and leaf visible",
+      "Flat lighting that feels lit from everywhere"
+    ],
+    "avoid": [
+      "This style is the cliché itself: use it knowingly as a period look, or tone-map gently with blacks kept black",
+      "Halos accepted as detail; real tone mapping keeps edges clean",
+      "The same settings for every bracket; each scene needs its own strength",
+      "Adding the look to skin; it turns orange and waxy"
+    ],
+    "axes": {
+      "shape": "High-frequency subjects reward the look: brick, foliage, rust, rock. Smooth shapes gain nothing and show halos.",
+      "finish": "Blacks lifted to 10–15%; whites pulled to 90–92%; saturation +20–40%; local contrast (clarity) +30–50%; halo 20–40 px at light/dark edges; sharpening +30%; grain none. Palette order: shadows, mids, highs, skin, accent.",
+      "palette": [
+        "#2E2A38",
+        "#4E9C3C",
+        "#F4F2EC",
+        "#C86A3A",
+        "#3E3E8C"
+      ],
+      "type": "Heavy sans with a soft shadow, like 2000s stock-photo captions; type kept off the halo edges.",
+      "layout": "Wide landscape or a real-estate interior; even, centred composition; nothing in the frame allowed to be empty.",
+      "motion": "Slow push-ins and pans 6–12 s, time-lapse with smooth motion; dissolves 800–1200 ms; every frame fully lit.",
+      "ui": "Glowing raised panels with light borders and heavy shadows; text with a faint glow; use sparingly, the style is loud."
+    },
+    "mood": [
+      "intense",
+      "artificial",
+      "overdone"
+    ],
+    "make": [
+      "CSS: filter: saturate(1.3) contrast(1.2) brightness(1.1), plus a radial-gradient overlay for the glow; SVG feComponentTransfer to lift blacks and feColorMatrix saturation 1.3.",
+      "three.js: a local tone-mapping pass (bilateral filter) with detail 1.4 and gamma 0.9, bloom threshold 0.6. Shoot: bracket –2/0/+2 EV on a tripod, merge, tone-map at half the default strength."
+    ],
+    "pairs": [
+      "golden-hour",
+      "architectural-viz",
+      "maximalism"
+    ]
+  },
+  {
+    "id": "golden-hour",
+    "name": "Golden hour",
+    "label_vi": "Giờ vàng",
+    "aliases": [
+      "golden hour",
+      "magic hour",
+      "giờ vàng",
+      "sunset light",
+      "low sun",
+      "warm light"
+    ],
+    "family": "photo-film",
+    "media": [
+      "photo",
+      "video",
+      "graphic",
+      "motion",
+      "ui"
+    ],
+    "origin": "The low sun before sunset and after sunrise, the cinematographer's hour (Néstor Almendros, Days of Heaven, 1978); shoots run to it, filters imitate it.",
+    "idea": "Low warm sun from the side or behind, blue sky filling the shadows: warm highlights against cool shade, long shadows and a soft flare where the sun meets the frame.",
+    "signatures": [
+      "Warm low sun (3200–4000 K) on lit faces, cool blue sky (6500–7500 K) in shade",
+      "Long shadows and a rim of light along edges when the sun is behind",
+      "Skin glowing amber, whites cream, greens warm",
+      "Soft flare and a slight veil when the sun is in or near the frame",
+      "Gentle contrast with highlight roll-off; no harsh mid-day shadows"
+    ],
+    "avoid": [
+      "An orange filter over everything: shade must stay cool for the warm light to read",
+      "Orange skin with no blue in the shadows; that is a sepia wash, not golden hour",
+      "Heavy bloom and lens-flare stamps on every shot",
+      "Hard top light: the sun has to be low"
+    ],
+    "axes": {
+      "shape": "Silhouettes and rim-lit edges: the style rewards profiles, hair, grass and fabric edges that catch the sun.",
+      "finish": "Grain fine 1–2%; lit side 3200–4000 K, shade 6500–7500 K (two to three times warmer in the light); contrast moderate with soft highlight roll-off; flare 4–8 px glow when the sun is in frame; vignette 5–10%. Palette order: shadows, mids, highs, skin, accent.",
+      "palette": [
+        "#2E3E5C",
+        "#C4884A",
+        "#F5D5A8",
+        "#E8B08C",
+        "#E86A2E"
+      ],
+      "type": "Warm humanist sans or a serif; cream on a dark photo area; never a heavy black.",
+      "layout": "Sun to the side or behind the subject, subject on the third, long shadow leading in; sky gradient as the upper half.",
+      "motion": "Slow dolly and orbit 6–12 s, smooth ease-in-out, no shake; long dissolves 800–1200 ms; haze drifts slowly.",
+      "ui": "Warm gradient panels (amber to dusk blue); text cream on the dark half; buttons with a soft 6 px radius and a lit top edge; selected by a brighter amber."
+    },
+    "mood": [
+      "warm",
+      "romantic",
+      "nostalgic"
+    ],
+    "make": [
+      "CSS/SVG: feColorMatrix warm shift (R +0.08, B –0.12), luminance-keyed so shade stays cool; halation by extracting luminance above 0.8, feGaussianBlur 6, feBlend screen.",
+      "three.js: DirectionalLight at 10° elevation in amber (0xffb070), hemisphere sky blue (0x4a6a9c), UnrealBloomPass threshold 0.8 strength 0.3. Shoot: last hour of sun, WB near 3800 K, sun side or back."
+    ],
+    "pairs": [
+      "ektachrome-slide",
+      "portra-film",
+      "hyperreal-hdr"
+    ]
+  },
+  {
+    "id": "overcast-soft",
+    "name": "Overcast soft light",
+    "label_vi": "Trời nhiều mây · dịu",
+    "aliases": [
+      "overcast",
+      "soft light",
+      "trời nhiều mây",
+      "diffused light",
+      "cloudy day",
+      "flat light"
+    ],
+    "family": "photo-film",
+    "media": [
+      "photo",
+      "video",
+      "graphic",
+      "motion",
+      "ui"
+    ],
+    "origin": "The overcast sky as a giant softbox: shadowless light in editorial and product photography, and the diffuse daylight of northern-European film.",
+    "idea": "The sky as one huge softbox: no shadows, no specular, no flare; form read by value alone, colours a little desaturated and a touch cool.",
+    "signatures": [
+      "No cast shadows; only a soft contact shadow where objects meet",
+      "No specular highlights: the light source is the whole sky",
+      "Low contrast with a full mid-tone range and open, detailed shadows",
+      "Colours slightly desaturated, whites a touch cool",
+      "No flare, no bloom, no warm direction; flat and even"
+    ],
+    "avoid": [
+      "Grey fog and lifted blacks mistaken for overcast: overcast is clear, detailed and only soft in shadow",
+      "Removing all shadows: the contact shadow still anchors objects",
+      "A blue cast over everything; overcast is only slightly cool",
+      "Adding a warm key light: there is no key, the sky is the light"
+    ],
+    "axes": {
+      "shape": "Form by value, not shadow: objects need tonal separation from the ground; silhouettes clean, textures soft.",
+      "finish": "Grain fine 1–2%; contrast –15–20%; saturation –10–20%; cool cast B +3–5%; contact shadows soft at 60–80% penumbra; specular none; vignette none. Palette order: shadows, mids, highs, skin, accent.",
+      "palette": [
+        "#3C4048",
+        "#8E9298",
+        "#E6E8E8",
+        "#D9B4A0",
+        "#6A8E9C"
+      ],
+      "type": "Light humanist sans, regular weight, grey-black on pale; airy line height.",
+      "layout": "Centred, calm, generous margins; the subject on a plain ground; no dramatic diagonals.",
+      "motion": "Still, calm moves: slow pans and dollies 8–15 s, long dissolves 1000–1500 ms, smooth ease-in-out; no handheld jitter.",
+      "ui": "Pale grey panels, soft 8 px radius, shadows at 10–15% opacity; text dark grey; selected state by a slightly darker surface, no colour flash."
+    },
+    "mood": [
+      "calm",
+      "even",
+      "restrained"
+    ],
+    "make": [
+      "CSS: filter: saturate(0.85) contrast(0.9) brightness(1.03); SVG: feColorMatrix saturate 0.85 with a slight blue lift, feComponentTransfer linear slope 0.85 intercept 0.1.",
+      "three.js: HemisphereLight only (pale sky, mid-grey ground), roughness raised 0.2, a soft contact blob instead of shadows. Shoot: under full cloud, WB 6500 K, no reflector, expose +1/3 for the shadows."
+    ],
+    "pairs": [
+      "portra-film",
+      "scandinavian-design",
+      "wabi-sabi"
+    ]
+  },
+  {
+    "id": "neon-night-rain",
+    "name": "Neon night rain",
+    "label_vi": "Neon mưa đêm",
+    "aliases": [
+      "neon rain",
+      "rainy neon night",
+      "neon mưa đêm",
+      "blade runner look",
+      "wet streets",
+      "night neon"
+    ],
+    "family": "photo-film",
+    "media": [
+      "photo",
+      "video",
+      "graphic",
+      "motion",
+      "ui"
+    ],
+    "origin": "Rain-soaked neon nights from Blade Runner (1982) and Hong Kong neon streets, the staple of cyberpunk cinema since.",
+    "idea": "Light from signs, not from the sky: black night, wet asphalt as a mirror, halation around every sign and haze that turns beams visible.",
+    "signatures": [
+      "Wet streets mirroring neon in long vertical streaks",
+      "Halation and glow around every light source; blacks stay black",
+      "Cool cyan ambient with warm orange or magenta practicals",
+      "Visible haze: beams and cones where lights cut the fog",
+      "Rain streaks, droplets on glass, ripples in puddles"
+    ],
+    "avoid": [
+      "Cyan and magenta over everything: one dominant colour, others as accents",
+      "Every surface a mirror: only wet asphalt and glass reflect; dry walls stay matte",
+      "Rain overlay and fog on every shot; the style is the light, the rain is its carrier",
+      "Lifting the blacks; night must stay black for the neon to read"
+    ],
+    "axes": {
+      "shape": "Vertical signs, wet road plane, figures as dark silhouettes with a rim; geometry simple, colour placement does the work.",
+      "finish": "Grain 3–6%; blacks 0–3%, whites 98–100%; saturation +10–20%; halation 10–20 px around signs; wet asphalt roughness 0.1–0.2 with elongated reflections; dry walls 0.6–0.8; haze 5–15%. Palette order: shadows, mids, highs, skin, accents.",
+      "palette": [
+        "#0E0E16",
+        "#4A5468",
+        "#F2C8A0",
+        "#B48C7A",
+        "#2EE6E6",
+        "#FF2E8C"
+      ],
+      "type": "Neon sign script or a wide-tracked grotesque; warm white on black, one sign in the accent colour.",
+      "layout": "Light source as the focal point; reflections lead the eye up from the bottom; subject in silhouette at the third.",
+      "motion": "Slow push-ins 4–8 s and handheld drift; rain streaks with motion blur; puddle ripples 400–800 ms; focus pulls 300–500 ms; hard cuts on thunder.",
+      "ui": "Black panels with neon accent borders (2 px, one colour); text warm white; selected state by a lit border; never glow on type, glow only on the accent."
+    },
+    "mood": [
+      "moody",
+      "electric",
+      "nocturnal"
+    ],
+    "make": [
+      "CSS/SVG: feColorMatrix cyan lift in shadows, feGaussianBlur halation on luminance above 0.8 (stdDeviation 10) blended screen, feTurbulence grain 0.05; rain as an animated repeating-linear-gradient.",
+      "three.js: wet asphalt MeshStandardMaterial (roughness 0.15, envMap), volumetric light cones, UnrealBloomPass threshold 0.6 strength 0.6, ACES. Shoot: after rain at night, tungsten WB, ISO 1600, f/2.8, 1/60 s."
+    ],
+    "pairs": [
+      "cinestill-800t",
+      "cyberpunk",
+      "teal-orange-grade"
+    ]
+  },
+  {
+    "id": "teal-orange-grade",
+    "name": "Teal and orange grade",
+    "label_vi": "Teal & orange · chỉnh màu",
+    "aliases": [
+      "teal and orange",
+      "teal orange",
+      "orange teal",
+      "chỉnh màu teal",
+      "hollywood grade",
+      "blockbuster look"
+    ],
+    "family": "photo-film",
+    "media": [
+      "photo",
+      "video",
+      "graphic",
+      "motion",
+      "ui"
+    ],
+    "origin": "The digital split-tone that spread through Hollywood films and trailers in the 2000s: skin pushed warm, everything else pushed toward cyan.",
+    "idea": "Two hues only: orange for skin and anything lit, teal for shade and everything else; the complement makes both pop without touching contrast much.",
+    "signatures": [
+      "Skin and warm highlights pushed orange; shadows and cool mids pushed teal",
+      "Saturation moderate to high, but the hue range is narrow",
+      "Contrast raised with deep blacks and rolled highlights",
+      "Skin protected: orange, never yellow or green",
+      "The cast comes from split toning, not from a global colour balance"
+    ],
+    "avoid": [
+      "Teal and orange on everything including skin: skin stays orange, only shade goes teal",
+      "Orange so strong it turns skin tangerine; keep hue at 20–30°",
+      "Pushing both saturation sliders to the limit; the grade works at +10–20%",
+      "Using it as a default on every project; the look is a period cliché, use it knowingly"
+    ],
+    "axes": {
+      "shape": "Strongly lit faces and simple, graphic shade shapes; the grade needs a clear warm/cool separation in the light.",
+      "finish": "Grain fine 1–2%; saturation +10–20%; contrast +10–15% (blacks 3–5%, whites 97–99%); shadows hue toward 190–200°, highlights toward 25–35°; skin qualifier 15–35° protected; halation none. Palette order: shadows, mids, highs, skin, accent.",
+      "palette": [
+        "#0E4C5C",
+        "#8E6E4C",
+        "#F5D5A8",
+        "#C8865A",
+        "#2E8C8C"
+      ],
+      "type": "Wide bold sans or a condensed face, white or pale orange on dark teal; tabular numerals.",
+      "layout": "Face large and lit warm against a teal environment; one warm light; posters centred with the hero at the top third.",
+      "motion": "Fast cutting 1–3 s, whip pans with motion blur, hard cuts; title cards snap in 120–200 ms; no soft dissolves.",
+      "ui": "Dark teal panels with orange accents for actions; text warm white; one accent only; selected state by an orange fill, not a glow."
+    },
+    "mood": [
+      "punchy",
+      "warm",
+      "commercial"
+    ],
+    "make": [
+      "CSS/SVG: feColorMatrix hue rotation toward cyan for shadows via a luminance mask; feComponentTransfer lift/gamma/gain (lift cyan, gain orange); feComposite to protect a skin hue range.",
+      "three.js: post pass applying lift/gamma/gain (lift toward cyan, gain toward orange) with a hue-based skin mask. Grade: qualifier 15–35° on skin so only shade goes teal."
+    ],
+    "pairs": [
+      "neon-night-rain",
+      "bleach-bypass",
+      "cross-processed"
+    ]
+  },
+  {
+    "id": "bleach-bypass",
+    "name": "Bleach bypass",
+    "label_vi": "Bleach bypass · giữ bạc",
+    "aliases": [
+      "bleach bypass",
+      "silver retention",
+      "giữ bạc",
+      "saving private ryan look",
+      "desaturated contrast",
+      "skip bleach"
+    ],
+    "family": "photo-film",
+    "media": [
+      "photo",
+      "video",
+      "graphic",
+      "motion",
+      "ui"
+    ],
+    "origin": "Silver-retention (bleach-bypass) processing, known from Saving Private Ryan (1998) and the films of Janusz Kamiński; silver left in the emulsion adds contrast.",
+    "idea": "Silver left in the print: contrast rises, colour drains, grain grows and a cold, hard light falls over everything, as if the image had been sanded.",
+    "signatures": [
+      "Desaturated 40–60% but not monochrome: a cold grey-green remains",
+      "High contrast with hard blacks and clipped highlights",
+      "Heavy grain and a slight silver sheen in mid-tones",
+      "Cool cast with a green or steel undertow",
+      "Bright specular highlights that flare hard"
+    ],
+    "avoid": [
+      "Desaturate plus contrast alone: without the grain and the cold cast it is just a grey photo",
+      "Warm sepia or brown in the shadows; the cast is cold",
+      "Smoothing the grain; silver retention is gritty",
+      "Soft shadows; the look wants hard light"
+    ],
+    "axes": {
+      "shape": "Hard-edged objects: metal, concrete, uniforms, machinery. Forms angular, nothing soft or plush.",
+      "finish": "Grain 8–12% coarse; blacks 1–3%, whites 97–99%; saturation –40–60%; cool cast B +4–6%, G +2–3%; highlight clipping hard; halation none; vignette 10–15%; sharpening +10–15%. Palette order: shadows, mids, highs, skin, accent.",
+      "palette": [
+        "#121416",
+        "#7C8078",
+        "#E8E8E4",
+        "#A89A88",
+        "#8C3A2E"
+      ],
+      "type": "Condensed grotesque, stencil or typewriter, caps; white or bone on black; letters spaced as on a crate.",
+      "layout": "Documentary framing, tilted, cramped; subject small in a large hard space; type on a black band.",
+      "motion": "Handheld, 45°–90° shutter for stuttering motion, cuts under 2 s, snap zooms; no dissolves; exposure 'mistakes' allowed.",
+      "ui": "Steel-grey panels with 1 px light edges, bone text, orange-red only for danger; 0 radius, hard shadows; state by brightness, not colour."
+    },
+    "mood": [
+      "harsh",
+      "gritty",
+      "somber"
+    ],
+    "make": [
+      "CSS: filter: saturate(0.5) contrast(1.3) brightness(0.95); SVG: feColorMatrix saturate 0.5 with a cold shift, feComponentTransfer hard S-curve, feTurbulence grain baseFrequency 0.7 numOctaves 3 opacity 0.12.",
+      "Shoot: colour negative sent for bleach-bypass processing (a lab service), or grade: desaturate 50%, cold lift, hard clip, coarse grain. Motion: 45°–90° shutter for stuttering action."
+    ],
+    "pairs": [
+      "high-contrast-bw",
+      "tri-x-bw",
+      "historical-realism"
+    ]
+  },
+  {
+    "id": "cross-processed",
+    "name": "Cross-processed",
+    "label_vi": "Cross-process · rửa chéo",
+    "aliases": [
+      "cross process",
+      "xpro",
+      "rửa chéo",
+      "e6 in c41",
+      "slide in c41",
+      "x-process"
+    ],
+    "family": "photo-film",
+    "media": [
+      "photo",
+      "video",
+      "graphic",
+      "motion",
+      "ui"
+    ],
+    "origin": "Slide film developed in C-41 (or negative film in E-6): a 1990s fashion and music-press look with cyan shadows, yellow highlights and harsh contrast.",
+    "idea": "The wrong chemistry on purpose: dyes that were never meant to sit together produce cyan shadows, yellow highlights, contrast that clips and grain that shouts.",
+    "signatures": [
+      "Cyan to blue shadows and yellow-green highlights: the signature split",
+      "Contrast so high that blacks crush and highlights blow",
+      "Saturation boosted, greens and reds especially; skin turns yellow",
+      "Grain heavy and slightly muddy",
+      "Cast varies by film: some go green, some red, never one recipe"
+    ],
+    "avoid": [
+      "The same cyan-yellow mask on everything: each stock crosses differently, pick one recipe and commit",
+      "Using it on skin-heavy portraits; the cast makes skin sickly",
+      "Clean digital colour with just a split tone: the look needs the contrast and grain",
+      "Preserving highlight detail; the look blows out"
+    ],
+    "axes": {
+      "shape": "Fashion, music and youth subjects: graphic poses, bold props, flash-lit close frames. The look tolerates clutter and hard edges.",
+      "finish": "Grain 6–10%; saturation +30–50%; blacks 2–4%, whites 96–98%; shadows cyan (B +8–12%, G +4–6%), highlights yellow (R +6–10%, B –10–14%); halation none; vignette 10–15%. Palette order: shadows, mids, highs, skin, accent.",
+      "palette": [
+        "#1E4C5C",
+        "#9C9C5C",
+        "#F5E6A8",
+        "#C8A27A",
+        "#D93A3A"
+      ],
+      "type": "Bold condensed sans or a grunge display; type reversed out in acid yellow or cyan, tight leading.",
+      "layout": "Magazine spread: full-bleed image, type overlapping the photo, captions tiny; asymmetry and collaged elements.",
+      "motion": "Fast cuts 1–2 s, hard flash freezes, camera shake, whip pans; 1990s music-video pace; freeze frames with a 1-frame white flash.",
+      "ui": "Acid panels with black type; hover swaps cyan for yellow; thick 2 px black borders; selected state by an inverted panel."
+    },
+    "mood": [
+      "acid",
+      "brash",
+      "energetic"
+    ],
+    "make": [
+      "CSS/SVG: feColorMatrix split-tone (shadow B/G lift, highlight R/G lift), feComponentTransfer hard S-curve, feTurbulence grain baseFrequency 0.6 numOctaves 4 opacity 0.1.",
+      "Shoot: E-6 slide film in C-41 chemistry (the common route), rate +1 stop over box speed, daylight; or C-41 negative in E-6 for a warmer cast."
+    ],
+    "pairs": [
+      "lomography",
+      "teal-orange-grade",
+      "vaporwave"
+    ]
+  },
+  {
+    "id": "vhs-analog",
+    "name": "VHS analog video",
+    "label_vi": "VHS analog · băng từ",
+    "aliases": [
+      "vhs",
+      "vhs look",
+      "analog video",
+      "băng từ",
+      "composite video",
+      "found footage"
+    ],
+    "family": "photo-film",
+    "media": [
+      "photo",
+      "video",
+      "graphic",
+      "motion",
+      "ui"
+    ],
+    "origin": "JVC's VHS (1976), the consumer video format of the 1980s–90s: composite video with low chroma bandwidth, head-switch noise, tracking error and tape wear.",
+    "idea": "Video as a worn tape: low luma detail and even lower colour detail, horizontal smear, chroma noise and jitter, with black lifted and the frame edges never clean.",
+    "signatures": [
+      "Colour bleeds beyond edges: chroma resolution a quarter of luma",
+      "Horizontal smear after bright areas; soft luma with ringing on hard edges",
+      "Chroma noise and blotchy colour in dark areas",
+      "Head-switch noise band at the bottom; occasional tracking bands across the frame",
+      "OSD overlay in blocky white type: PLAY, a counter, a timestamp"
+    ],
+    "avoid": [
+      "Glitch effects stacked on every shot: VHS is a stable, degraded image; tracking slips are rare events",
+      "Heavy scanlines and CRT curvature by default; they came from the TV, not the tape",
+      "Cleaning it up: no sharpness, no clean blacks, no stable colour",
+      "Digital pixelation and blockiness; that is a codec, not analog video"
+    ],
+    "axes": {
+      "shape": "Soft-edged everything; 4:3 frame; subjects centred with margin for the noisy bottom. No thin lines: they shimmer or vanish.",
+      "finish": "Luma detail about 240–250 lines (render at 333×480 and upscale); chroma blurred horizontally to a quarter width; chroma noise 3–6%; luma noise 2–4%; black level lifted 5–10%; smear 8–16 px after highlights; head-switch band 8–12 lines; saturation –10–20%. Palette order: shadows, mids, highs, skin, accent.",
+      "palette": [
+        "#1C1C22",
+        "#7C746C",
+        "#D9D5CC",
+        "#C49A80",
+        "#3E8EFF"
+      ],
+      "type": "Blocky OSD sans or a pixel font, white with a 1 px black shadow, all caps; small, at the top-left corner.",
+      "layout": "4:3 frame inside a dark screen; OSD text top-left, counter bottom-right; the timestamp is part of the picture.",
+      "motion": "Jitter of ±1–2 px per frame, head-switch band at the bottom of every frame, timebase wobble on cuts; 29.97 or 25 fps only, no slow motion without duplicated frames; cuts land with 1–2 noisy frames.",
+      "ui": "Panels as OSD menus: blocky white text with a drop shadow on blue or black; selection by a block cursor; sliders as rows of blocks; no anti-aliasing."
+    },
+    "mood": [
+      "nostalgic",
+      "unstable",
+      "homemade"
+    ],
+    "make": [
+      "Canvas: draw to a 160×96 buffer, upscale with smoothing; split luma/chroma, blur chroma horizontally, add 3% luma noise, a head-switch band at the bottom and a 2 px vertical jitter per frame.",
+      "CSS/SVG: feTurbulence chroma noise with feColorMatrix restricting it to chroma, feConvolveMatrix for horizontal smear, feComponentTransfer lifted blacks; OSD in a blocky font with text-shadow."
+    ],
+    "pairs": [
+      "vaporwave",
+      "cassette-futurism",
+      "glitch-transition"
+    ]
+  }
+]

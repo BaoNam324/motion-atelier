@@ -1,0 +1,18 @@
+{
+  "name": "motion-atelier",
+  "owner": {
+    "name": "BaoNam324",
+    "url": "https://github.com/BaoNam324"
+  },
+  "metadata": {
+    "description": "Motion Atelier: design, motion, 3D and game-art skill for AI coding agents, with a catalog of 190 real styles and an anti-slop audit.",
+    "version": "2.0.0"
+  },
+  "plugins": [
+    {
+      "name": "motion-atelier",
+      "source": "./",
+      "description": "Design skill for AI coding agents: 190 real visual styles with seven axes each, an anti-slop audit, a creativity method and craft references for UI, motion, 3D and game art."
+    }
+  ]
+}

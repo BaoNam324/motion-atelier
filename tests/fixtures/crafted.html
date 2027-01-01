@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<title>Làng光灯 · lớp học nghề</title>
+<style>
+:root{--paper:#f1e6d0;--ink:#1e1b17;--ember:#c9461e;--glaze:#1f6b66}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:"Be Vietnam Pro","Noto Sans",sans-serif;line-height:1.55}
+.sheet{max-width:1120px;margin:0 auto;padding:48px 24px;display:grid;grid-template-columns:5fr 3fr;gap:40px}
+h1{font-family:"Playfair Display","Lora",serif;font-weight:500;font-size:clamp(40px,6vw,84px);line-height:1.08;letter-spacing:-.02em;margin:0}
+.lede{font-size:19px;max-width:46ch}
+.rule{height:2px;background:var(--ink);width:64px;margin:28px 0}
+.button{display:inline-block;background:var(--ink);color:var(--paper);padding:14px 22px;border-radius:2px;font-weight:600;border:0;cursor:pointer;
+  transition:transform 160ms cubic-bezier(.2,0,0,1),background-color 160ms cubic-bezier(.2,0,0,1)}
+.button:hover{transform:translateY(-1px);background:var(--ember)}
+.button:focus-visible{outline:3px solid var(--glaze);outline-offset:3px}
+.list{list-style:none;padding:0;margin:0}.list li{padding:14px 0;border-top:1px solid rgba(30,27,23,.25);display:flex;justify-content:space-between;gap:16px}
+.num{font-variant-numeric:tabular-nums;font-feature-settings:"tnum"}
+.scrim{color:var(--paper);text-shadow:0 1px 2px rgba(0,0,0,.8)}
+@media (prefers-reduced-motion:reduce){.button{transition:none}.button:hover{transform:none}}
+</style>
+</head>
+<body>
+<main class="sheet">
+  <div>
+    <h1>Nghề đèn lồng làng</h1>
+    <div class="rule" aria-hidden="true"></div>
+    <p class="lede">Mỗi chiếc đèn qua mười một công đoạn, từ chọn tre đến vuốt giấy dó. Học nghề trong sáu tuần, làm tại làng.</p>
+  </div>
+  <div>
+    <ul class="list">
+      <li><span>Khóa nhập môn</span><span class="num">6 tuần · 1.200.000đ</span></li>
+      <li><span>Lớp chạm nổi</span><span class="num">4 tuần · 900.000đ</span></li>
+      <li><span>Học nâng cao</span><span class="num">8 tuần · 2.400.000đ</span></li>
+    </ul>
+    <p><button class="button" type="button">Đăng ký lớp tháng 3</button></p>
+    <p class="scrim">Đăng ký trước ngày 20 tháng 2 để giữ chỗ.</p>
+  </div>
+</main>
+</body>
+</html>

@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<title>Fixtures for the slop audit</title>
+<style>
+:root{--brand:#667eea}
+.hero{background:linear-gradient(135deg,#667eea 0%,#764ba2 100%);text-align:center;padding:120px 0}
+.hero h1{font-family:Inter,system-ui,sans-serif;font-size:64px;background:linear-gradient(90deg,#8b5cf6,#22d3ee);-webkit-background-clip:text;color:transparent;text-shadow:0 0 24px rgba(168,85,247,.6)}
+.card{backdrop-filter:blur(12px);border:1px solid rgba(255,255,255,.15);border-radius:999px;transition:all .3s ease}
+.pill{border-radius:999px}.chip{border-radius:999px}.tag{border-radius:50%}.btn{border-radius:999px}
+.blob{position:absolute;filter:blur(80px);background:#a855f7}
+.glow{box-shadow:0 0 40px rgba(139,92,246,.8)}
+.grid{display:grid;grid-template-columns:repeat(3,1fr)}
+.bg{background:radial-gradient(rgba(0,0,0,.2) 1px,transparent 1px)}
+@keyframes fadeUp{from{opacity:0;transform:translateY(20px)}to{opacity:1}}
+.a{animation:fadeUp .4s ease}.b{animation:fadeUp .4s ease}.c{animation:fadeUp .4s ease}.d{animation:fadeUp .4s ease}
+@keyframes float{from{transform:translateY(0)}to{transform:translateY(-10px)}}
+.hero img{animation:float 3s ease-in-out infinite}
+body{background:#0b0f1a;color:#e2e8f0}
+.accent{color:#22d3ee}
+</style>
+</head>
+<body>
+<section class="hero">
+  <h1>🚀 Unlock the power of your data</h1>
+  <p>Seamlessly elevate your workflow. Welcome to the future. 10k+ users trust us. Trusted by teams.</p>
+  <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Step 01 of 05. 00:00:04:12</p>
+  <div class="grid"><div class="card">Card</div><div class="card">Card</div><div class="card">Card</div></div>
+  <div class="blob"></div><span class="accent">01 / 05</span>
+  <button class="glow">Get started now!</button>
+</section>
+<!-- slop-ok: glass-card -->
+<script>
+const scene = new THREE.Scene();
+const cloud = new THREE.Points(geometry, new THREE.PointsMaterial({size: 2, blending: THREE.AdditiveBlending}));
+const composer = new EffectComposer(); bloom.strength = 2.5; composer.addPass(new UnrealBloomPass(new THREE.Vector2(w, h), 1.8, 0.4, 0.8));
+</script>
+</body>
+</html>

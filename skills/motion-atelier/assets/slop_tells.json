@@ -1,0 +1,404 @@
+[
+  {
+    "id": "ai-purple-gradient",
+    "media": [
+      "ui",
+      "graphic"
+    ],
+    "severity": "high",
+    "tell": "Purple–indigo gradient or accents (about #667eea→#764ba2, #8b5cf6, #a855f7, #6366f1, violet/indigo-600)",
+    "why": "The default palette of generated landing pages and dashboards since 2023. Readers now read it as 'an AI chose the colours'.",
+    "instead": "Derive the palette from the subject or a named style. If the brief truly needs violet, build the whole palette around it and keep it out of the hero gradient.",
+    "patterns": [
+      "#(?:667eea|764ba2|8b5cf6|a855f7|c084fc|6366f1|7c3aed|9333ea|4f46e5|6d28d9|7e22ce|b197fc|c4b5fd|6c5ce7|5f27cd|8e44ad|9b59b6|7f5af0|6b21a8)\\b",
+      "(?:violet|purple|indigo)-(?:[4-7]00)\\b"
+    ]
+  },
+  {
+    "id": "gradient-hero",
+    "media": [
+      "ui",
+      "graphic"
+    ],
+    "severity": "medium",
+    "tell": "Gradient over a large surface (linear-gradient(135deg, …), long multi-stop backgrounds, bg-gradient-to) used twice or more",
+    "why": "A gradient across a big area is usually filler for a composition that was never decided.",
+    "instead": "Give the ground a reason: a flat colour with a reason, a texture, or the subject itself. Styles that call for gradients (Y2K, Frutiger Aero, synthwave) build them from their own palette, not from defaults.",
+    "patterns": [
+      "(?:linear|conic)-gradient\\(\\s*1[23]5deg",
+      "background(?:-image)?\\s*:\\s*(?:linear|radial|conic)-gradient\\([^;}\\n]{60,}",
+      "bg-gradient-to-\\S+\\s+from-\\S+\\s+(?:via-\\S+\\s+)?to-\\S+"
+    ],
+    "count_min": 1
+  },
+  {
+    "id": "gradient-text",
+    "media": [
+      "ui",
+      "graphic"
+    ],
+    "severity": "medium",
+    "tell": "Gradient-filled headline (background-clip: text)",
+    "why": "Gradient text is the loudest way to say 'modern' and the emptiest; it also fails on thin display faces and on Vietnamese diacritics.",
+    "instead": "Let hierarchy come from size, weight and position; keep colour flat and derived from the subject.",
+    "patterns": [
+      "(?:-webkit-)?background-clip\\s*:\\s*text",
+      "bg-clip-text"
+    ],
+    "near": [
+      "(?:linear|conic|radial)-gradient|bg-gradient-to"
+    ]
+  },
+  {
+    "id": "glow-text",
+    "media": [
+      "ui",
+      "graphic",
+      "motion"
+    ],
+    "severity": "medium",
+    "tell": "Glowing text (text-shadow with a large coloured blur)",
+    "why": "Glow around type reduces contrast at the edge of every stroke, and glowing headlines are a stock 'futuristic' effect.",
+    "instead": "If the style needs a light source (neon sign, HUD), glow the shape, keep the type clean, and check contrast on the glowing ground.",
+    "custom": "glow_text"
+  },
+  {
+    "id": "glow-shadow",
+    "media": [
+      "ui",
+      "graphic",
+      "motion"
+    ],
+    "severity": "medium",
+    "tell": "Coloured glow on boxes or filters (large blurred box-shadow / drop-shadow in a saturated colour)",
+    "why": "A coloured halo is decoration applied after the fact; it mimics depth without creating any.",
+    "instead": "Use elevation (a neutral soft shadow), a border, or a light source that the scene motivates. Neon and HUD styles may keep glow if the style record calls for it and the type stays clean.",
+    "custom": "glow_shadow"
+  },
+  {
+    "id": "blur-blob",
+    "media": [
+      "ui",
+      "graphic"
+    ],
+    "severity": "medium",
+    "tell": "Large blurred colour blobs (filter: blur(40px) or more) floating behind content",
+    "why": "The 'aurora background' of generated heroes: it adds colour without a composition and moves attention away from the content.",
+    "instead": "Compose the background: a flat ground, one subject-derived shape, or the style's own texture.",
+    "patterns": [
+      "(?:^|[^-\\w])filter\\s*:\\s*blur\\(\\s*(?:[4-9]\\d|\\d{3,})px",
+      "blur-(?:3xl|2xl)\\b"
+    ]
+  },
+  {
+    "id": "glass-card",
+    "media": [
+      "ui"
+    ],
+    "severity": "low",
+    "tell": "Frosted glass card (backdrop-filter: blur with a translucent surface)",
+    "why": "Legitimate for glassmorphism, spatial and system UIs; as the default card treatment of a page it is the 2024–25 cliché and costs readability on busy grounds.",
+    "instead": "Give cards an opaque surface unless the style or the content (overlay on video, visionOS-like depth) needs translucency. Keep 4.5:1 text contrast on the blurred composite.",
+    "patterns": [
+      "backdrop-filter\\s*:\\s*blur|backdrop-filter\\s*:\\s*[^;]*blur\\(|backdrop-blur"
+    ]
+  },
+  {
+    "id": "default-font",
+    "media": [
+      "ui",
+      "graphic"
+    ],
+    "severity": "medium",
+    "tell": "Identity font is Inter, Roboto, Poppins, Open Sans, Lato, Arial or the system font",
+    "why": "These are the 'safe' defaults of generated interfaces; every project ends up with the same voice and the subject disappears.",
+    "instead": "Choose the type voice from the style record or from the subject (a trade, an era, a place). Keep a neutral sans for dense data if you like, but not as the identity; verify Vietnamese diacritics in the chosen face.",
+    "patterns": [
+      "font-family\\s*:\\s*['\"\\s]*(?:Inter|Roboto|Poppins|Open Sans|Lato|Arial|system-ui)(?=[,\\s'\";])"
+    ]
+  },
+  {
+    "id": "transition-all",
+    "media": [
+      "ui",
+      "motion"
+    ],
+    "severity": "medium",
+    "tell": "transition: all",
+    "why": "Animating every property transitions layout, causes jank and tells that nobody decided what should move.",
+    "instead": "Name the properties (transform, opacity). Animate only what changes state.",
+    "patterns": [
+      "transition\\s*:\\s*all\\b",
+      "transition-property\\s*:\\s*all\\b"
+    ]
+  },
+  {
+    "id": "default-ease",
+    "media": [
+      "ui",
+      "motion"
+    ],
+    "severity": "low",
+    "tell": "Default `ease` timing on transitions",
+    "why": "`ease` is the un-decided curve; fine for a colour hover, wrong for anything read as an event (entrances, exits, reveals).",
+    "instead": "Entrances ease out (cubic-bezier(0.16, 1, 0.3, 1)), exits ease in, repositions ease in-out. Pick one family and reuse it.",
+    "patterns": [
+      "(?:^|[;{\\s])transition(?:-timing-function)?\\s*:\\s*[^;}\\n]*(?<![\\w-])ease(?![\\w-])",
+      "(?:^|[;{\\s])animation(?:-timing-function)?\\s*:\\s*[^;}\\n]*(?<![\\w-])ease(?![\\w-])"
+    ]
+  },
+  {
+    "id": "pill-everything",
+    "media": [
+      "ui"
+    ],
+    "severity": "low",
+    "tell": "Every corner is a pill or a circle (border-radius 999px / 50% used four times or more)",
+    "why": "When every element is equally round, nothing is emphasised and the page reads as a template.",
+    "instead": "Choose a radius scale from the style; reserve the full pill for one kind of element.",
+    "patterns": [
+      "border-radius\\s*:\\s*(?:9999?|100|50)px",
+      "border-radius\\s*:\\s*50%",
+      "rounded-full",
+      "rounded-\\[999"
+    ],
+    "count_min": 4
+  },
+  {
+    "id": "fade-up-everything",
+    "media": [
+      "ui",
+      "motion"
+    ],
+    "severity": "medium",
+    "tell": "Every block fades up on scroll (fade-up / fadeInUp / reveal used four times or more)",
+    "why": "The default motion of generated pages: the same entrance for everything flattens hierarchy and makes users wait for content.",
+    "instead": "Animate the state change that matters (one reveal, one transition family), keep text readable immediately, and respect reduced motion.",
+    "patterns": [
+      "@keyframes\\s+(?:fade-?up|fade-?in-?up|reveal|fade-?in)\\b",
+      "(?:animation|animate)\\s*:\\s*['\"\\s]*(?:fade-?up|fade-?in-?up|reveal)\\b",
+      "fade-up|fadeInUp|data-aos|animate-on-scroll|whileInView"
+    ],
+    "count_min": 4
+  },
+  {
+    "id": "emoji-as-icon",
+    "media": [
+      "ui",
+      "graphic",
+      "motion"
+    ],
+    "severity": "medium",
+    "tell": "Emoji used as icons or decoration in headings, labels and buttons",
+    "why": "Emoji stand in for an icon system and a graphic decision, render differently on every platform and clash with any style.",
+    "instead": "Draw or pick icons in the style's line weight and grid; keep emoji only when the subject is literally about emoji.",
+    "patterns": [
+      "EMOJI"
+    ]
+  },
+  {
+    "id": "hype-copy",
+    "media": [
+      "ui",
+      "graphic",
+      "motion"
+    ],
+    "severity": "medium",
+    "tell": "Marketing boilerplate (unlock, unleash, elevate, empower, seamlessly, revolutionise, game-changer…)",
+    "why": "These phrases appear in almost all generated copy; they promise everything and say nothing, so readers skip them.",
+    "instead": "Write what the thing does, for whom, in the user's words; use numbers and nouns; let the design carry the energy.",
+    "patterns": [
+      "\\bunlock(?:s|ed|ing)? (?:the |your |full |its )?(?:power|potential|future|magic|secrets?)\\b",
+      "\\bunleash(?:es|ed|ing)?\\b",
+      "\\belevates? (?:your|the|its|every)\\b",
+      "\\bempowers?|empowering\\b",
+      "\\bseamless(?:ly)?\\b",
+      "\\brevolutioni[sz]",
+      "\\bsupercharg",
+      "\\bgame[- ]changers?\\b",
+      "\\bcutting[- ]edge\\b",
+      "\\bin today'?s fast[- ]paced\\b",
+      "\\bdive (?:in|into)\\b",
+      "\\bnext[- ]level\\b",
+      "\\btransforms? (?:your|the|business|the way)\\b",
+      "\\bdiscover the (?:power|magic|future)\\b",
+      "\\bwelcome to the (?:future|next)\\b",
+      "\\byour journey (?:starts|begins)\\b",
+      "\\bget started (?:today|now)!?\\b",
+      "\\blook no further\\b",
+      "\\bthe ultimate\\b",
+      "\\bhassle[- ]free\\b",
+      "\\bone[- ]stop shop\\b",
+      "\\bboost your\\b",
+      "\\bstreamlines?\\b",
+      "\\btake (?:your|it) to the next level\\b",
+      "\\bwhy choose us\\b",
+      "\\bmở khóa (?:sức mạnh|tiềm năng|tương lai)",
+      "\\bkhai phá (?:sức mạnh|tiềm năng)",
+      "\\bnâng tầm\\b",
+      "\\bliền mạch\\b",
+      "\\bcách mạng hóa\\b",
+      "\\bthay đổi cách bạn\\b",
+      "\\bdẫn đầu xu hướng\\b",
+      "\\bgiải pháp toàn diện\\b",
+      "\\btrải nghiệm đẳng cấp\\b",
+      "\\bhành trình (?:bắt đầu|của bạn)\\b",
+      "\\bkhám phá sức mạnh\\b"
+    ]
+  },
+  {
+    "id": "placeholder-content",
+    "media": [
+      "ui",
+      "graphic",
+      "motion"
+    ],
+    "severity": "high",
+    "tell": "Placeholder content (lorem ipsum, YOUR NAME, Click here, TODO, Company Name)",
+    "why": "Placeholders show that nobody looked at the result; a design is not finished until it carries real words.",
+    "instead": "Write real copy in the user's language, at realistic length, including Vietnamese diacritics.",
+    "patterns": [
+      "lorem ipsum",
+      "your name here|your brand|your logo|company name|your title",
+      "placeholder text",
+      "click here to",
+      "todo:\\s*(?:add|write|fill|replace)",
+      "insert (?:text|image|name) here"
+    ]
+  },
+  {
+    "id": "dark-neon",
+    "media": [
+      "ui",
+      "graphic"
+    ],
+    "severity": "medium",
+    "tell": "Near-black background with saturated cyan/violet/magenta accents ('neon dashboard')",
+    "why": "Neon on black is the default 'techy' look of generated interfaces; it reads as a game lobby even for a bank.",
+    "instead": "If the subject is really night, screens or a HUD, follow that style record; otherwise ground the palette in the product's real world and use one accent.",
+    "all_of": [
+      [
+        "background(?:-color)?\\s*:\\s*(?:#(?:0[0-9a-f]{5}|1[0-9a-f]{5}|0[0-9a-f]{3}\\b)|rgba?\\(\\s*(?:[0-9]|1\\d|2\\d|3\\d)\\s*,\\s*(?:[0-9]|1\\d|2\\d|3\\d)\\s*,\\s*(?:[0-9]|1\\d|2\\d|3\\d)\\s*\\)|black\\b)|\\bbg-(?:black|slate-9|gray-9|zinc-9|neutral-9|stone-9)\\b"
+      ],
+      [
+        "#(?:0ff|00ffff|f0f|ff00ff|39ff14|0f0|00ff00|22d3ee|06b6d4|67e8f9|a855f7|8b5cf6|c026d3|e879f9|38bdf8|818cf8|fb7185|f472b6|4ade80|facc15)\\b|(?:text|bg|border|from|to|via)-(?:cyan|violet|fuchsia|purple|indigo|lime)-(?:[2-5]00)\\b"
+      ]
+    ]
+  },
+  {
+    "id": "three-cards",
+    "media": [
+      "ui"
+    ],
+    "severity": "low",
+    "tell": "Three equal cards in a row (grid-template-columns: repeat(3, …) / grid-cols-3)",
+    "why": "The 'three feature cards' grid is the skeleton of every generated marketing page; it treats all content as equal.",
+    "instead": "Rank the content: one hero, the rest smaller; use the style's layout logic (asymmetry, list, bento with one large cell).",
+    "patterns": [
+      "grid-template-columns\\s*:\\s*repeat\\(\\s*3\\s*,",
+      "grid-cols-3\\b"
+    ]
+  },
+  {
+    "id": "step-chrome",
+    "media": [
+      "ui",
+      "graphic",
+      "motion"
+    ],
+    "severity": "low",
+    "tell": "Scaffolding left on screen (01 / 05 counters, timecodes, section labels)",
+    "why": "Step counters and timecodes are the maker's bookmarks; they tell the audience the piece is generated instead of designed.",
+    "instead": "Remove them; if sequence matters, design it into the content (a timeline, a page number in the style).",
+    "patterns": [
+      "(?<!\\d)\\d{2}:\\d{2}:\\d{2}:\\d{2}(?!\\d)",
+      "\\b00:\\d{2}:\\d{2}(?![\\d:])",
+      "\\bSTEP\\s+\\d+\\b|\\[\\s*STEP\\b",
+      "(?:^|[>\\s\"'])0[1-9]\\s*/\\s*0\\d(?![\\d/])(?=\\s*(?:<|$|\\s{2,}))"
+    ]
+  },
+  {
+    "id": "dots-background",
+    "media": [
+      "ui",
+      "graphic"
+    ],
+    "severity": "low",
+    "tell": "Dot-grid background (radial-gradient dots)",
+    "why": "The default 'designer' background of generated dashboards and posters: texture without meaning.",
+    "instead": "Let the background come from the style (paper, grid of the layout system, flat colour) or from the subject.",
+    "patterns": [
+      "radial-gradient\\(\\s*(?:circle\\s+at\\s+[\\d.]+%\\s+[\\d.]+%\\s*,\\s*)?rgba?\\([^)]{5,}\\)\\s+(?:1px|0?\\.\\d+px|2px)"
+    ]
+  },
+  {
+    "id": "bobbing-float",
+    "media": [
+      "ui",
+      "graphic",
+      "motion"
+    ],
+    "severity": "low",
+    "tell": "Elements bobbing up and down (float / bob keyframes) or pulsing by default",
+    "why": "Idle loops everywhere compete with the content and are never triggered by anything the user did.",
+    "instead": "One ambient layer at most, slow and low contrast; motion should show state and response.",
+    "patterns": [
+      "@keyframes\\s*(?:float|bob|hover-bob|levitate|bounce-loop)\\b",
+      "(?:animation|animate)\\s*:\\s*['\"\\s]*(?:float|bob)\\b",
+      "animate-(?:pulse|bounce)\\b"
+    ]
+  },
+  {
+    "id": "particle-soup",
+    "media": [
+      "motion",
+      "3d"
+    ],
+    "severity": "medium",
+    "tell": "Additive-blended particle field as the main visual (THREE.Points + AdditiveBlending)",
+    "why": "Particles are the stock answer to 'make it alive'; without a subject they are noise with a glow.",
+    "instead": "Make something happen to the subject itself (built, folded, lit, poured). If particles belong to the story (dust in light, sparks, snow), tie them to a source.",
+    "all_of": [
+      [
+        "(?:THREE\\.)?Points(?:Material)?\\b|\\bPoints\\b.*\\bPointsMaterial\\b"
+      ],
+      [
+        "AdditiveBlending|blending\\s*:\\s*THREE\\.AdditiveBlending"
+      ]
+    ]
+  },
+  {
+    "id": "bloom-overdrive",
+    "media": [
+      "3d",
+      "motion"
+    ],
+    "severity": "medium",
+    "tell": "Bloom everywhere or emissive overdrive (strength > 1, emissiveIntensity ≥ 2)",
+    "why": "Bloom hides unfinished materials and makes text and silhouettes mushy; it is the fastest way to the 'AI render' look.",
+    "instead": "Light the scene properly and keep bloom for a few small emissive elements; set emissive strength to real-world values (LEDs 2–5, screens 1–2, nothing else).",
+    "patterns": [
+      "strength\\s*[:=]\\s*([2-9](?:\\.\\d+)?|1\\.[5-9]\\d*)\\s*,?\\s*(?:radius|threshold)?",
+      "emissiveIntensity\\s*[:=]\\s*(?:[2-9]|1\\.[5-9])"
+    ],
+    "near": [
+      "bloom|BloomPass|emissive"
+    ]
+  },
+  {
+    "id": "invented-proof",
+    "media": [
+      "ui",
+      "graphic"
+    ],
+    "severity": "low",
+    "tell": "Invented social proof ('10k+ users', 'Trusted by', star ratings without a source)",
+    "why": "Generated pages pad trust with made-up numbers; in a real product that is a false claim.",
+    "instead": "Use real numbers from the brief, or none.",
+    "patterns": [
+      "\\b\\d+(?:\\.\\d+)?\\s*k\\+?\\b",
+      "\\b\\d+\\+?\\s*(?:happy\\s+)?(?:users|customers|clients|downloads|reviews|projects)\\b",
+      "trusted by"
+    ]
+  }
+]

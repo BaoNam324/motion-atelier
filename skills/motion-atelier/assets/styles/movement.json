@@ -1,0 +1,2150 @@
+[
+  {
+    "id": "bauhaus",
+    "name": "Bauhaus",
+    "label_vi": "Bauhaus · hình học cơ bản",
+    "aliases": [
+      "bauhaus design",
+      "weimar dessau",
+      "thiết kế Bauhaus",
+      "hình học cơ bản",
+      "primary shapes",
+      "universal type"
+    ],
+    "family": "movement",
+    "media": [
+      "graphic",
+      "ui",
+      "motion",
+      "3d",
+      "type"
+    ],
+    "origin": "Bauhaus school in Germany, 1919–1933, founded by Walter Gropius in Weimar and later based in Dessau; Kandinsky, Klee and Moholy-Nagy taught there.",
+    "idea": "Reduce everything to circle, square and triangle and to the primaries: form is built by rule, not decorated, and every exercise shows its own construction.",
+    "signatures": [
+      "Circle, square and triangle as the only basic forms; colour bound to form: red square, yellow triangle, blue circle",
+      "Primary red, yellow and blue plus black on off-white paper; flat, no shading, no outline",
+      "Asymmetrical balance: one large shape against several small ones, never centred",
+      "Lowercase geometric sans, flush left, ragged right",
+      "Compositions read as construction exercises: shapes intersect and extend past the frame"
+    ],
+    "avoid": [
+      "Primary colours splashed at random; the point is the strict correspondence of form and colour",
+      "Gradients, bevels and rounded friendly corners; the basic forms are flat and sharp",
+      "Illustration or ornament; a Bauhaus page is a diagram of form and colour, not a picture"
+    ],
+    "axes": {
+      "shape": "Build only from circle, square and triangle and their parts (semicircle, quarter arc, diagonal). Keep Kandinsky's correspondence: red square, yellow triangle, blue circle. One shape is the dominant mass; the others measure against it in whole-number ratios. No free curve except the circular arc; no outline.",
+      "finish": "Flat gouache-like colour on off-white card: matte, no shading, no gradient. Where shapes overlap, the upper shape cuts the lower with a hard edge. Photography, if any, is high-contrast black and white, as in the school's own publicity.",
+      "palette": [
+        "#EFE6D4",
+        "#191817",
+        "#D5282C",
+        "#F2B705",
+        "#1E4F9F"
+      ],
+      "type": "Geometric sans in the Herbert Bayer manner (his Universal of 1925): one weight, lowercase only, wide letter-spacing on small labels, several sizes of the same face for hierarchy; numerals in the same geometric cut, lining, no old-style figures.",
+      "layout": "Asymmetric, flush left, ragged right, on an invisible square grid; the largest shape or word sits off-centre; titles may run at 90 degrees; 20–30 percent of the page stays empty off-white.",
+      "motion": "If animated: shapes slide along the grid axes and rotate in 90-degree steps, ease-in-out (cubic-bezier(.4,0,.2,1)), 400–700 ms per step, one or two elements at a time, tempo steady like a teaching demonstration. Bounce, squash and free rotation are wrong.",
+      "ui": "Controls are flat squares, circles and triangles: a button is a solid rectangle with no radius, a toggle is a circle that jumps between two positions, state is told by shape as well as colour. Black on off-white text, lowercase labels, focus by a thick black outline or a yellow triangle; keep 4.5:1."
+    },
+    "mood": [
+      "rational",
+      "constructive",
+      "elementary"
+    ],
+    "make": [
+      "CSS: grid of square cells; every control border-radius: 0 or 50 percent; tokens --red #D5282C, --yellow #F2B705, --blue #1E4F9F on #EFE6D4.",
+      "SVG: group shapes and rotate by exactly 90deg with transform-origin at the centre; animate transform only.",
+      "Canvas: fill() only, no stroke or shadow; composite 'destination-out' to cut overlapping shapes."
+    ],
+    "pairs": [
+      "de-stijl",
+      "constructivism",
+      "swiss-style"
+    ]
+  },
+  {
+    "id": "de-stijl",
+    "name": "De Stijl / Neoplasticism",
+    "label_vi": "De Stijl · tân tạo hình",
+    "aliases": [
+      "neoplasticism",
+      "chủ nghĩa tân tạo hình",
+      "mondrian",
+      "rietveld",
+      "De Stijl",
+      "đường thẳng vuông góc"
+    ],
+    "family": "movement",
+    "media": [
+      "graphic",
+      "3d",
+      "ui",
+      "motion",
+      "type"
+    ],
+    "origin": "De Stijl, founded in the Netherlands in 1917 around the journal edited by Theo van Doesburg; Piet Mondrian and Gerrit Rietveld were its best-known members.",
+    "idea": "Only horizontal and vertical lines, only the primaries with black, white and grey: a composition is a rectangle cut into unequal parts whose asymmetrical proportions must still balance.",
+    "signatures": [
+      "Strict horizontals and verticals; no diagonal, no curve in the canonical work",
+      "Thick black lines of unequal width separating planes of white, grey and the three primaries",
+      "Rectangles of unequal size; no symmetry and no centred subject",
+      "A coloured plane never touches another coloured plane: a black bar or white always between",
+      "Flat, untextured surface; no shading, no depth"
+    ],
+    "avoid": [
+      "An even black grid like a window; De Stijl lines differ in width and the planes are deliberately unequal",
+      "Letting red touch blue; a black line must come between any two planes of different colour",
+      "Gradients, texture and rotation presented as the style; Van Doesburg's later diagonal counter-compositions were a deliberate break from it"
+    ],
+    "axes": {
+      "shape": "All forms are rectangles with edges parallel to the frame. Cut the format into 5–9 unequal rectangles: one dominant, the rest stepping down in ratios near 1:2:4; lines have 2–3 weights. In 3D, slabs and bars cross at right angles and float where their support stops short, as in the Rietveld Schröder House.",
+      "finish": "Absolutely flat: white, neutral grey and the three primaries as unmodulated ink or paint; no texture, no shadow, no perspective; depth exists only where one plane is interrupted by a black line.",
+      "palette": [
+        "#F4F1EA",
+        "#1A1A1A",
+        "#C8321E",
+        "#1F4FA3",
+        "#F0C300",
+        "#B9B9B9"
+      ],
+      "type": "Geometric sans, capitals only, letterspaced wide; letters built on a square skeleton; one line per word, no hyphenation. Body text if needed in the same face at a small size, black on white.",
+      "layout": "Orthogonal grid of unequal cells; the focal point is the crossing of the two heaviest lines, deliberately off-centre; margins act as white planes. Nothing centred; the eye follows lines from the dominant plane to the small accent.",
+      "motion": "If animated: planes translate along their own axis and lines extend from nothing, ease-out, 250–500 ms, one element at a time in the order of a proof, colour arriving last. Rotation, diagonal motion, bounce and overshoot break the style.",
+      "ui": "Buttons are white or primary rectangles with a black border of fixed weight; selected fills the plane with a primary and keeps its shape. Text sits on white or light grey only; focus is a black bar extending beside the plane; black text on yellow and white, white on blue and red."
+    },
+    "mood": [
+      "balanced",
+      "severe",
+      "universal"
+    ],
+    "make": [
+      "CSS: grid whose gaps are black; dividers via border-inline-start at 4/8/16px; no border-radius, no box-shadow, no gradients.",
+      "SVG: animate rect width/height from 0; extend black lines with stroke-dashoffset.",
+      "three.js: MeshBasicMaterial only, orthographic camera, white background; every object a BoxGeometry with thin black edge boxes."
+    ],
+    "pairs": [
+      "bauhaus",
+      "constructivism",
+      "swiss-style"
+    ]
+  },
+  {
+    "id": "constructivism",
+    "name": "Russian Constructivism",
+    "label_vi": "Kiến tạo Nga · cấu trúc",
+    "aliases": [
+      "chủ nghĩa kiến tạo",
+      "rodchenko",
+      "lissitzky",
+      "kiến tạo",
+      "red wedge",
+      "soviet avant-garde"
+    ],
+    "family": "movement",
+    "media": [
+      "graphic",
+      "type",
+      "motion",
+      "ui",
+      "3d"
+    ],
+    "origin": "Russian Constructivism, c. 1919–1934, from the Soviet avant-garde after 1917: Alexander Rodchenko, El Lissitzky and Varvara Stepanova in posters, books and photomontage.",
+    "idea": "Art as engineering: the poster is an instrument that organises action, assembled from real materials (press photograph, lettering, a red wedge) rather than drawn, and built so every element pushes the eye toward the message.",
+    "signatures": [
+      "Red, black and off-white paper, with photographs in flat halftone; no other colours",
+      "Strong diagonals: wedges, beams, arrows and lines of force that point at the key word",
+      "Photomontage cut from the press, scaled up, screened to a single dot size",
+      "Lettering in mixed sizes on diagonals and uprights; words become blocks",
+      "Dense, asymmetric, edge to edge; no framing margin"
+    ],
+    "avoid": [
+      "The 'Soviet propaganda' cliché: red stars, hammer and sickle and stern workers are not the style; the look is a diagram of forces made of photo, wedge and type",
+      "Smooth gradients, glow and 3D bevels; flat ink on cheap paper only",
+      "Centred symmetry and even margins; constructivist weight is pushed to one side and runs off the page"
+    ],
+    "axes": {
+      "shape": "Think in beams, wedges, circles and bars that enter from outside the frame. One red wedge or bar is the main actor; photographs are cut out, rotated and scaled at least 2x against the type; 1–2 strong diagonals at 30–45 degrees hold the composition with a few uprights.",
+      "finish": "Two or three inks (red, black on cream) with slight misregistration; photographs high-contrast, halftoned to one coarse dot; matte cheap paper; no gradient except the halftone itself.",
+      "palette": [
+        "#E9E0C9",
+        "#171412",
+        "#C9211D",
+        "#7A756C"
+      ],
+      "type": "Heavy geometric sans, condensed, all caps, with extreme size jumps from word to word; words set on the diagonal or running vertically; one word may be a solid block of black. Never italic, never serif.",
+      "layout": "Dense and edge to edge; the focal point is where the wedge's tip meets the key word, usually off-centre in the upper third; no border. Empty space, when it appears, is one large block at the opposite corner.",
+      "motion": "If animated: wedges drive in along their own axis with a hard ease-out in 200–350 ms, photographs snap from small to full, words land one by one; cuts, never dissolves; tempo brisk and percussive like a film montage.",
+      "ui": "Buttons are red or black rectangles aligned to the diagonal grid; hover shifts a black bar rather than changing colour; selected state gets the wedge. Body text stays horizontal and readable at 4.5:1 on cream; only headlines tilt."
+    },
+    "mood": [
+      "purposeful",
+      "dynamic",
+      "austere"
+    ],
+    "make": [
+      "CSS: transform: skewX(-15deg) on bars; clip-path: polygon() for wedges; mix-blend-mode: multiply on red over grey to imitate two inks on paper.",
+      "SVG: text on diagonal paths; halftone a photo with feColorMatrix to grey plus a tiled dot pattern and feComposite.",
+      "Canvas: rotate the context by the wedge angle, fill a long triangle in #C9211D; draw photos with globalAlpha 0.85 for a printed look."
+    ],
+    "pairs": [
+      "bauhaus",
+      "suprematism",
+      "kinetic-art"
+    ]
+  },
+  {
+    "id": "suprematism",
+    "name": "Suprematism",
+    "label_vi": "Chủ nghĩa tối thượng · Malevich",
+    "aliases": [
+      "malevich",
+      "chủ nghĩa tối thượng",
+      "black square",
+      "supremus",
+      "russian avant-garde",
+      "hình học trôi nổi"
+    ],
+    "family": "movement",
+    "media": [
+      "graphic",
+      "3d",
+      "motion",
+      "type",
+      "ui"
+    ],
+    "origin": "Suprematism was launched by Kazimir Malevich in Russia in 1915 with Black Square, first shown at the 0,10 exhibition in Petrograd that December.",
+    "idea": "Geometry freed from the object: a few coloured forms float in a white infinity, and feeling is expressed only by their position, scale and direction, with nothing depicted.",
+    "signatures": [
+      "One or a few flat geometric forms on a white ground that reads as infinite space",
+      "Forms tilted off the horizontal and overlapping as if weightless; no horizon, no perspective",
+      "Black, red and a few plain colours; no shading, no texture, no outline",
+      "Extreme economy: one square, or small rectangles receding in scale toward a corner",
+      "Nothing depicted: no object, no narrative, no symbol"
+    ],
+    "avoid": [
+      "Depth made by shading, blur or gradient; suprematist depth comes only from scale, tilt and overlap",
+      "Decorative repetition of many identical shapes like a pattern; each form is placed on its own",
+      "Warm grunge paper and texture; the ground is a cool, flat white and the paint is opaque",
+      "Reading the black square as a logo; it is a starting point, not a motif to repeat"
+    ],
+    "axes": {
+      "shape": "A vocabulary of 3–5 forms: square, rectangle, cross, circle, wedge. One form is the hero (a black square can stand alone); smaller forms are rotated 10–30 degrees and shrunk in steps (1, 0.6, 0.4) to read as depth. Nothing touches the frame.",
+      "finish": "Matte opaque tempera on a cool white ground; no texture, no gradient; painted edges can be very slightly irregular. In 3D, unlit flat materials, no shadows, no reflections.",
+      "palette": [
+        "#F3F2EE",
+        "#0B0B0C",
+        "#C8232A",
+        "#1D4E89",
+        "#E0B31F"
+      ],
+      "type": "Minimal: when present, a small geometric sans, lowercase, set in one corner as a caption, never overlapping the forms. Book covers by Lissitzky are the exception where letters become suprematist elements.",
+      "layout": "The white void is the dominant element (70 percent or more); the hero form is off-centre and satellites trail along a diagonal toward the opposite corner; reading order is scale, then position, then colour.",
+      "motion": "If animated: forms drift slowly along their tilt axis (10–25 s per traverse, linear or very soft ease), rotate by a few degrees over minutes, and change scale rather than position. Hover tilts a form by 5 degrees. Fast, bouncy or rhythmic motion is wrong.",
+      "ui": "White with black text; one control carries the accent colour and a square outline; buttons are plain squares, selected is a filled square. Give every control a visible square hit area of at least 44 px since there are no shadows; red only for the single signal."
+    },
+    "mood": [
+      "weightless",
+      "absolute",
+      "still"
+    ],
+    "make": [
+      "CSS: each shape an absolutely positioned div with transform: rotate(Xdeg) scale(s); animate transform only, 8–12 s cycles, linear.",
+      "three.js: MeshBasicMaterial in flat colours, no lights, pure white background; animate rotation.z and scale, never position jumps.",
+      "Canvas: fillRect inside save/translate/rotate; a scale ladder [1, 0.6, 0.4] for depth."
+    ],
+    "pairs": [
+      "constructivism",
+      "minimal",
+      "kinetic-art"
+    ]
+  },
+  {
+    "id": "futurism",
+    "name": "Futurism",
+    "label_vi": "Chủ nghĩa vị lai · Ý",
+    "aliases": [
+      "futurismo",
+      "marinetti",
+      "vị lai",
+      "chủ nghĩa vị lai",
+      "balla boccioni",
+      "dynamism"
+    ],
+    "family": "movement",
+    "media": [
+      "graphic",
+      "motion",
+      "3d",
+      "ui",
+      "type"
+    ],
+    "origin": "Futurism began in Italy with Filippo Tommaso Marinetti's 1909 manifesto in Le Figaro; Boccioni, Balla and Severini painted speed, motion and machines.",
+    "idea": "Everything moves: a body is shown as a sequence of its own positions, speed made visible by repetition and force-lines, and the picture records the passage of energy rather than a moment.",
+    "signatures": [
+      "Repeated outlines: many legs on a dog, a chain of tails, a body showing where it has been and where it is going (Balla)",
+      "Lines of force radiating from and trailing moving objects",
+      "Wedges, spirals and sharp diagonals; everything in transit",
+      "Type at liberty: words of every size set at every angle across the page",
+      "Faceted complementary colour; no calm horizon, no still air"
+    ],
+    "avoid": [
+      "Reading 'futuristic' as chrome, holograms and sci-fi; this Futurism is 1910s Italy: oil paint, noise and speed",
+      "Motion blur as the only sign of speed; Futurism repeats forms and draws force-lines",
+      "Neat centred type; futurist typography breaks the line and the margin"
+    ],
+    "axes": {
+      "shape": "Forms are wedges, spirals, arcs and sharp triangles, repeated 3–20 times along a path with the copies crowding toward the rear; silhouettes faceted, never rounded; curves are vortices, not circles. Build every object backward from its direction of travel.",
+      "finish": "Oil colour in flat hard facets with complementary contrasts (orange against blue-violet, yellow against green); hard brush edges, no blending, no glaze; surface reads as painted.",
+      "palette": [
+        "#1F2A44",
+        "#E2551B",
+        "#E8B21E",
+        "#2E8B8A",
+        "#F0E3C8"
+      ],
+      "type": "Bold slab or heavy sans mixed in size within one line; words on diagonals and upside down; onomatopoeia (ZANG-TUMB-TUMB) treated as an image; type behaves like debris in a blast.",
+      "layout": "Diagonal vortex; the focal point is the tightest turn of the spiral or the head of the wedge; shapes leave the frame; no margins or safe zones.",
+      "motion": "If animated: strobed after-images (repeat the shape every 60–80 ms along the path), linear acceleration with hard stops, 2–3 smear frames at peak speed; no bounce; 100–200 ms per beat, tempo fast and percussive.",
+      "ui": "One accent for the active state and repetition trails on moving controls; labels horizontal, bold, in a solid panel that interrupts the image; touch targets on an orthogonal grid even when decoration is diagonal; 4.5:1 inside the panel."
+    },
+    "mood": [
+      "violent",
+      "fast",
+      "loud"
+    ],
+    "make": [
+      "CSS: three stacked copies with opacity 1/.6/.3 offset 12/24/36px along the motion axis; timing-function cubic-bezier(.7,0,1,1) for a hard stop.",
+      "Canvas: keep the last 12 positions and redraw the shape at each without clearing between frames.",
+      "SVG: lines of force as <line> with stroke-dasharray 4 12 trailing a moving object."
+    ],
+    "pairs": [
+      "constructivism",
+      "kinetic-art",
+      "sport"
+    ]
+  },
+  {
+    "id": "cubism",
+    "name": "Cubism",
+    "label_vi": "Lập thể · Picasso, Braque",
+    "aliases": [
+      "picasso braque",
+      "lập thể",
+      "analytic cubism",
+      "phân tích lập thể",
+      "synthetic cubism",
+      "facet"
+    ],
+    "family": "movement",
+    "media": [
+      "graphic",
+      "3d",
+      "motion",
+      "ui"
+    ],
+    "origin": "Developed by Pablo Picasso and Georges Braque in Paris, c. 1907–1914: an Analytic phase of fragmented near-monochrome planes, then Synthetic cubism with collage.",
+    "idea": "Show the object from several viewpoints at once: the face and the profile, the front and the back, assembled on one scaffold of planes so that the viewer's own movement is folded into the picture.",
+    "signatures": [
+      "Several viewpoints in one image: a profile nose on a frontal face, a guitar seen from above and the side",
+      "Faceted planes in close values (ochre, grey, brown, olive) with the shading direction changing at each edge",
+      "Analytic phase: shallow space, dense hatching, a few key cues (a pipe, stencilled JOU)",
+      "Synthetic phase: flat cut-paper shapes, faux wood grain, bright flat colour, papier collé",
+      "Objects reduced to a scaffold of straight edges with only the necessary curves"
+    ],
+    "avoid": [
+      "Random polygons shattered over a photo; the method is a few controlled viewpoints hung on one scaffold",
+      "Bright psychedelic colour; Analytic cubism is nearly monochrome and Synthetic uses flat colour",
+      "Realistic texture and lighting; every plane is flattened into a facet"
+    ],
+    "axes": {
+      "shape": "Build a scaffold of 5–7 axes crossing at 45–60 degrees and hang planes on it so each facet shows the object from a different eye point (front, side, above, behind) while the whole stays recognisable; curves only for necessary features (a sound hole, a profile nose). One large plane anchors the rest.",
+      "finish": "Analytic: matte oil in close values, each plane modelled from dark to light with the shading direction changing at every edge; hatching in places; faux wood grain and newsprint for papier collé. Synthetic: flat opaque colour like cut paper, hard edges.",
+      "palette": [
+        "#E2D6BC",
+        "#3B332A",
+        "#B99A5C",
+        "#6E7A5E",
+        "#B25B3A"
+      ],
+      "type": "Letters enter the picture as objects: stencilled capitals (JOU, MA), small and cropped, mixed with painted hatch lines. Text about the work: a plain French-style serif of the 1910s, dark brown on cream.",
+      "layout": "Allover and edge to edge; the focal point is the densest crossing of planes; shallow depth with background planes interlocking with the foreground; margins cropped like a porthole.",
+      "motion": "If animated: planes rotate or slide one facet at a time, 300–600 ms, ease-in-out; viewpoint changes are hard swaps of a few planes, never a dissolve; tempo measured. Smear, blur and spin are wrong.",
+      "ui": "Cards as facets with two close border tones and a corner notch; selected state shifts the facet 4–6 px and adds a second edge, not a glow. Keep text in one continuous plane for reading, never inside the facets; black on cream at 7:1."
+    },
+    "mood": [
+      "analytical",
+      "multidimensional",
+      "quiet"
+    ],
+    "make": [
+      "CSS: cards made of 2–3 clip-path polygons sharing an edge, each with a slightly different close-value background.",
+      "SVG: hatch pattern via <pattern> of parallel 0.8px lines at 30 degrees; faux wood via feTurbulence baseFrequency 0.02 0.2.",
+      "three.js: flatShading and a per-facet normal perturbation in a shader for a hand-faceted look."
+    ],
+    "pairs": [
+      "futurism",
+      "surrealism",
+      "dada-collage"
+    ]
+  },
+  {
+    "id": "surrealism",
+    "name": "Surrealism",
+    "label_vi": "Chủ nghĩa siêu thực · Surrealism",
+    "aliases": [
+      "surrealisme",
+      "siêu thực",
+      "chủ nghĩa siêu thực",
+      "dali",
+      "magritte",
+      "dream imagery"
+    ],
+    "family": "movement",
+    "media": [
+      "graphic",
+      "3d",
+      "motion",
+      "photo",
+      "video",
+      "ui"
+    ],
+    "origin": "Surrealism was defined by André Breton's 1924 manifesto in Paris; Dalí, Magritte, Miró, Ernst and Man Ray made dream images, often with meticulous realism.",
+    "idea": "A dream painted with a realist's precision: two unrelated things placed in clear daylight so that the ordinary becomes impossible, and nothing in the picture admits that anything is wrong.",
+    "signatures": [
+      "Realistic rendering of impossible combinations: a train leaving a fireplace, a room containing a sea, men raining from the sky",
+      "Clear light and long soft shadows, like late afternoon",
+      "Vast empty plains and skies with a low horizon",
+      "Scale contradictions: a tiny figure beside a huge object",
+      "Deadpan matter-of-factness; no explanation, no drama in the handling"
+    ],
+    "avoid": [
+      "Melting clocks or a lobster telephone as decoration: copying the famous images is the cliché; invent a juxtaposition of your own",
+      "Fog, glitch and blur as dream; Surrealism is sharp, evenly lit and daylight-clear",
+      "A fantasy landscape with dragons; surrealism is the everyday displaced, not another world"
+    ],
+    "axes": {
+      "shape": "Keep every object's own exact proportion and rendering; change only its context, scale or one property (an elephant on stilts, a room that holds a sea). Two or three displaced objects at most, one of them 10x too large. Horizon low, in the bottom third; ground flat to the horizon.",
+      "finish": "Smooth meticulous oil: no visible brush, no noise; a cool clear sky with a warm low sun casting long shadows; materials exactly what they are (wood is wood, stone is stone); highlights small and precise.",
+      "palette": [
+        "#E8C98A",
+        "#4A86B8",
+        "#2A2420",
+        "#C0703A",
+        "#F1E8D6"
+      ],
+      "type": "Titles in a fine elegant serif (a didone or a French transitional) or the plain serif of a 1930s exhibition catalogue; text small, cool and matter-of-fact in an empty area; no expressive lettering.",
+      "layout": "Horizon low, a huge empty sky, the object isolated far from the edges; the focal point is the impossible conjunction, centred or slightly left; nothing crowds it.",
+      "motion": "If animated: objects move slowly and literally (a train takes 8–12 s to emerge), soft ease-in-out, no cuts; shadows move with the sun; one impossible event per scene, otherwise still shots with 2–4 s holds; tempo of dream time.",
+      "ui": "Everything behaves literally: buttons keep conventional geometry even when they look like objects; text on a plain sky area, dark ink on light sand or on a white panel; hover grows a shadow, selected is the object in daylight; 4.5:1 and never text over the impossible object."
+    },
+    "mood": [
+      "dreamlike",
+      "uncanny",
+      "matter-of-fact"
+    ],
+    "make": [
+      "CSS: horizon at 66–75 percent height; linear-gradient sky light at the horizon; drop-shadow(35deg 6px 0 2px rgba(0,0,0,.35)) on the object.",
+      "three.js: one DirectionalLight at 12–18 degrees elevation in warm #FFE2B0, PCFSoftShadowMap, a wide shadow camera; fog off.",
+      "Canvas/SVG: scale the key object 10–20x against a small figure; identical light direction for every element."
+    ],
+    "pairs": [
+      "dada-collage",
+      "pop-art",
+      "lowbrow-pop-surrealism"
+    ]
+  },
+  {
+    "id": "dada-collage",
+    "name": "Dada photomontage",
+    "label_vi": "Dada · ghép ảnh",
+    "aliases": [
+      "dadaism",
+      "photomontage",
+      "nghệ thuật Dada",
+      "ghép ảnh",
+      "höch",
+      "heartfield"
+    ],
+    "family": "movement",
+    "media": [
+      "graphic",
+      "type",
+      "motion",
+      "ui"
+    ],
+    "origin": "Dada began at the Cabaret Voltaire in Zürich in 1916; Berlin Dada later made photomontage from press photos (Hannah Höch, Raoul Hausmann, John Heartfield).",
+    "idea": "Cut up the flood of printed images and reassemble the pieces so that their contradictions show: the collage exposes what the originals tried to hide, and the seam is part of the message.",
+    "signatures": [
+      "Press photos cut with scissors: visible edges, conflicting scales, pieces rotated against each other",
+      "A head on the wrong body; machine parts growing out of anatomy",
+      "Printed fragments of type, numbers, headlines and stamps scattered in",
+      "No blending and no shared light; each piece keeps its own exposure",
+      "Pieces overlap with no attempt to hide the join"
+    ],
+    "avoid": [
+      "Seamless, blended collage with airbrushed joins; the cut edge is the content",
+      "Sepia vintage paper as the whole look; much Dada is black-and-white halftone and newsprint with one solid colour",
+      "Random nonsense; a Dada montage makes a pointed jab at something specific"
+    ],
+    "axes": {
+      "shape": "Shapes are cut-out silhouettes: one dominant head or hand at 2–3x expected scale, mechanical parts (bearings, gauges, propellers) inserted where anatomy should be; hard, slightly wobbly scissor edges; pieces rotated 5–20 degrees against each other.",
+      "finish": "Each piece keeps its own photograph: halftone dots, high contrast, different exposure and colour temperature; cream newsprint paper; glue and toner slightly visible; only a 1–2 px drop shadow per piece.",
+      "palette": [
+        "#EDE6D3",
+        "#141414",
+        "#7C7C7C",
+        "#C7362B",
+        "#2B4C7E"
+      ],
+      "type": "Letters cut from newspapers and magazines: mixed sizes, faces and angles, glued at 10–20 degree rotations; headlines large and partly cropped; body copy in a typewriter or a cheap grotesque in one size.",
+      "layout": "Crowded, edge to edge, pieces leaving the frame; the focal point is the biggest head in the top third; small labels distributed in the remaining space; no grid, no margins.",
+      "motion": "If animated: pieces snap into place in 80–120 ms, linear, with a 1–2 frame overshoot like a piece slapped down; the whole assembles in 0.5–1 s; tempo brusque. Dissolves, parallax and slow fades are wrong.",
+      "ui": "Cut-out cards with hard edges and a 1–2 px grey edge; a button is a glued rectangle tilted 2–3 degrees that moves 3 px when pressed; selected shows a red stamp. Text horizontal and readable at 4.5:1; keep the chaos in decoration."
+    },
+    "mood": [
+      "irreverent",
+      "jarring",
+      "sharp"
+    ],
+    "make": [
+      "CSS: images with clip-path: polygon() on a hand-traced outline, each with its own filter: contrast/grayscale/sepia and a 2–3 degree rotate.",
+      "SVG: feTurbulence + feDisplacementMap scale 3 for ragged cut edges; halftone via a dot pattern and feColorMatrix.",
+      "Canvas: drawImage from several sources with globalCompositeOperation 'multiply' to fake newsprint ink."
+    ],
+    "pairs": [
+      "constructivism",
+      "pop-art",
+      "grunge"
+    ]
+  },
+  {
+    "id": "pop-art",
+    "name": "Pop Art",
+    "label_vi": "Pop Art · nghệ thuật đại chúng",
+    "aliases": [
+      "nghệ thuật pop",
+      "warhol",
+      "roy lichtenstein",
+      "nghệ thuật đại chúng",
+      "soup can",
+      "ben-day dots"
+    ],
+    "family": "movement",
+    "media": [
+      "graphic",
+      "3d",
+      "ui",
+      "motion",
+      "type",
+      "photo"
+    ],
+    "origin": "Pop Art emerged in Britain in the mid-1950s and in the US in the early 1960s; Warhol's screenprints and Lichtenstein's enlarged comics are its emblems.",
+    "idea": "Treat the supermarket, the comic and the celebrity as a still life: repeat the image, print it flat and bright, and let the package say everything there is to say.",
+    "signatures": [
+      "Packaging, comics and celebrities as subjects, repeated in a grid with slight variations",
+      "Flat commercial colour inside a black outline of even weight",
+      "Ben-Day dots and mechanical halftone for tone and shading",
+      "Silkscreen misregistration: a colour slipping outside the line",
+      "No visible brush, no depth, no atmosphere"
+    ],
+    "avoid": [
+      "A 2x2 celebrity grid in random colours: the cliché; choose the object with care and vary colour the way a print run does, one ink at a time",
+      "Airbrushed 3D gloss; Pop is flat print, not render",
+      "Softening the outline or adding gradients to make it 'lively'"
+    ],
+    "axes": {
+      "shape": "Objects as the package draws them: frontal, iconic, reduced to a few shapes, with a black outline of even weight (2–4 px at display size); repeated 4–9 times in a grid, each unit identical except for colour; cropped tight like a supermarket shelf.",
+      "finish": "Flat screenprint: 3–5 opaque colours plus black, a 1–2 px misregistration between colours, Ben-Day dots for shading and skin; glossy white paper; no texture except the print dot.",
+      "palette": [
+        "#FFFDF7",
+        "#101010",
+        "#E72762",
+        "#FFD400",
+        "#2A7DE1"
+      ],
+      "type": "Commercial lettering of the period: bold grotesque, hand-lettered comic caps with a heavy outline or a brand script; words inside speech bubbles with a tail; onomatopoeia (WHAAM!) as display type; numerals like price tags.",
+      "layout": "Equal grid repetition with equal gutters, or one frontal object centred with no margin; comic panels with a thick black border; speech bubbles as layout elements; the focal point is the object itself.",
+      "motion": "If animated: hard cuts between panels, no dissolve; zooms snap in 100–200 ms steps of 1.5x; colour changes within the grid every 400–800 ms with no transition; tempo staccato. Smooth ease-in-out and blur are wrong.",
+      "ui": "Buttons are thick black-outlined rectangles with flat colour and a hard 4 px offset shadow, no blur; selected changes fill colour; comic bubbles for tooltips; bold caps in bubbles at 4.5:1; never halftone text."
+    },
+    "mood": [
+      "brash",
+      "deadpan",
+      "commercial"
+    ],
+    "make": [
+      "CSS: background-image: radial-gradient(circle, #000 1px, transparent 1.5px) with background-size 6px for Ben-Day dots; box-shadow: 4px 4px 0 #000.",
+      "SVG: draw the shape 3 times with 1–2 px offsets for misregistration; <pattern> for dots; a thick black stroke on the top copy.",
+      "Canvas: posterize a photo to 5 colours (2 levels per channel) and overlay a dot pattern with 'multiply'."
+    ],
+    "pairs": [
+      "dada-collage",
+      "mid-century-illustration",
+      "op-art"
+    ]
+  },
+  {
+    "id": "op-art",
+    "name": "Op Art",
+    "label_vi": "Nghệ thuật quang học · Op Art",
+    "aliases": [
+      "optical art",
+      "nghệ thuật quang học",
+      "bridget riley",
+      "vasarely",
+      "ảo giác thị giác",
+      "retinal art"
+    ],
+    "family": "movement",
+    "media": [
+      "graphic",
+      "motion",
+      "ui",
+      "3d",
+      "type"
+    ],
+    "origin": "Op Art (optical art) named after the 1965 exhibition The Responsive Eye in New York; Bridget Riley's black-and-white paintings and Victor Vasarely's colour grids.",
+    "idea": "The image happens on the retina, not on the paper: precise patterns of line and colour are built so that the eye manufactures movement, vibration or depth that is not physically there.",
+    "signatures": [
+      "Exact repetition of one unit (line, square, circle, chevron) across the whole surface",
+      "One rule distorted progressively: lines wobble, squares swell, colours swap",
+      "Black and white, or two close complementary colours for maximum flicker",
+      "No subject, no shading, no texture, no visible hand",
+      "Edges shimmer; the surface seems to bulge or ripple although it is flat"
+    ],
+    "avoid": [
+      "Random moiré and wavy 'hypnotic' spirals; Op Art is a controlled distortion with a rule you can state in one sentence",
+      "Anti-aliasing that blurs lines at small scale; the effect needs crisp edges and a line period of 2–4 px or mm",
+      "Rainbow gradients; the classic palette is black and white or two colours at most"
+    ],
+    "axes": {
+      "shape": "Pick one unit (parallel line, square, chevron, circle) and one rule (period, angle or size changes along a gradient); modulate one parameter progressively, e.g. a sine wave of amplitude 0 → 8 px across 40 lines. Keep 30–100 units per side; the whole construction must be stateable as a formula.",
+      "finish": "Perfectly flat, no texture, no shadow: pure ink on white or two flat colours chosen for equal luminance so they vibrate (orange and blue, green and magenta); crisp edges at every scale.",
+      "palette": [
+        "#F6F5F1",
+        "#0D0D0D",
+        "#E8571F",
+        "#1C4FB3",
+        "#8CB83A"
+      ],
+      "type": "Minimal: a plain geometric sans in one weight, set on a clear band free of pattern, letterspaced; never patterned or distorted text; numerals tabular and plain.",
+      "layout": "All-over pattern with no focal point; the pattern is the picture and bleeds off every edge. If a focal point is needed it is where the distortion peaks, usually centred.",
+      "motion": "If animated: the rule's phase travels (a moving sine) in 2–8 s loops, linear, seamless; or a hard swap of the rule every 1–2 s. Never flash faster than 3 Hz; honour prefers-reduced-motion with a static frame.",
+      "ui": "Pattern only in non-reading zones; all text on a solid panel at 4.5:1; buttons are flat squares that swap black and white on hover with a solid label; never animate the pattern behind interactive text or below 3 flashes per second."
+    },
+    "mood": [
+      "dazzling",
+      "precise",
+      "kinetic"
+    ],
+    "make": [
+      "Canvas: nested loops of 1px lines with y += A*sin(x/period + phase); animate phase at a 30 fps cap.",
+      "SVG: <pattern> of vertical lines warped with feDisplacementMap from feTurbulence; scale patternTransform progressively.",
+      "CSS: repeating-linear-gradient for the base; mix-blend-mode: difference over a radial gradient for the bulge."
+    ],
+    "pairs": [
+      "pop-art",
+      "kinetic-art",
+      "suprematism"
+    ]
+  },
+  {
+    "id": "art-deco",
+    "name": "Art Deco",
+    "label_vi": "Art Deco · trang trí 1925",
+    "aliases": [
+      "trang trí nghệ thuật",
+      "deco",
+      "streamline moderne",
+      "expo 1925",
+      "phong cách trang trí",
+      "ziggurat"
+    ],
+    "family": "movement",
+    "media": [
+      "graphic",
+      "3d",
+      "ui",
+      "type",
+      "motion",
+      "game"
+    ],
+    "origin": "Named after the 1925 Exposition des Arts Décoratifs in Paris; Art Deco shaped skyscrapers, cinemas, ocean liners and posters of the 1920s–30s.",
+    "idea": "Luxury made geometric: ornament is compressed into sunburst, chevron and stepped profile, symmetry is strict, and richness comes from the polished material itself rather than from applied decoration.",
+    "signatures": [
+      "Sunburst, chevron and stepped (ziggurat) forms; repeated verticals",
+      "Strict symmetry and a central emphasis; elongated figures and speed stripes",
+      "Black, gold and cream with a few jewel colours (teal, coral)",
+      "Lacquer, inlay and polished metal in flat planes; no visible brush",
+      "Condensed geometric capitals or thin high-contrast lettering, stacked and centred"
+    ],
+    "avoid": [
+      "Gatsby glitter and gold gradients everywhere; the real palette is restrained and the shine comes from a few polished surfaces",
+      "Ornament applied to any shape; Deco ornament is geometric, symmetrical and part of the silhouette",
+      "Floral curls and whiplash lines; those belong to Art Nouveau, not Deco"
+    ],
+    "axes": {
+      "shape": "Symmetry about a central vertical axis; silhouettes step outward like a ziggurat or inward like a chevron; figures and objects elongated 1.5x in height; fans, arches and speed stripes; no free curve without a geometric law.",
+      "finish": "Flat polished planes: black lacquer, gold leaf or brass, cream enamel, inlaid wood; highlights hard and narrow on metal; no visible texture; in 3D, gold metalness 1 roughness 0.25, black lacquer with clearcoat.",
+      "palette": [
+        "#14120F",
+        "#C9A44A",
+        "#EFE3C8",
+        "#1E6B6B",
+        "#C94E42"
+      ],
+      "type": "Condensed geometric caps with high-waisted letters, or an elegant high-contrast modern face, letterspaced and stacked in centred lines; numerals in the same caps; thin rules and frames around.",
+      "layout": "Centre-weighted and symmetric: a tall central element flanked by stepped or mirrored wings; a geometric frame; the focal point at top centre, a sunburst or the title.",
+      "motion": "If animated: lines extend symmetrically from the centre outward, 300–600 ms, ease-out; sunbursts draw their rays in sequence; a metallic sheen crosses a surface once in 800–1200 ms. Tempo poised; no bounce, wobble or random rotation.",
+      "ui": "Panels framed with gold hairlines or stepped corners; buttons are tall rectangles with stepped edges and a metal gradient; selected state is gold fill with black text. Cream on black body text at 7:1; gold only on icons and headings."
+    },
+    "mood": [
+      "glamorous",
+      "geometric",
+      "confident"
+    ],
+    "make": [
+      "CSS: stepped corners via clip-path with 3 steps of 6px; sunburst with repeating-conic-gradient(from 0deg, #C9A44A 0 6deg, transparent 6deg 12deg).",
+      "SVG: 0.75px gold strokes; mirrored groups with transform scale(-1,1); ziggurat from rects of height 8/16/24.",
+      "three.js: MeshStandardMaterial metalness 1 roughness 0.25 for gold; MeshPhysicalMaterial clearcoat 1 on black lacquer."
+    ],
+    "pairs": [
+      "art-nouveau",
+      "googie",
+      "art-deco-type"
+    ]
+  },
+  {
+    "id": "art-nouveau",
+    "name": "Art Nouveau",
+    "label_vi": "Tân nghệ thuật · Art Nouveau",
+    "aliases": [
+      "jugendstil",
+      "tân nghệ thuật",
+      "whiplash curve",
+      "mucha",
+      "secession",
+      "nghệ thuật mới"
+    ],
+    "family": "movement",
+    "media": [
+      "graphic",
+      "3d",
+      "type",
+      "motion",
+      "ui"
+    ],
+    "origin": "Art Nouveau, c. 1890–1910: Mucha's posters in Paris, Horta's houses in Brussels, Guimard's Paris metro entrances; Jugendstil in Germany, the Secession in Vienna.",
+    "idea": "The line of nature made into structure: one whiplash curve grows into stems, hair and ironwork, and the picture is organised like a plant rather than on a grid.",
+    "signatures": [
+      "The whiplash line: an S-curve that reverses in a loop, in hair, stems, smoke and ironwork",
+      "Flat colour bounded by a dark contour, like stained glass or Japanese prints",
+      "Women with flowing hair, lilies and iris, peacocks and dragonflies",
+      "Tall narrow formats, decorative frames, lettering merged with the image",
+      "Dusty colours: olive, mauve, gold, mustard on cream"
+    ],
+    "avoid": [
+      "A straight-edged ornament or a rectangular grid in the layout; the frame itself curves",
+      "Psychedelic 1960s lettering; Nouveau lettering is flat, squared and architectural, with a double outline",
+      "Gradient shading inside forms; colour is flat inside a contour"
+    ],
+    "axes": {
+      "shape": "Everything is derived from the stem: verticals that swell and taper, S-curves with looped terminals, asymmetry inside a tall frame. Figures frontal, the head in a halo of hair that fills the top. Enclose the whole in an arch, a keyhole or a cartouche; rectangles only as the format.",
+      "finish": "Flat colour inside a dark contour (2–3 px, dark brown); a few flat decorative textures (dots, mosaic squares, gold leaf); no modelling except one second flat tone; matte lithographic print.",
+      "palette": [
+        "#E9DDBF",
+        "#3A2A28",
+        "#6E7A46",
+        "#A8756E",
+        "#C7993F"
+      ],
+      "type": "Lettering is part of the architecture: squared, flat letters in a cartouche or a mosaic halo, title in caps with wide letterspacing and a double outline; body copy in a readable serif or a plain sans.",
+      "layout": "Tall vertical format (2:1 or 3:1), figure centred with a halo behind the head, text in a shaped cartouche at the top or bottom; an asymmetrical border with one floral corner heavier than the rest.",
+      "motion": "If animated: stems grow by stroke-dashoffset in 600–1200 ms ease-out; hair and drapery sway on a 3–4 s sine at 2–4 px amplitude; loops close with a 3–5 percent overshoot. Tempo languid and continuous; hard cuts are wrong.",
+      "ui": "Buttons are cartouches with a contour and a flat fill; selected fills with the accent; inputs have a thin double border and a stem at one corner. Text on solid flat panels, dark brown on cream at 7:1; ornament at the frame edges only, never behind text."
+    },
+    "mood": [
+      "ornate",
+      "organic",
+      "romantic"
+    ],
+    "make": [
+      "SVG: cubic Bézier stems with round caps and a taper via two offset paths; reveal with stroke-dashoffset; mirrored cartouche with <use transform=scale(-1,1)>.",
+      "CSS: border-radius 50% 50% 0 0 for an arch frame; double border via box-shadow inset 0 0 0 2px; flat colours only.",
+      "Canvas: fill a contour path with flat colour, stroke in dark brown, offset the fill 1px for a cloisonné look."
+    ],
+    "pairs": [
+      "arts-and-crafts",
+      "art-deco",
+      "ukiyo-e"
+    ]
+  },
+  {
+    "id": "arts-and-crafts",
+    "name": "Arts and Crafts",
+    "label_vi": "Nghệ thuật và thủ công · Morris",
+    "aliases": [
+      "arts and crafts",
+      "william morris",
+      "thủ công",
+      "craftsman style",
+      "nghệ thuật thủ công",
+      "kelmscott"
+    ],
+    "family": "movement",
+    "media": [
+      "graphic",
+      "type",
+      "ui",
+      "3d",
+      "game"
+    ],
+    "origin": "Arts and Crafts grew from William Morris's work in Britain from the 1860s; his firm made wallpaper, textiles and books, and the Kelmscott Press from 1891.",
+    "idea": "Honest material and visible making: ornament comes from nature drawn flat by a master hand, the craft itself is the point, and the pattern is printed, woven or carved rather than machine-perfect.",
+    "signatures": [
+      "Flat botanical pattern (daisy, willow bough, marigold, acanthus, birds) in a half-drop repeat",
+      "Flat colour with a dark outline, slightly offset as in a woodblock print",
+      "Medievalising type with decorated initials and thick two-rule borders (Kelmscott style)",
+      "Deep warm palette: indigo, madder red, ochre, olive, cream",
+      "Visible material: paper tooth, linen weave, oak grain"
+    ],
+    "avoid": [
+      "Beige and rough edges with no drawing skill; Morris demanded masterly drawing within a flat convention",
+      "Perfect vector symmetry; the hand-drawn repeat wobbles and prints with slight misregistration",
+      "Thin light type and airbrushed shading; the style wants weight and flatness"
+    ],
+    "axes": {
+      "shape": "Flatten plants to a silhouette: stems as even-width lines, leaves as flat shapes with one vein, flowers as rosettes of 5–8 petals; repeat as a half-drop (the next tile offset half a motif) with neighbouring motifs touching. Figures, if any, in medieval dress with heavy outlines and no foreshortening.",
+      "finish": "Block-printed ink on coarse paper or woven cloth; 1–2 px misregistration between outline and fill; matte, no gloss, visible paper tooth; wood is dark oak, metal blackened iron.",
+      "palette": [
+        "#E7D9B8",
+        "#1F2A44",
+        "#8E3A2A",
+        "#B8862D",
+        "#5C6B3A"
+      ],
+      "type": "A heavy 15th-century-inspired roman like Morris's Golden Type: tall ascenders, dark even colour, decorated initials with vine; headings in caps with wide word spacing; body text in the same face, never a modern grotesque.",
+      "layout": "An all-over repeat, or a framed page with a thick border of two rules of different weight and a decorated initial; centred text block, wide margins; the focal point is the initial or the title, top centre.",
+      "motion": "If animated: motifs print on block by block, 400–700 ms each, in a sequence that follows the repeat, soft ease-in-out; page turns fade 300–400 ms; tempo unhurried and hand-paced. Elastic and mechanical timing are wrong.",
+      "ui": "Buttons are rectangles with a 2–3 px dark outline and a flat fill; pressed moves 1 px and drops the outline; patterns only at the margins; text in the heavy serif at 18 px minimum, indigo on cream at 7:1."
+    },
+    "mood": [
+      "handmade",
+      "earnest",
+      "medieval"
+    ],
+    "make": [
+      "SVG: a motif in <defs> tiled with <pattern patternTransform=translate(0.5,0)> for a half-drop; rotate the fill group 0.5 degrees for misregistration.",
+      "CSS: two borders via box-shadow 0 0 0 3px and 0 0 0 6px in two weights; font-variant: small-caps for headings.",
+      "Canvas: draw outline and fill in two passes, translating the fill context by (1.5, -1) px before the second."
+    ],
+    "pairs": [
+      "art-nouveau",
+      "wabi-sabi",
+      "ukiyo-e"
+    ]
+  },
+  {
+    "id": "swiss-style",
+    "name": "International Typographic Style",
+    "label_vi": "Phong cách Thụy Sĩ · kiểu chữ quốc tế",
+    "aliases": [
+      "lưới Thụy Sĩ",
+      "international typographic style",
+      "phong cách Thụy Sĩ",
+      "helvetica",
+      "grid system",
+      "müller-brockmann"
+    ],
+    "family": "movement",
+    "media": [
+      "graphic",
+      "ui",
+      "type",
+      "motion",
+      "3d"
+    ],
+    "origin": "Developed in Switzerland in the 1950s: Josef Müller-Brockmann in Zürich and Armin Hofmann in Basel, set in Akzidenz-Grotesk and later Helvetica.",
+    "idea": "The grid is the design: order comes from flush-left type, a strict modular grid, objective photography and asymmetric layout that lets content state itself without decoration.",
+    "signatures": [
+      "Flush-left, ragged-right type on a visible modular grid; mathematical spacing",
+      "A large scale jump between headline and body (1:8 or more) and a lot of white space",
+      "A neutral grotesque in two or three weights; black, white, one signal colour",
+      "Objective, straight-on photography, unretouched",
+      "Asymmetric balance; giant numerals as graphic elements"
+    ],
+    "avoid": [
+      "Helvetica on white with nothing else: the style is grid discipline, not one font",
+      "Centred text and decorative shapes; Swiss layout is flush left and asymmetric",
+      "Gradients and 3D effects; Swiss surfaces are flat ink or unretouched photo"
+    ],
+    "axes": {
+      "shape": "Everything aligns to a modular grid (e.g. 12 columns × 6 rows) with a fixed baseline unit (e.g. 8 px); rules, bars and image blocks take whole cells. Circles, bars and diagonal rules as the only graphic accents; no illustration.",
+      "finish": "Flat ink on uncoated white; photography in black and white or neutral colour, sharp, unmanipulated; no shadow, no gradient, no texture except paper.",
+      "palette": [
+        "#F4F3EF",
+        "#111111",
+        "#E8302A",
+        "#6E6E6E"
+      ],
+      "type": "Neutral grotesque (Akzidenz-Grotesk, Helvetica) in regular and bold only; headline at 60–120 pt against 8–10 pt body; tracking tight at display sizes, 0 at text; numerals tabular; caps for labels, sentence case for body, flush left.",
+      "layout": "Modular grid with headlines spanning several columns and text in one or two; asymmetry; the focal point is the top-left cell where the largest type sits; white space as an active element; a giant numeral as an anchor.",
+      "motion": "If animated: blocks slide along grid lines and lock in, 300–500 ms, ease-out (cubic-bezier(.2,.7,.2,1)); scale changes in whole steps; tempo even and systematic. Overshoot, bounce and rotation are wrong.",
+      "ui": "The grid is literal: controls occupy whole cells; focus is a 2 px black rule under the label; hover darkens the text; selected is a solid red bar. Black on white at 7:1; hierarchy by size, not colour; no rounded corners, no shadows."
+    },
+    "mood": [
+      "objective",
+      "ordered",
+      "understated"
+    ],
+    "make": [
+      "CSS Grid: repeat(12, 1fr) with 16px gap; type scale 12/15/19/24/60/120 on a 1.25 step; one timing token for all transitions.",
+      "WAAPI: element.animate([{transform: translate(0,24px)},{transform: none}], {duration: 400, easing: 'cubic-bezier(.2,.7,.2,1)', fill: 'both'}) staggered 80 ms by row.",
+      "SVG: 0.5px guides as construction lines; circles and bars snapped to the grid; text in Akzidenz-Grotesk, Helvetica, sans-serif."
+    ],
+    "pairs": [
+      "bauhaus",
+      "de-stijl",
+      "minimal"
+    ]
+  },
+  {
+    "id": "mid-century-illustration",
+    "name": "Mid-century illustration",
+    "label_vi": "Minh họa giữa thế kỷ 20 · 1950s",
+    "aliases": [
+      "mid-century modern",
+      "1950s illustration",
+      "minh họa giữa thế kỷ",
+      "minh họa 1950s",
+      "UPA cartoon",
+      "eames era"
+    ],
+    "family": "movement",
+    "media": [
+      "graphic",
+      "ui",
+      "motion",
+      "3d",
+      "type",
+      "game"
+    ],
+    "origin": "American commercial illustration of the late 1940s–1960s: UPA's flat stylised cartoons, advertising art and Charley Harper's wildlife prints.",
+    "idea": "Simplify to the smile: a few flat shapes, a limited palette and one legible gesture, with no shading except a single second tone.",
+    "signatures": [
+      "Flat stylised figures: oval heads, simplified bodies, one large gesture (UPA's cartoons)",
+      "A palette of 4–6 muted colours with grainy print texture",
+      "One flat shadow tone and no gradient",
+      "Textured paper, slight grain, offset-print look",
+      "Rounded hand-lettered sans or casual script; naive but polished"
+    ],
+    "avoid": [
+      "Modern vector cleanliness; the era printed on textured paper with imperfect registration",
+      "Many colours and smooth gradients; 4–6 flat colours plus a second tone is the limit",
+      "Faceless corporate blobs; mid-century figures have gestures, noses and expressions"
+    ],
+    "axes": {
+      "shape": "Reduce a figure to 2–3 shapes (an oval head, a wedge body) with one large gesture; cars, houses and appliances rounded and forward-leaning with tail fins; ellipses, beans, boomerangs and amoeba shapes; lines confident and tapered.",
+      "finish": "Flat gouache or screenprint: matte, slight grain, one second tone for shadow; edges hand-painted and a little soft; paper tooth visible; in 3D, flat-shaded with a grain texture.",
+      "palette": [
+        "#F1E5CC",
+        "#2B3A4A",
+        "#D9603B",
+        "#7FA48B",
+        "#E3B23C"
+      ],
+      "type": "Rounded geometric sans or a casual advertising script of the 1950s, lowercase, regular weight; round large numerals; headlines set tight with a slight bounce; no ultra-thin modern faces.",
+      "layout": "A stage: horizon low or high, a big flat sky, one figure off-centre, text in a reserved corner in a simple block; one hero and one caption, as in a poster.",
+      "motion": "If animated: limited animation, 12 drawings per second on twos, holds of 6–10 frames then a fast move of 4–6 frames, ease-in-out; tempo jaunty. Fluid overlapping action and squash-and-stretch are wrong; shapes slide rather than limbs bend.",
+      "ui": "Flat buttons with a hard edge and a 2 px darker outline; selected is a solid darker tone; cards with a cream paper texture; dark navy text on cream at 7:1; icons simplified like the figures; no shadows or gloss."
+    },
+    "mood": [
+      "cheerful",
+      "naive",
+      "retro"
+    ],
+    "make": [
+      "SVG: fill-only shapes with a second-tone group 12 percent darker; feTurbulence for paper grain at 0.05 opacity.",
+      "CSS: flat colours; paper texture via a tiled image or repeating-radial-gradient at 4 percent opacity; border-radius no more than 12px.",
+      "three.js: MeshToonMaterial with a 2-step gradientMap, flatShading, low-frequency noise texture for grain."
+    ],
+    "pairs": [
+      "pop-art",
+      "googie",
+      "scandinavian-design"
+    ]
+  },
+  {
+    "id": "memphis",
+    "name": "Memphis Design",
+    "label_vi": "Memphis · Milan 1981",
+    "aliases": [
+      "memphis design",
+      "memphis milano",
+      "sottsass",
+      "họa tiết thập niên 80",
+      "postmodern design",
+      "phong cách Memphis"
+    ],
+    "family": "movement",
+    "media": [
+      "graphic",
+      "3d",
+      "ui",
+      "motion",
+      "type",
+      "game"
+    ],
+    "origin": "Memphis Group, founded in Milan in 1981 by Ettore Sottsass; its furniture, patterned laminates and textiles defined 1980s postmodern design.",
+    "idea": "Design as a joke with a straight face: throw good taste out and mix plastic laminate, terrazzo, squiggles and clashing pastels into objects that look like toys for adults.",
+    "signatures": [
+      "Terrazzo, squiggles, dots, stripes and grids competing on one object",
+      "Pastel pink, mint and yellow with black-and-white graphic patterns; a deliberate clash",
+      "Geometric primitives with no function: a circle, a zigzag, a triangle glued on",
+      "Flat matte laminate; no shading, no realistic material",
+      "Asymmetry and a hand-drawn wobble; proportions deliberately 'wrong'"
+    ],
+    "avoid": [
+      "1980s Miami Vice neon (pink and cyan glow); Memphis is pastel and black-and-white pattern, not neon",
+      "One pattern everywhere; the style needs 3–4 competing patterns on one object, held by flat colour blocks",
+      "Gradients and gloss; surfaces are matte laminate"
+    ],
+    "axes": {
+      "shape": "Geometric primitives (circle, triangle, zigzag, semicircle) as appliqué on a simple rectangular body; exaggerated proportions (a thin top on fat legs); legs and handles asymmetric; outlines wobble 1–2 degrees; in 3D, sharp edges and flat colour.",
+      "finish": "Matte plastic laminate printed with patterns: terrazzo (irregular speckle), bold stripes, checker, squiggles; flat colour; no reflections, only a hard contact shadow.",
+      "palette": [
+        "#F2C1D1",
+        "#BFE6D4",
+        "#F7D94C",
+        "#1B1B1B",
+        "#F5F0E6",
+        "#6F8BE6"
+      ],
+      "type": "A chunky geometric sans or rounded display in alternating weights and sizes; letters in different colours with baseline shifts; outline letters with a 4 px black offset shadow; no serif.",
+      "layout": "Collage-like: no grid or a broken grid, elements colliding and overlapping, pattern blocks at angles; the focal point is the loudest clash; about 70 percent filled but asymmetric.",
+      "motion": "If animated: shapes pop in with scale 0 → 1.1 → 1, 250–350 ms, ease-out-back; patterns slide at different speeds (10–20 s loops); a squiggle draws itself; tempo playful, off-beat; uniform easing across all elements is wrong, stagger at random.",
+      "ui": "Buttons are patterned blocks with a black outline and a hard offset shadow; selected swaps the pattern; inputs with a zigzag underline. Text only on a solid block at 4.5:1; limit pattern to about 30 percent of the surface or it becomes unreadable."
+    },
+    "mood": [
+      "playful",
+      "clashing",
+      "irreverent"
+    ],
+    "make": [
+      "SVG: terrazzo via a <pattern> of 20–30 random polygons on a pastel ground; squiggles as round-capped paths; apply patterns through clipPath shapes.",
+      "CSS: hard shadows via box-shadow: 4px 4px 0 #1b1b1b; outline text via -webkit-text-stroke: 1.5px black with a white fill.",
+      "three.js: MeshBasicMaterial with a canvas-drawn terrazzo texture; sharp-edged BoxGeometry; a single DirectionalLight for a hard shadow, no ambient."
+    ],
+    "pairs": [
+      "pop-art",
+      "psychedelic",
+      "maximalism"
+    ]
+  },
+  {
+    "id": "grunge",
+    "name": "Grunge / Ray Gun",
+    "label_vi": "Grunge · kiểu chữ 1990s",
+    "aliases": [
+      "grunge typography",
+      "ray gun",
+      "david carson",
+      "thiết kế thập niên 90",
+      "phong cách grunge",
+      "distressed type"
+    ],
+    "family": "movement",
+    "media": [
+      "graphic",
+      "type",
+      "motion",
+      "ui"
+    ],
+    "origin": "Grunge typography of the early 1990s, above all David Carson's Ray Gun (from 1992) and Beach Culture; distressed faces from small digital type foundries.",
+    "idea": "Legibility is not a law: type and image are torn, layered and misprinted so the page communicates attitude first and information second, and the crash of elements is the design.",
+    "signatures": [
+      "Overlapping layers of type, photo and texture; columns that run into each other",
+      "Distressed, scratched or photocopied type; letterpress roughness",
+      "Type as texture: a headline cut by the fold or cropped at the edge",
+      "Monochrome photography, high contrast, halftone and photocopy artefacts",
+      "No visible grid; asymmetric to the point of chaos"
+    ],
+    "avoid": [
+      "One grunge texture over a clean layout; the distress must be structural (collision, cropping, misregistration)",
+      "Destroying legibility everywhere; Carson still left body text readable in places",
+      "Brown grubby paper as the whole style; Ray Gun pages were often stark white with torn imagery"
+    ],
+    "axes": {
+      "shape": "No fixed grid: blocks of type, photo and texture intersect at angles, run off the page and break at the fold; headlines at extreme sizes cut by the gutter; one element is almost illegible by design, the rest readable.",
+      "finish": "Xerox, halftone, torn paper, dirty plate: high-contrast black on white with grey noise, ink smudges, scratches and toner dust; photography in hard black and white; colour, when present, is a single acid accent.",
+      "palette": [
+        "#F2F0EA",
+        "#0A0A0A",
+        "#6B6B6B",
+        "#C22C2C"
+      ],
+      "type": "Distressed or experimental faces: condensed caps, reversed out, letterspaced at random, set vertically or inverted; body text in a cheap typewriter or a grunged serif; sizes clash (8 pt next to 72 pt).",
+      "layout": "Deconstructed: the focal point is the largest clash of type and image, often at a corner or edge; columns ignore each other; no centre and no margin logic.",
+      "motion": "If animated: hard cuts and jump cuts (0 ms), frames flashing 80–120 ms, type sliding in at 15–30 degrees, randomised timing with no easing curve; tempo jarring. Smooth fades, parallax and orderly staggering are wrong.",
+      "ui": "Body text, buttons and forms on solid legible panels; distress belongs to headings and imagery only; selected state is a torn-edge underline or a stamp; text at 4.5:1 on the clean panel."
+    },
+    "mood": [
+      "raw",
+      "rebellious",
+      "messy"
+    ],
+    "make": [
+      "CSS: background-blend-mode: multiply with a noise image; transform: rotate(-2deg) and clip-path on headline blocks; mix-blend-mode: difference between text and photo.",
+      "SVG: feTurbulence baseFrequency 0.9 + feDisplacementMap scale 8 for rough edges; halftone via feColorMatrix and a dot pattern.",
+      "Canvas: draw the text, then punch random transparent pixels with 'destination-out' for a worn plate."
+    ],
+    "pairs": [
+      "dada-collage",
+      "brutalism",
+      "expressionism"
+    ]
+  },
+  {
+    "id": "psychedelic",
+    "name": "Psychedelic poster art",
+    "label_vi": "Psychedelic · áp phích 1960s",
+    "aliases": [
+      "psychedelia",
+      "chữ gây ảo giác",
+      "fillmore posters",
+      "áp phích 1960s",
+      "acid lettering",
+      "wes wilson"
+    ],
+    "family": "movement",
+    "media": [
+      "graphic",
+      "type",
+      "motion",
+      "ui"
+    ],
+    "origin": "Psychedelic posters for San Francisco dance halls (Fillmore, Avalon Ballroom), mid-1960s to early 1970s; Wes Wilson, Victor Moscoso and Rick Griffin.",
+    "idea": "Lettering is the picture: the words melt into a vibrating field of opposing colours so the poster must be deciphered, and deciphering it is the experience.",
+    "signatures": [
+      "Hand-drawn lettering that fills the poster: inflated, warped, melted, letters touching",
+      "Vibrating colour: complementary pairs of equal brightness, orange and pink against blue and green",
+      "Dense ornament: swirls, halos, eyes, flames, Art Nouveau curves, Victorian forms",
+      "No empty ground; the eye pulled in every direction",
+      "Opaque screenprint in 4–6 colours including fluorescent pink"
+    ],
+    "avoid": [
+      "Rainbow gradients and tie-dye as the whole look; the real posters are flat ink and dense line",
+      "Legibility first; the lettering is meant to be solved, but the key words must be decodable on a second look",
+      "Airbrush glow; this is opaque flat ink, butt-edged, on coloured stock"
+    ],
+    "axes": {
+      "shape": "Letterforms are the forms: inflate letters until they touch, warp them into S-curves and ovals or sculpt them into figures; a frame of curls, eyes, flames and Indian-style ornament inside a tight border; interior packed, no ground visible.",
+      "finish": "Flat opaque screenprint ink, 4–6 colours including fluorescent pink and orange; hard butt edges, no blending; slight texture from printing on coloured or metallic stock; no gradients, no airbrush.",
+      "palette": [
+        "#F04E98",
+        "#FF7A1A",
+        "#FFE11A",
+        "#1A8A6B",
+        "#2438A5",
+        "#120A18"
+      ],
+      "type": "Hand-lettered, not typeset: inflated letters with a hairline interior line or hollow letters filled with a second colour; title lettering read as image first, text second; small copy in an Art Nouveau revival hand.",
+      "layout": "Tall narrow format; a border of ornament around a dense central field; the title coils around the central figure; the focal point is where the densest colour vibration meets the largest letters; venue and date small and readable at the bottom.",
+      "motion": "If animated: slow breathing (scale 1 → 1.03 over 4–6 s), lettering wobbling on a 1–2 s sine, colours swapping between two complementary pairs every 2–4 s in seamless loops; tempo hypnotic; no fast cuts or mechanical easing; honour reduced-motion.",
+      "ui": "The poster look for the hero only; controls and body text on solid flat areas with heavy outlines at 4.5:1; buttons as blob shapes with a 2 px black outline and a solid fill; selected swaps to the complementary colour; never animate the pattern behind text."
+    },
+    "mood": [
+      "hypnotic",
+      "trippy",
+      "exuberant"
+    ],
+    "make": [
+      "SVG: text on curved paths, warped with feDisplacementMap from feTurbulence (scale 20); double outline by stroke + fill on a duplicated text.",
+      "CSS: mix-blend-mode: difference between two complementary layers for vibration; animation scale 1 → 1.03 over 5 s alternate infinite.",
+      "Canvas: draw the letter 3 times with increasing line width and alternating colours (orange, pink, blue) for the vibrating outline."
+    ],
+    "pairs": [
+      "art-nouveau",
+      "op-art",
+      "pop-art"
+    ]
+  },
+  {
+    "id": "maximalism",
+    "name": "Maximalism",
+    "label_vi": "Cực đại · maximalism",
+    "aliases": [
+      "maximalist",
+      "more is more",
+      "cực đại",
+      "chủ nghĩa cực đại",
+      "pattern clash",
+      "eclectic"
+    ],
+    "family": "movement",
+    "media": [
+      "graphic",
+      "3d",
+      "ui",
+      "type",
+      "game",
+      "motion"
+    ],
+    "origin": "A reaction to minimalism in 2010s interiors, fashion and graphic design, with no single founder; it draws on Victorian clutter, Memphis and 1980s pattern.",
+    "idea": "More is more: layer pattern on pattern, colour on colour, object on object until every surface is occupied, and hold it together by one ruling idea or a colour that echoes everywhere.",
+    "signatures": [
+      "Every surface covered: wall, fabric, frame, object; no empty ground",
+      "3–6 patterns in one view (stripes, florals, animal print, checker) clashing deliberately",
+      "Saturated colour at full strength in many hues, not a palette of three",
+      "Eclectic references side by side: baroque frame, folk art, pop image",
+      "Held together by a repeated colour or motif, not by rest"
+    ],
+    "avoid": [
+      "Random clutter with no echo; maximalism needs one repetition (a colour, a shape) that appears everywhere",
+      "Everything saturated equally; one element must be the loudest and the others serve it",
+      "Neon glow and lens flares as decoration; this is accumulation of things, not effects"
+    ],
+    "axes": {
+      "shape": "Layers of distinct silhouettes at several scales: large (frames, furniture), medium (flowers, figures), small (dots, stitch marks), each scale repeating at least 3 times; borders, frames and fringes thick; corners filled with ornament, not radius.",
+      "finish": "Mix materials visibly: velvet, lacquer, brass, ceramic, embroidery, matte next to gloss; flat print with a slight grain; in 3D, roughness varies between neighbouring objects; textures dense, never blurred.",
+      "palette": [
+        "#7B1E4B",
+        "#D9561E",
+        "#F2C230",
+        "#1C5A5A",
+        "#2B2F8A",
+        "#F4E5D6"
+      ],
+      "type": "Display faces of one strong character (fat serif, high-contrast didone, decorative blackletter) used in many sizes and colours, with smaller supporting text in a readable serif; letters can be filled with pattern; text integrated into the image.",
+      "layout": "Full bleed, edge to edge, frames nested inside frames; the focal point is the most saturated and detailed cluster, placed at a third; radial or nested composition rather than one grid; balance by colour echo across the whole.",
+      "motion": "If animated: layers rotate and slide at different speeds (parallax), 2–4 s loops, continuous; small elements pulse in 400–800 ms waves, ease-in-out; tempo lush and busy. Single-element minimal motion is too thin.",
+      "ui": "At least one solid panel per screen for body text; controls in one accent colour that echoes 2–3 times elsewhere; state changes use fill and pattern; 4.5:1 for text; the density lives in the hero and the borders."
+    },
+    "mood": [
+      "abundant",
+      "opulent",
+      "eclectic"
+    ],
+    "make": [
+      "CSS: layered background-image patterns with background-blend-mode: multiply; nested box-shadows for frames inside frames.",
+      "SVG: nested <use> of one frame scaled 1/0.9/0.8; fill text with a <pattern>; rotate patternTransform 0/30/60 degrees.",
+      "three.js: normal maps on every object; fill the scene until no background is visible; thread one hue through all materials."
+    ],
+    "pairs": [
+      "memphis",
+      "baroque",
+      "psychedelic"
+    ]
+  },
+  {
+    "id": "brutalism",
+    "name": "Brutalism (architecture)",
+    "label_vi": "Brutalism · bê tông thô",
+    "aliases": [
+      "brutalist",
+      "béton brut",
+      "bê tông thô",
+      "new brutalism",
+      "concrete architecture",
+      "brutalism kiến trúc"
+    ],
+    "family": "movement",
+    "media": [
+      "3d",
+      "graphic",
+      "ui",
+      "game",
+      "motion"
+    ],
+    "origin": "Architectural Brutalism, 1950s–70s: Le Corbusier's béton brut at the Unité d'Habitation (Marseille, 1952) and the Smithsons' New Brutalism in Britain.",
+    "idea": "Structure as ornament: the material as it was poured, the services shown, the mass heavy and honest; a building states what it is made of and how.",
+    "signatures": [
+      "Board-marked concrete: the grain of timber formwork, tie holes in a regular grid",
+      "Massive blocky volumes; one modular unit repeated 10–100 times; top-heavy masses",
+      "Services and circulation expressed: ducts outside, walkways in the air",
+      "Small deep windows in thick walls; hard shadows",
+      "No applied decoration; proportion and texture only"
+    ],
+    "avoid": [
+      "Soviet ruin and bombed-out concrete as the cliché; real brutalism is well kept, geometric and sunlit",
+      "Smooth grey plastic in 3D; the surface is formwork and weathering",
+      "Ornament, many colours and roundness; at most one signal colour on a door or a lift tower"
+    ],
+    "axes": {
+      "shape": "Stack heavy rectangular volumes; repeat one cell (a unit with a deep loggia) 10–100 times in both directions; cantilever the upper mass over a recessed base. Windows deep-set squares or slits; edges sharp, radii zero; circulation as exposed ramps and bridges.",
+      "finish": "Béton brut: visible horizontal board marks every 10–20 cm, formwork tie holes in a regular grid, streaks of weathering under openings; in 3D, roughness 0.8–0.9, slight colour variation per module; one signal colour (red, ochre) on a door or lift tower.",
+      "palette": [
+        "#A39F98",
+        "#5C5853",
+        "#F0EDE6",
+        "#C0392B",
+        "#2B2B28"
+      ],
+      "type": "Heavy grotesque or early 1970s stencil-like caps, letterspaced, on a flat wall; wayfinding as a plain painted sans; numerals large and plain; no serif, no script, no ornament.",
+      "layout": "Monumental and on a strict module; the focal point is the one large void (an entrance cavity); a grid of units; mass runs to the edge with no margins.",
+      "motion": "If animated: masses slide in like a crane lowering a block, 500–900 ms, ease-in-out with a hard stop; lights come on module by module 100 ms apart; tempo slow and weighty. Light, bouncy transitions are wrong.",
+      "ui": "Thick 3–4 px borders, hard corners, concrete grey panels, black type; buttons are rectangular blocks that depress 2–4 px with a hard shadow; selected is the signal colour; 7:1 for body text; no rounded corners, no gradients."
+    },
+    "mood": [
+      "monumental",
+      "honest",
+      "severe"
+    ],
+    "make": [
+      "three.js: MeshStandardMaterial roughness 0.85, a board-mark normal map (horizontal lines every 0.15 units) and a tie-hole grid texture; DirectionalLight at 30 degrees for deep shadows.",
+      "CSS: border: 3px solid #2b2b28; box-shadow: 4px 4px 0 #2b2b28, and translate(4px,4px) on :active; a concrete noise background.",
+      "Canvas: a module cell in nested loops with a per-cell random shade of ±6 percent for weathering."
+    ],
+    "pairs": [
+      "web-brutalism",
+      "constructivism",
+      "swiss-style"
+    ]
+  },
+  {
+    "id": "ukiyo-e",
+    "name": "Ukiyo-e",
+    "label_vi": "Phù thế hội · Ukiyo-e",
+    "aliases": [
+      "japanese woodblock",
+      "phù thế hội",
+      "hokusai",
+      "hiroshige",
+      "great wave",
+      "tranh khắc gỗ Nhật Bản"
+    ],
+    "family": "movement",
+    "media": [
+      "graphic",
+      "3d",
+      "motion",
+      "type",
+      "ui",
+      "game"
+    ],
+    "origin": "Japanese woodblock prints of the Edo period (1603–1868), at their peak c. 1790–1860: Hokusai's Great Wave (c. 1831), Hiroshige's Tōkaidō series (1833–34).",
+    "idea": "A flat printed world where the line is the drawing: contour, fixed flat colour and one printed gradient say everything, and empty space is left as bare paper.",
+    "signatures": [
+      "Flat colour inside a firm contour of varying weight; no shading except one printed gradient (bokashi) in sky or water",
+      "Keyblock outline slightly off-register; woodgrain and the paper visible in flat areas",
+      "No cast shadows; stylised waves, clouds and foam as patterns",
+      "A high horizon or none; tilted, flattened bird's-eye or raked perspective",
+      "Cartouche and vertical calligraphy as part of the composition"
+    ],
+    "avoid": [
+      "Ink washes and soft mist; ukiyo-e is colour print, crisp and dry, not ink painting",
+      "Realistic 3D shading or painterly texture; colour is flat, shading is a second flat tone",
+      "Rounded anime faces and big eyes; that is a later tradition"
+    ],
+    "axes": {
+      "shape": "Build each thing from its contour first: the contour varies in weight and turns sharply; figures are flat patterns with a three-quarter face shown as a profile eye; waves as claws, clouds as bands with a rolled end; buildings in parallel perspective with no vanishing point.",
+      "finish": "Woodblock print: flat opaque colour on slightly textured paper with woodgrain showing in the sky; one bokashi gradient (a flat colour fading to paper) in skies and water; keyblock line off-register by 0.5 mm; no cast shadow, no gloss.",
+      "palette": [
+        "#F4EBD6",
+        "#1C2A3A",
+        "#2B6CA3",
+        "#C9443C",
+        "#7A8C5A"
+      ],
+      "type": "Vertical calligraphy in a brushed cursive for titles, with a red square seal; for Latin text a humanist serif or a calligraphic face set vertically or small; numerals in a plain serif.",
+      "layout": "Asymmetric: a large flat empty area (sky, mist, snow) occupies 40–60 percent; horizon high; the focal point is the one coloured mass (a wave, a figure); reading runs diagonally from the cartouche top right to the bottom left.",
+      "motion": "If animated: a slow lateral pan like a scroll (8–15 s); elements enter as if stamped (120–200 ms, hard stop) and hold; a bokashi fades in 400–600 ms; tempo measured. Soft fades, 3D rotation and squash-and-stretch are wrong.",
+      "ui": "Panels like cartouches with a thin dark outline and a flat paper fill; buttons are flat rectangles, selected gets the seal-red stamp; text in dark indigo on paper at 7:1; calligraphy for titles, a plain face for body text."
+    },
+    "mood": [
+      "crisp",
+      "poetic",
+      "flat"
+    ],
+    "make": [
+      "SVG: fill-only paths with the stroke on a separate keyblock layer offset 0.5px; bokashi via a linearGradient to transparent on the sky; feTurbulence baseFrequency 0.01 0.3 for woodgrain.",
+      "CSS: text-writing-mode: vertical-rl for titles; a linear-gradient sky that fades to the paper colour.",
+      "three.js: vertex-colour toon bands on MeshBasicMaterial; outlines via an inverted hull (BackSide, scale 1.02, black)."
+    ],
+    "pairs": [
+      "art-nouveau",
+      "arts-and-crafts",
+      "ink"
+    ]
+  },
+  {
+    "id": "islamic-geometry",
+    "name": "Islamic geometric pattern",
+    "label_vi": "Hình học Hồi giáo · arabesque",
+    "aliases": [
+      "arabesque",
+      "girih",
+      "islamic pattern",
+      "hình học Hồi giáo",
+      "hoa văn Hồi giáo",
+      "zellige"
+    ],
+    "family": "movement",
+    "media": [
+      "graphic",
+      "3d",
+      "ui",
+      "motion",
+      "type"
+    ],
+    "origin": "Islamic geometric ornament from the 9th century onward, from Córdoba to Samarkand; the Alhambra in Granada (14th century) is its most famous example.",
+    "idea": "Infinite order made from a circle: a few constructions generate an endless pattern with no centre and no end, expressing unity and the infinite.",
+    "signatures": [
+      "Interlacing strapwork: bands that cross in a strict over-under alternation",
+      "Stars of 5, 6, 8, 10 or 12 points surrounded by polygons, all derived from circles",
+      "The pattern runs past the frame; no focal point, no ground",
+      "Flat colour or glazed tile; no shading",
+      "Repetition at several scales: the same motif at 1, 3 and 9"
+    ],
+    "avoid": [
+      "Stars and crescents sprinkled as decoration; the pattern must be a rigorous construction from circles",
+      "Shadows and 3D bevels; the ornament is flat and reads by line and colour",
+      "One centred motif like a mandala; the point is infinite extension beyond the frame"
+    ],
+    "axes": {
+      "shape": "Start from a circle and its divisions (6, 8, 10 or 12); derive a star polygon (an 8-point star from two squares) and the kites and hexagons around it; strap bands of constant width cross with strict alternation. Repeat the unit without gaps; self-similar sub-patterns at one-third scale.",
+      "finish": "Flat: glazed tile (zellige) with a slight colour variation per tile, or carved matte plaster; a hard outline between bands. In 3D, bands extruded 1–2 cm proud of the ground, matte.",
+      "palette": [
+        "#1F4E5F",
+        "#0F2A43",
+        "#C9A227",
+        "#F2E8D5",
+        "#A63A2B"
+      ],
+      "type": "When there is type it is calligraphic: a naskh or thuluth hand with a strong baseline; Latin equivalents a humanist cursive with swashes, or a small plain geometric sans. Never a heavy display.",
+      "layout": "All-over pattern with no focal point; if one is needed, a single larger medallion on the pattern (as a dome); text in a cartouche or a band on a solid backing; pattern always bleeds off the edge.",
+      "motion": "If animated: the pattern grows radially from a seed point, unit by unit over 2–4 s, ease-out; bands rotate in alternation in 10–20 s loops; tempo meditative and continuous. Hard cuts, bounce and directionless zoom are wrong.",
+      "ui": "Pattern as background at 10–20 percent contrast; text on a solid ivory or deep-blue panel at 4.5:1; buttons are octagons or rectangles with a thin gold rule; selected is a gold fill with dark text; keep the dense pattern out of reading areas."
+    },
+    "mood": [
+      "meditative",
+      "infinite",
+      "precise"
+    ],
+    "make": [
+      "SVG: build the unit in <defs> from circles and tile with <pattern>; strap bands as one stroked path each of the band width; clip each over-crossing for the interlace.",
+      "Canvas: polar loops drawing n-gons rotated by k*180/n degrees; nested translate for unit cells; animate the radius for growth.",
+      "three.js: ExtrudeGeometry with bevel off on a tiled Shape; MeshStandardMaterial roughness 0.6 with a per-tile hue jitter."
+    ],
+    "pairs": [
+      "op-art",
+      "art-deco",
+      "baroque"
+    ]
+  },
+  {
+    "id": "scandinavian-design",
+    "name": "Scandinavian design",
+    "label_vi": "Thiết kế Bắc Âu · Scandinavia",
+    "aliases": [
+      "scandinavian",
+      "nordic design",
+      "thiết kế Bắc Âu",
+      "danish modern",
+      "nội thất Bắc Âu",
+      "lagom"
+    ],
+    "family": "movement",
+    "media": [
+      "3d",
+      "ui",
+      "graphic",
+      "motion",
+      "game"
+    ],
+    "origin": "Scandinavian design, 1930s–1960s: Alvar Aalto in Finland, Arne Jacobsen and Poul Henningsen in Denmark, Bruno Mathsson in Sweden; light wood and organic curves.",
+    "idea": "Function made warm: honest light wood, soft organic curves and light colours give a useful object a calm, democratic character that suits everyday life.",
+    "signatures": [
+      "Blond woods (birch, beech, ash), bent plywood and natural fibres",
+      "Organic curves that follow the body and the hand; slender tapering legs",
+      "Muted light palette: white, pale grey, soft blue, natural wood, one muted accent",
+      "Function first, no ornament; smooth transitions between materials",
+      "Lots of daylight and soft, even shadows"
+    ],
+    "avoid": [
+      "All-white flat minimalism with grey text; Scandinavian design uses wood texture and a few soft colours",
+      "Rounded blobs without function; curves here serve comfort or manufacture",
+      "Heavy ornament or dark gloss; both belong to other styles"
+    ],
+    "axes": {
+      "shape": "Softly rectangular with generous radii (20–40 mm at furniture scale); bent plywood and tube frames with a continuous sweep; legs taper and splay 5–10 degrees; no sharp corners on hand-touch surfaces; proportions low and long.",
+      "finish": "Matte oil or soap finish on birch and oak with visible grain; wool and linen upholstery; opal glass diffusers; painted steel in muted colours; soft light and gentle shadows; roughness 0.6–0.8 in 3D.",
+      "palette": [
+        "#E9E4DA",
+        "#C9A97C",
+        "#8A9BA5",
+        "#4D5B66",
+        "#B65A44"
+      ],
+      "type": "Humanist sans or a quiet grotesque with open counters, a 1950s Scandinavian flavour; regular weight, sentence case, generous leading; numerals tabular; no display tricks.",
+      "layout": "Airy with even margins and low density; one hero object on a plain ground, focal point centre-left; one column of text at a comfortable measure (55–75 characters).",
+      "motion": "If animated: slow soft ease-in-out (cubic-bezier(.45,0,.2,1)), 400–800 ms over small distances; crossfades of 300–400 ms; tempo calm as daylight. Overshoot, bounce and mechanical snap are wrong.",
+      "ui": "Quiet controls: 1 px light borders, pale fills, a shadow at 8 percent; selected state a slate fill or a terracotta accent; slate text on warm white at 7:1; radius 8–12 px; buttons labelled plainly."
+    },
+    "mood": [
+      "calm",
+      "light",
+      "democratic"
+    ],
+    "make": [
+      "three.js: MeshStandardMaterial with an anisotropic wood grain texture, roughness 0.7; opal glass via MeshPhysicalMaterial transmission 0.6 and a warm point light.",
+      "CSS: background #E9E4DA; border-radius 10px; box-shadow 0 2px 8px rgba(0,0,0,.08); one transition token of 500ms ease-in-out.",
+      "SVG: bent-ply curves as cubic Béziers with continuous tangents; taper legs by scaling stroke width along the path."
+    ],
+    "pairs": [
+      "mid-century-illustration",
+      "wabi-sabi",
+      "minimal"
+    ]
+  },
+  {
+    "id": "googie",
+    "name": "Googie architecture",
+    "label_vi": "Googie · kiến trúc thời không gian",
+    "aliases": [
+      "kiến trúc thời không gian",
+      "space age architecture",
+      "doo wop",
+      "coffee shop modern",
+      "biển hiệu neon",
+      "atompunk design"
+    ],
+    "family": "movement",
+    "media": [
+      "3d",
+      "graphic",
+      "ui",
+      "motion",
+      "game"
+    ],
+    "origin": "Southern California coffee shops and signs of the late 1940s–1960s, named after Googie's, a Sunset Strip coffee shop designed by John Lautner (1949).",
+    "idea": "Space-age optimism sold at the roadside: upswept roofs, boomerangs, starbursts and a giant sign angled at passing drivers, all in bright colour, glass and steel.",
+    "signatures": [
+      "Cantilevered roof planes sweeping up to a sharp point",
+      "Starbursts, boomerangs, atoms and flying saucers on signs",
+      "A tall pylon sign with big letters on top, read from a car",
+      "Plate-glass walls, thin steel posts, exposed structure; inside and outside merge",
+      "Turquoise, orange, yellow and white with chrome trim"
+    ],
+    "avoid": [
+      "Robots and UFOs as the subject; googie is architecture and signage, not illustration",
+      "Chrome on everything; only the sign and the trims are chrome, the building is glass and painted steel",
+      "Classical symmetry; the whole point is the off-balance cantilever"
+    ],
+    "axes": {
+      "shape": "A roof plane rising at 15–30 degrees to a sharp point, held on one slender post or a cluster of thin steel columns; floor-to-ceiling glass below; a sign pylon taller than the building topped by a starburst or a boomerang; sharp edges, flat planes, thin structure.",
+      "finish": "Painted steel in turquoise, orange and white; plate glass; chrome trim; terrazzo floors; neon tubes of 2–3 cm; hard sunlight and crisp shadows; at night neon glow on the sign only.",
+      "palette": [
+        "#F5F1E6",
+        "#2EC4B6",
+        "#FF6B35",
+        "#FFD23F",
+        "#1B1B1E"
+      ],
+      "type": "Sign lettering: a bold extended sans or a 1950s script in neon tubes, mixed with boomerang-shaped letters; body copy in a plain grotesque; numerals big like menu prices.",
+      "layout": "Sign at top left or top right on a vertical pylon; the building a horizontal wedge in the lower two-thirds; the focal point is the roof's point or the starburst; diagonals dominate; no centred symmetry.",
+      "motion": "If animated: neon letters flicker on in sequence (120–200 ms per letter, two flickers then steady); boomerangs swoop along their curve, 300–500 ms ease-in-out; a starburst rotates slowly in 10–20 s; tempo upbeat; no strobing.",
+      "ui": "Buttons as boomerang or rounded-triangle shapes with a chrome outline and a flat fill; focus a solid 2 px accent outline (no glow on text); selected is the orange fill; black on white or white on turquoise at 4.5:1; glow only in the icon layer."
+    },
+    "mood": [
+      "optimistic",
+      "flashy",
+      "space-age"
+    ],
+    "make": [
+      "SVG: boomerang from two quadratic curves; starburst of 12 lines rotated 30 degrees; neon via a 4px accent stroke plus feGaussianBlur on a duplicate.",
+      "CSS: clip-path polygon for the upswept roof; skewX(-10deg) on panels; a hard offset shadow in chrome grey.",
+      "three.js: MeshPhysicalMaterial metalness 0.9 roughness 0.15 for chrome; emissive tubes for neon; DirectionalLight intensity 3 for hard California sun."
+    ],
+    "pairs": [
+      "art-deco",
+      "mid-century-illustration",
+      "atompunk"
+    ]
+  },
+  {
+    "id": "polish-poster",
+    "name": "Polish Poster School",
+    "label_vi": "Áp phích Ba Lan · Trường Ba Lan",
+    "aliases": [
+      "polish school of posters",
+      "trường áp phích Ba Lan",
+      "cyrk poster",
+      "áp phích Ba Lan",
+      "tomaszewski",
+      "trepkowski"
+    ],
+    "family": "movement",
+    "media": [
+      "graphic",
+      "motion",
+      "ui",
+      "type"
+    ],
+    "origin": "Polish Poster School, c. 1950s–1980s: Tadeusz Trepkowski, Henryk Tomaszewski and the CYRK circus posters; painterly images, metaphor and an individual hand.",
+    "idea": "The poster as painting and metaphor: one painted image, a personal gesture and a visual pun carry the whole message; no photograph, no polish, just a felt mark.",
+    "signatures": [
+      "One painted or drawn metaphor as the whole poster: an unexpected transformation of a familiar thing",
+      "Painterly, visible brush and an individual hand; flat colours with rough edges",
+      "Lettering painted by hand and integral to the image; only a few words",
+      "Very limited palette: 2–4 colours plus paper",
+      "Much empty paper; the image sits in a field"
+    ],
+    "avoid": [
+      "Red and white with a circus tent: the cliché; the real CYRK posters were surreal metaphors, never a literal scene",
+      "Vector-clean lines and perfect circles; the line should show the hand",
+      "Many elements; a Polish poster has one idea"
+    ],
+    "axes": {
+      "shape": "One central metaphor drawn by hand: shapes simplified to a silhouette with one unexpected transformation; the image takes 60–80 percent of the format; brush edges slightly irregular; geometric forms only by accident.",
+      "finish": "Gouache or tempera on paper: flat matte colour, visible brush strokes and paint texture; rough edges, slightly uneven fill; a painted gradient only; printed on off-white stock.",
+      "palette": [
+        "#F1E9D7",
+        "#2B2B2B",
+        "#C8321F",
+        "#F2B134",
+        "#2456A6"
+      ],
+      "type": "Hand-painted lettering, usually little of it: the title in brush-drawn caps, uneven and personal, placed as a graphic element; body text minimal, in a plain grotesque.",
+      "layout": "A single image, centred or slightly off, in a field of bare paper (30–50 percent); lettering integrated into the image, often at the bottom or along the form; the focal point is the metaphor; no frame.",
+      "motion": "If animated: the brush stroke draws itself (500–900 ms per stroke, ease-out), the image appears stroke by stroke in the painter's order and then holds; lettering painted last; tempo slow and deliberate. Dissolves, 3D moves and bounce are wrong.",
+      "ui": "One painted illustration as the hero; controls minimal: an outline button with a brush-edged underline, selected a red painted dot; text in a plain grotesque at 4.5:1 on the paper colour; never pattern body text."
+    },
+    "mood": [
+      "poetic",
+      "haunting",
+      "individual"
+    ],
+    "make": [
+      "SVG: a brush stroke as a path with a variable-width outline (two offset paths), ragged via feDisplacementMap scale 3; paint texture from feTurbulence at 0.1 opacity.",
+      "Canvas: fill in two passes with globalAlpha 0.85 for an uneven fill; lettering by traced strokes rather than a font.",
+      "Motion: stroke-dasharray set to pathLength and animate stroke-dashoffset over 700 ms ease-out."
+    ],
+    "pairs": [
+      "constructivism",
+      "surrealism",
+      "expressionism"
+    ]
+  },
+  {
+    "id": "kinetic-art",
+    "name": "Kinetic art",
+    "label_vi": "Nghệ thuật động · kinetic art",
+    "aliases": [
+      "điêu khắc động",
+      "kinetic sculpture",
+      "mobile",
+      "nghệ thuật động",
+      "calder",
+      "tinguely"
+    ],
+    "family": "movement",
+    "media": [
+      "motion",
+      "3d",
+      "graphic",
+      "ui",
+      "video",
+      "game"
+    ],
+    "origin": "Kinetic art: Naum Gabo's Standing Wave (1920), Calder's mobiles from the 1930s and the 1955 Le Mouvement exhibition at the Denise René gallery in Paris.",
+    "idea": "Movement is the material: the work exists only in time, as a calibrated, slow and precise motion of simple parts, and its form is the trace of that motion.",
+    "signatures": [
+      "Simple geometric parts (rods, planes, discs) moving on one axis or pivot",
+      "Repeating units with a phase offset, making a wave travel",
+      "Mechanism shown, not hidden: axles, pivots, belts are part of the work",
+      "Industrial materials: steel, aluminium, plexiglass, a small motor",
+      "Slow continuous rotation; shadows double the form"
+    ],
+    "avoid": [
+      "Random particle swirls and bokeh as 'kinetic'; kinetic art is a few parts in a strict rhythm",
+      "Hiding the mechanism under a smooth shell; the mechanism is the content",
+      "Fast, bouncy, game-like motion; this is clockwork, not squash-and-stretch"
+    ],
+    "axes": {
+      "shape": "A few parts per unit: a thin rod, a flat disc, a plane or a wire; each unit repeated 5–30 times along a line with equal spacing, on a pivot or a slider; parts are sheet, tube and wire, never solid blocks; scale uniform within a series.",
+      "finish": "Industrial and honest: brushed steel, anodised aluminium, painted sheet steel in black or one colour, clear or coloured acrylic; motor and wiring visible; light makes moving shadows that are part of the composition.",
+      "palette": [
+        "#EDEDEB",
+        "#1A1A1A",
+        "#C8321F",
+        "#8A8F94",
+        "#F2B134"
+      ],
+      "type": "A plain geometric sans, small and technical, as a museum label; type stays still; never kinetic lettering on its own.",
+      "layout": "Suspended, free-standing or wall-mounted as an array; compose for the middle of the cycle since the focal point moves with the parts; shadows on a white wall as a second image; much empty space around.",
+      "motion": "Constant or near-constant angular velocity, 6–30 s per revolution; units phase-offset so a wave travels down the row in 2–4 s; start and stop with a long ease of 1–2 s like a motor; tempo hypnotic. Bounce and elastic easing are wrong; honour reduced-motion with a still at mid-cycle.",
+      "ui": "Loading and progress indicators are the natural home: a row of rotating bars or discs, black on white, continuous linear loops; text static, moving element 16–48 px; never animate behind text; stop on prefers-reduced-motion."
+    },
+    "mood": [
+      "mechanical",
+      "hypnotic",
+      "precise"
+    ],
+    "make": [
+      "CSS: 12 bars with animation spin 8s linear infinite and animation-delay i*80ms for a travelling wave; transform-origin at the base.",
+      "three.js: thin BoxGeometry rods on a Group rotating at constant angular velocity; shadows cast on a white plane as part of the composition.",
+      "Canvas: ctx.rotate(t*omega + i*phase) in a loop; use elapsed time, not frame count, for constant speed."
+    ],
+    "pairs": [
+      "op-art",
+      "constructivism",
+      "futurism"
+    ]
+  },
+  {
+    "id": "baroque",
+    "name": "Baroque",
+    "label_vi": "Baroque · 1600s–1700s",
+    "aliases": [
+      "barocco",
+      "phong cách Baroque",
+      "chiaroscuro",
+      "caravaggio",
+      "tenebrism",
+      "nghệ thuật Baroque"
+    ],
+    "family": "movement",
+    "media": [
+      "3d",
+      "graphic",
+      "game",
+      "motion",
+      "photo",
+      "video"
+    ],
+    "origin": "Baroque art of the 1600s–1700s: Caravaggio in Rome, Bernini's sculpture, Rubens' altarpieces, for the Counter-Reformation Church and absolutist courts.",
+    "idea": "Theatrical conviction: a single strong light, a diagonal surge of bodies and drapery and a moment of maximum action pull the viewer into the drama.",
+    "signatures": [
+      "Tenebrism: a hard light out of deep shadow, the background almost black",
+      "Diagonal composition, swirling drapery, figures caught at the climax of action",
+      "Rich colour: crimson, deep blue, gold and olive on brown-black",
+      "Ornament grown out of architecture: gilded scrolls, putti, cartouches",
+      "Warm highlights and glossy materials: silk, marble, gold"
+    ],
+    "avoid": [
+      "Ornament without drama; the point is light and movement, not gold decoration alone",
+      "Even lighting and flat colour; without chiaroscuro it is not baroque",
+      "Neat symmetry and pastels; baroque is asymmetric and surging"
+    ],
+    "axes": {
+      "shape": "Forms caught in motion: twisting bodies, drapery blown upward, spiralling columns and curled scrolls; asymmetric diagonals rising from lower left to upper right; ornament (acanthus, cartouche, putti) grows out of the architecture rather than being applied.",
+      "finish": "Oil glazes with soft sfumato at the shadow edges and sharp specular highlights on silk, armour and gold leaf; a strong warm key light; materials glossy, heavy and real.",
+      "palette": [
+        "#1B120C",
+        "#7B1E1E",
+        "#1E3A6E",
+        "#C9962E",
+        "#4B4A2F"
+      ],
+      "type": "A baroque transitional or old-style serif of high contrast, or engraved lettering with swashes; text in scroll-edged cartouches; numerals old-style.",
+      "layout": "Diagonal and dynamic; the focal point at the lit face or hand where the diagonals cross, usually off-centre; figures crowd the edges; no static symmetry; the light carves the hierarchy.",
+      "motion": "If animated: a slow surge and settle, 800–1500 ms, ease-in-out with a long tail; drapery and curtains billow on 3–5 s cycles; a candle or a ray of light sweeps once. Tempo grand; mechanical or bouncy timing is wrong.",
+      "ui": "Ornate frames around solid panels: gilded 1–2 px borders, a dark ground, crimson or gold buttons with a bevel; cream on brown-black body text at 7:1; gold only on headings and icons, never on body text."
+    },
+    "mood": [
+      "dramatic",
+      "ornate",
+      "theatrical"
+    ],
+    "make": [
+      "three.js: a warm SpotLight at 25 degrees plus a faint blue rim; MeshPhysicalMaterial clearcoat on gold; ACES tone mapping for deep shadows.",
+      "CSS: border-image with a gold gradient; radial-gradient vignette for tenebrism; inset box-shadow for the bevel.",
+      "SVG: an acanthus scroll as a spiral path mirrored; cartouche with a stroke in #C9962E and a slight blur."
+    ],
+    "pairs": [
+      "renaissance",
+      "maximalism",
+      "art-nouveau"
+    ]
+  },
+  {
+    "id": "renaissance",
+    "name": "Renaissance art",
+    "label_vi": "Phục hưng · Renaissance",
+    "aliases": [
+      "quattrocento",
+      "phục hưng",
+      "high renaissance",
+      "sfumato",
+      "fresco",
+      "nghệ thuật Phục hưng"
+    ],
+    "family": "movement",
+    "media": [
+      "graphic",
+      "3d",
+      "photo",
+      "video",
+      "motion",
+      "game"
+    ],
+    "origin": "Renaissance art in Italy, 1400s–1500s: Brunelleschi's perspective in Florence, Masaccio's frescoes, Botticelli, Leonardo, Michelangelo and Raphael.",
+    "idea": "The world measured: mathematical perspective, anatomical proportion and balanced composition place the human figure in a rational, harmonious space under a calm, even light.",
+    "signatures": [
+      "One-point perspective with a rational architecture of columns and arches",
+      "Pyramidal figure groups in a stable, balanced composition",
+      "Sfumato modelling and clear anatomy from life drawing",
+      "Egg tempera or oil on panel; fresco with joined patches of plaster (giornate)",
+      "Classical orders, ideal proportions, a restrained earthy palette"
+    ],
+    "avoid": [
+      "A cracked-varnish 'old painting' filter over a modern image; the picture is the construction, not the patina",
+      "Saturated HDR; the palette is earthy, with vermilion and ultramarine as accents",
+      "Baroque drama and deep shadow; Renaissance light is even and clear"
+    ],
+    "axes": {
+      "shape": "Construct on a one-point perspective grid with the horizon at eye level; figures sized by perspective, grouped in a pyramid in the foreground; ideal proportions (the head 1/7 or 1/8 of the body); drapery in sculptural folds; architecture in classical orders.",
+      "finish": "Egg tempera or oil on panel, or fresco on lime plaster; modelling in thin layers with sfumato at the transitions; materials matte, skin smooth; gold leaf only in early panels; a cool neutral background (grey-green or landscape), never black.",
+      "palette": [
+        "#D9B98C",
+        "#8A5A3C",
+        "#2E4A73",
+        "#7E2A24",
+        "#6B7A5A"
+      ],
+      "type": "Roman inscriptional capitals (Trajan-like) for titles, or a 1500s Venetian old-style roman for text; small, regular, with old-style numerals; no bold, no condensed faces.",
+      "layout": "Balanced, symmetric or a stable triangle; the focal point at the apex or the central figure's face; the horizon about 40 percent up; calm space; the main figure never cropped.",
+      "motion": "If animated: slow stately moves (2–4 s pans along a perspective axis), ease-in-out, crossfades of 800–1200 ms; tempo measured as a procession. Cuts, shakes and spins are wrong.",
+      "ui": "Panels framed like architecture: thin stone-coloured rules, a warm parchment ground, buttons as shallow arched rectangles with an inset line; selected is a vermilion fill; dark brown body text at 7:1 on parchment."
+    },
+    "mood": [
+      "harmonious",
+      "measured",
+      "classical"
+    ],
+    "make": [
+      "three.js: a 35 mm perspective camera, soft even light from a large area light; matte materials (roughness 0.9) with a slight vertex tint for sfumato.",
+      "SVG: a one-point grid via lines to a vanishing point; a 15 percent-opacity triangle as a composition guide.",
+      "Canvas: paint in layers with globalAlpha 0.05 for glazing; a 10 percent vignette to unify tone."
+    ],
+    "pairs": [
+      "baroque",
+      "impressionism",
+      "editorial"
+    ]
+  },
+  {
+    "id": "impressionism",
+    "name": "Impressionism",
+    "label_vi": "Ấn tượng · Impressionism",
+    "aliases": [
+      "impressionist",
+      "chủ nghĩa ấn tượng",
+      "ấn tượng",
+      "monet",
+      "plein air",
+      "broken colour"
+    ],
+    "family": "movement",
+    "media": [
+      "graphic",
+      "photo",
+      "motion",
+      "video",
+      "3d",
+      "ui"
+    ],
+    "origin": "French Impressionism, 1870s–1880s: Monet, Renoir, Pissarro and Sisley painting outdoors; the name came from Monet's Impression, Sunrise (1872).",
+    "idea": "Paint the light, not the thing: quick broken strokes of pure colour set side by side mix in the eye and record one hour of weather, one reflection, one passing moment.",
+    "signatures": [
+      "Small separate brush strokes of a single touch; no blending",
+      "Pure colours side by side (blue next to orange, violet shadows), mixed in the eye, not on the palette",
+      "Shadows coloured (blue, violet) instead of black; no black in the palette",
+      "Subjects: weather, water, steam, reflections, gardens, everyday leisure",
+      "Casual compositions: cropped figures, high or oblique viewpoints, as in Japanese prints"
+    ],
+    "avoid": [
+      "A Gaussian blur or watercolour filter over a photo; the strokes must be distinct, each a colour decision",
+      "Black outlines and smooth modelling; Impressionism has no line and no black",
+      "Muddy midtones; keep the strokes pure and let the eye mix them"
+    ],
+    "axes": {
+      "shape": "No contour: objects are the sum of strokes that follow their form (a hedge as dabbed dots, water as horizontal dashes, a skirt as falling strokes); crop like a snapshot; figures small and at the edge; a high viewpoint over water or a street.",
+      "finish": "Opaque oil, thick enough to show the brush, matte with slight impasto; strokes 1–2 cm wide on a canvas with visible tooth; no glaze, no blending.",
+      "palette": [
+        "#F4E9D0",
+        "#5B7FA6",
+        "#D98E4A",
+        "#8A6FA0",
+        "#6E8A5A"
+      ],
+      "type": "Paintings carry no type; for design use a humanist sans or a light serif, regular weight, sentence case, placed on a plain area, never lettered over the strokes.",
+      "layout": "Snapshot crops, a high or tilted horizon, an empty foreground; the focal point is the strongest colour contrast, often off-centre; no frame or a thin pale one.",
+      "motion": "If animated: strokes shimmer as 10–20 percent of them swap every 200–400 ms, water reflections loop in 2–3 s, light changes over 20–60 s; tempo gentle and continuous. Hard cuts and mechanical motion are wrong.",
+      "ui": "The painted surface for the hero image only; text on a plain panel at 4.5:1; buttons with a thin pale frame and a flat fill; selected a deeper orange; no gradients on text."
+    },
+    "mood": [
+      "luminous",
+      "fleeting",
+      "airy"
+    ],
+    "make": [
+      "Canvas: sample a photo on a coarse grid and paint each cell as an oval stroke along the local gradient with hue jitter of ±8 degrees; strokes 2 percent of the width.",
+      "three.js: a post-process Kuwahara filter at 6–8 px radius with a warm tone curve; saturation high, blacks lifted to 10 percent.",
+      "CSS: filter: saturate(1.3) contrast(.9); a background canvas of 1–3 px strokes drawn at random angles."
+    ],
+    "pairs": [
+      "renaissance",
+      "expressionism",
+      "ukiyo-e"
+    ]
+  },
+  {
+    "id": "expressionism",
+    "name": "Expressionism",
+    "label_vi": "Biểu hiện · Expressionism",
+    "aliases": [
+      "german expressionism",
+      "chủ nghĩa biểu hiện",
+      "die brücke",
+      "der blaue reiter",
+      "caligari",
+      "biểu hiện Đức"
+    ],
+    "family": "movement",
+    "media": [
+      "graphic",
+      "3d",
+      "motion",
+      "video",
+      "game",
+      "ui"
+    ],
+    "origin": "Expressionism in Germany, c. 1905–1930: the painters of Die Brücke and Der Blaue Reiter, and films such as The Cabinet of Dr. Caligari (1920).",
+    "idea": "Inner feeling over outward truth: colour, line and shape are distorted to express anxiety or ecstasy, so the world looks the way it feels.",
+    "signatures": [
+      "Distorted, elongated figures and angular, jagged forms",
+      "Raw non-natural colour: green faces, red skies, blue shadows",
+      "Rough woodcut-like contour: thick, uneven black lines",
+      "Extreme angles and crowded space; no aerial perspective",
+      "Subjects: the city at night, masks, anxiety, intense emotion"
+    ],
+    "avoid": [
+      "Horror gore and 'creepy' filters; Expressionism is a formal distortion, not a genre",
+      "Smooth gradients and airbrush; the surface is raw paint or carved line",
+      "Calm balanced composition; tension must sit in the geometry"
+    ],
+    "axes": {
+      "shape": "Elongate and bend: figures stretched 1.2–1.5x with angular joints, mask-like faces with hollow eyes, oversized hands; buildings lean and narrow toward the top as in Caligari's sets; streets converge in steep perspective; forms flat and cut by a heavy contour.",
+      "finish": "Raw oil or tempera applied flat and rough, or woodcut ink on paper; visible brush, hard edges, unmodelled colour; painted light rather than real light (shadows painted on the floor). In 3D, flat shading with hand-painted textures and hard painted shadows.",
+      "palette": [
+        "#1C1A2E",
+        "#B7291F",
+        "#1F6B4A",
+        "#D99A2B",
+        "#6E4A8A"
+      ],
+      "type": "Expressionist lettering: angular, irregular hand-cut caps as in the woodcut and on Caligari's titles; a condensed grotesque for body text; titles tilted 2–5 degrees and rough-edged.",
+      "layout": "Oblique and crowded, sharp diagonals and distorted perspective; the focal point is the distorted face or a vanishing point pulled off-centre; space shallow; edges cut off.",
+      "motion": "If animated: sharp angular moves with abrupt ease-in-out (200–400 ms), light flickering like a painted lamp (random 60–100 ms dips), painted shadows following figures; tempo nervous and jerky. Floaty easing and realistic camera motion are wrong.",
+      "ui": "Angled panels (skew −3 to −5 degrees), thick 2–3 px black outlines, flat non-natural colours; rough-edged rectangular buttons, selected an intense red; white or cream text on the dark ground at 7:1; body text unskewed."
+    },
+    "mood": [
+      "intense",
+      "anxious",
+      "raw"
+    ],
+    "make": [
+      "SVG: feTurbulence baseFrequency 0.05 + feDisplacementMap scale 6 for hand-cut edges; a 3px stroke in #1c1a2e on every shape.",
+      "three.js: MeshBasicMaterial with hand-painted textures and flatShading; shadows painted into the ground texture, no shadow maps.",
+      "CSS: transform: skewY(-3deg) on panels and skewY(3deg) on the inner text; palette fixed to five non-natural hues."
+    ],
+    "pairs": [
+      "grunge",
+      "art-brut",
+      "polish-poster"
+    ]
+  },
+  {
+    "id": "fauvism",
+    "name": "Fauvism",
+    "label_vi": "Dã thú chủ nghĩa · Fauvism",
+    "aliases": [
+      "Fauves",
+      "wild beasts",
+      "Matisse",
+      "Derain",
+      "dã thú",
+      "matisse"
+    ],
+    "family": "movement",
+    "media": [
+      "graphic",
+      "motion",
+      "3d",
+      "type"
+    ],
+    "origin": "Paris, 1905–1910: Matisse, Derain and Vlaminck; the critic Louis Vauxcelles named them 'fauves' (wild beasts) at the 1905 Salon d'Automne.",
+    "idea": "Colour is freed from the object: flat, saturated planes chosen for emotion, with drawing simplified to a confident contour.",
+    "signatures": [
+      "Flat or loosely brushed planes of unmixed, non-natural colour (a red tree, a green face)",
+      "A strong dark contour or none at all; little modelling",
+      "Compressed space; perspective carried by colour, not by lines",
+      "High chroma everywhere except one quiet area"
+    ],
+    "avoid": [
+      "Muddy mixes; fauve colour is direct from the tube",
+      "Gradients and soft shading; the planes stay flat",
+      "Random colour: each hue answers a feeling or a role in the composition"
+    ],
+    "axes": {
+      "shape": "Simplified, rounded forms with a confident contour that wanders from anatomy.",
+      "finish": "Matte paint with visible brush direction, or flat vector fills; no gradients; flat colour materials in 3D.",
+      "palette": [
+        "#E63B2E",
+        "#2E86DE",
+        "#F2C230",
+        "#1C7A4A",
+        "#F6EEDC"
+      ],
+      "type": "Bold rounded sans or brush lettering in one strong colour on a flat plane.",
+      "layout": "Crowded, flattened space; colour, not perspective, separates the planes.",
+      "motion": "Planes of colour wipe or flood in 250–500 ms with ease-out; nothing fades; shapes settle with a short overshoot.",
+      "ui": "Only for expressive brands: flat colour blocks, one accent per screen, body text on the quiet area."
+    },
+    "mood": [
+      "bold",
+      "joyful",
+      "emotional"
+    ],
+    "pairs": [
+      "expressionism",
+      "painterly-concept-art"
+    ],
+    "make": [
+      "SVG flat shapes with mix-blend-mode: multiply at overlaps; canvas fills with slightly uneven stroke edges; three.js MeshBasicMaterial vertex colours for painterly planes."
+    ]
+  },
+  {
+    "id": "wabi-sabi",
+    "name": "Wabi-sabi",
+    "label_vi": "Wabi-sabi · bất toàn, tĩnh lặng",
+    "aliases": [
+      "wabi sabi",
+      "kintsugi",
+      "thẩm mỹ bất toàn",
+      "sabi",
+      "bất toàn",
+      "japanese imperfection"
+    ],
+    "family": "movement",
+    "media": [
+      "3d",
+      "graphic",
+      "ui",
+      "motion",
+      "photo"
+    ],
+    "origin": "A Japanese aesthetic of imperfection and impermanence, shaped by Zen Buddhism and the tea ceremony of Sen no Rikyū in the 1500s; kintsugi is a related repair craft.",
+    "idea": "Value in what is incomplete, impermanent and modest: a crack, a rough glaze and the patina of use are preferred over perfection and newness.",
+    "signatures": [
+      "Rough, irregular handmade forms; asymmetry and one visible imperfection",
+      "Natural muted materials: unglazed clay, weathered wood, thin rust, raw stone",
+      "Muted earthy palette, nothing saturated",
+      "Kintsugi: a repair in gold-dusted lacquer, shown, not hidden",
+      "Much empty space; one object alone"
+    ],
+    "avoid": [
+      "Rust, moss and grunge textures over everything; wabi-sabi is one quiet object, not decay as decoration",
+      "Golden cracks as a pattern on new objects; kintsugi is a repair, one line, not a motif",
+      "Beige minimalism with a Japanese label; the material must show making and use"
+    ],
+    "axes": {
+      "shape": "Hand-formed and slightly asymmetric: a bowl taller on one side, a lip that undulates by 2–3 mm, a foot that is not centred; no manufactured precision, no sharp edges; weight and thickness vary visibly; one object, one imperfection, placed off-centre.",
+      "finish": "Unglazed or matte-glazed clay with fine cracks, wood weathered grey, iron with a thin rust, paper with fibre; soft diffuse light; a kintsugi seam in urushi lacquer dusted with gold. In 3D, roughness 0.8–0.95, subtle normal noise, no specular highlight.",
+      "palette": [
+        "#8A7B66",
+        "#C9C2B4",
+        "#3B3A36",
+        "#B08D57"
+      ],
+      "type": "Minimal text: a light humanist serif or a thin sans at small size, muted grey-brown, set in a corner with much air; no display type, no bold, no letterspacing tricks.",
+      "layout": "Asymmetric with the object at a third, 60–80 percent empty space, a low horizon; the focal point is the imperfection (the seam, the chip); text in the opposite corner; no frame.",
+      "motion": "If animated: extremely slow changes (8–20 s), long soft ease-in-out, dust motes drifting, shadows lengthening imperceptibly; tempo of near stillness. Fast, bouncy or looping mechanical motion is wrong; prefer none.",
+      "ui": "Almost no chrome: 1 px hairlines in warm grey, controls as text labels, selected a dull gold underline; generous padding of 32–48 px; charcoal text on bone at 7:1; no gradients or shadows."
+    },
+    "mood": [
+      "quiet",
+      "humble",
+      "weathered"
+    ],
+    "make": [
+      "three.js: MeshStandardMaterial roughness 0.9, a low-strength noise normal map, vertex displacement of 1–2 percent for asymmetry; a large soft area light.",
+      "SVG: kintsugi seam as a random polyline stroked in #B08D57 with width 0.5–1.5 varying; a 5 percent radial gradient for the soft shadow.",
+      "CSS: background #C9C2B4; color #3B3A36; border-bottom 1px solid #8A7B66; transition durations 800–1200 ms."
+    ],
+    "pairs": [
+      "scandinavian-design",
+      "minimal",
+      "arts-and-crafts"
+    ]
+  },
+  {
+    "id": "art-brut",
+    "name": "Art Brut / outsider art",
+    "label_vi": "Art Brut · nghệ thuật thô mộc",
+    "aliases": [
+      "art brut",
+      "outsider art",
+      "nghệ thuật bên ngoài",
+      "dubuffet",
+      "naive art",
+      "nghệ thuật thô mộc"
+    ],
+    "family": "movement",
+    "media": [
+      "graphic",
+      "3d",
+      "ui",
+      "motion",
+      "game"
+    ],
+    "origin": "Art Brut, named by Jean Dubuffet in 1945 for work by self-taught makers outside the art world, from patients to hermits; his collection is now in Lausanne.",
+    "idea": "Made from inner necessity with no training and no audience: raw marks, private symbols and obsessive systems that ignore perspective, proportion and good taste.",
+    "signatures": [
+      "No perspective or a private one: things drawn from above and from the side at once",
+      "Obsessive filling: hatching, dots, script, invented alphabets and numerals over every surface",
+      "Private symbolism: maps of imaginary places, machines, visions, lists",
+      "Materials at hand: ballpoint, crayon, found paper, scratches on wood",
+      "Flat frontal figures with outlined eyes, childlike in drawing but driven by an adult"
+    ],
+    "avoid": [
+      "'Childlike' doodles as decoration; Art Brut is obsessive and total, not cute",
+      "Retouching into balance; the imbalance is the content",
+      "Real patients' work used as texture; produce an original system with the same total commitment"
+    ],
+    "axes": {
+      "shape": "Frontal flat outlined figures with eyes and hands emphasised; buildings in elevation, machines in invented cross-section; scale by importance, not distance (the important figure is the biggest); one line weight throughout; shading by hatching only.",
+      "finish": "Ballpoint, felt-tip, coloured pencil or crayon on whatever paper is at hand; dense, even pressure; invented textures (dots, loops, zigzags) to fill; no erasure, no blending, no gloss.",
+      "palette": [
+        "#F0E6D2",
+        "#1D1B18",
+        "#2F5D9E",
+        "#C42B2B",
+        "#3A7D44"
+      ],
+      "type": "Hand-lettered print or cursive, uneven in size and baseline, sometimes an invented alphabet; numerals in the same hand; body copy in a plain typewriter or a schoolbook sans; nothing polished.",
+      "layout": "Surface filled edge to edge; the most important element large and centred, the rest radiating into the corners; lists, inventories and repeated marks; no margins, no grid.",
+      "motion": "If animated: marks accumulate one by one (60–120 ms each, linear, hard stop) until the surface is full, then hold; a figure moves only by a 2-frame swap of position like a flip book. Smooth tweens, easing and camera moves are wrong.",
+      "ui": "Paper ground, hand-lettered labels on a typewritten base, controls as circled words, selected a cross or a check drawn over; keep interactive elements on a regular hidden grid so the rough surface never costs usability; 4.5:1."
+    },
+    "mood": [
+      "raw",
+      "obsessive",
+      "untrained"
+    ],
+    "make": [
+      "SVG: a rough circle around a label as a path with slight radius variation and a dash array; textures as <pattern> of hand-drawn loops or hatch.",
+      "Canvas: build the image from a list of marks drawn in sequence over 3–6 s with 60–120 ms steps; keep the mark list reproducible with a seeded random.",
+      "CSS: a hand-print face for labels and a monospace for body; no border-radius, no shadows; focus as a 2 px dashed outline."
+    ],
+    "pairs": [
+      "expressionism",
+      "grunge",
+      "dada-collage"
+    ]
+  }
+]

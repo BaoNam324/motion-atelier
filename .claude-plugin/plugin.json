@@ -1,0 +1,13 @@
+{
+  "name": "motion-atelier",
+  "license": "MIT",
+  "version": "2.0.0",
+  "description": "Design skill for AI coding agents: 190 real visual styles with seven axes each, an anti-slop audit, a creativity method and craft references for UI, motion, 3D and game art.",
+  "author": {
+    "name": "BaoNam324",
+    "url": "https://github.com/BaoNam324"
+  },
+  "homepage": "https://github.com/BaoNam324/motion-atelier#readme",
+  "repository": "https://github.com/BaoNam324/motion-atelier",
+  "keywords": ["design", "animation", "motion", "3d", "game-art", "styles", "anti-slop", "ui"]
+}

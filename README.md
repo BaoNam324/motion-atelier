@@ -1,8 +1,19 @@
 # Motion Atelier
 
-**Một skill cho AI thiết kế giao diện, chuyển động và mỹ thuật game.** Dùng nguyên lý từ thư viện, tự phát triển ý tưởng khi chưa có mẫu, kiểm tra thành phẩm và ghi nhớ phản hồi khi người dùng yêu cầu.
+<!-- slop-ok: transition-all -->
 
-[Hướng dẫn cho AI](skills/motion-atelier/SKILL.md) · [14 phong cách](skills/motion-atelier/assets/styles.json) · [Thư viện UI ngoại tuyến](skills/motion-atelier/assets/gallery.html) · [20 hướng dẫn thiết kế game](skills/motion-atelier/assets/game.json)
+**Một skill cho AI làm nghệ thuật: thiết kế giao diện, chuyển động, dựng hình 3D, minh họa và skin game theo mọi phong cách thực, mà thành phẩm không nhìn giống AI.**
+
+[Hướng dẫn cho AI](skills/motion-atelier/SKILL.md) · [190 phong cách thực](skills/motion-atelier/assets/atlas.html) · [Thư viện UI ngoại tuyến](skills/motion-atelier/assets/gallery.html) · [20 hướng dẫn thiết kế game](skills/motion-atelier/assets/game.json) · [English](README.en.md)
+
+Skill chạy cục bộ, chỉ cần Python 3.9+, không cần khóa API. Cài được cho Claude Code, Codex, Cursor, Gemini CLI, GitHub Copilot và hơn 50 agent khác; có cả một file để dán vào các chat AI.
+
+## Skill này làm gì khác
+
+- **Mọi phong cách thực.** Kho **190 phong cách thực** trong 9 nhóm: trào lưu mỹ thuật và thiết kế, chất liệu minh họa, dáng chữ, giao diện, ngôn ngữ chuyển động, cách dựng hình 3D, dáng hình điện ảnh và ảnh, thế giới và thể loại game. Mỗi phong cách có nguồn gốc, ý tưởng, dấu hiệu nhận biết, những điều phá vỡ nó (kể cả cách AI thường vẽ sai), bảy trục (dáng, chất liệu, màu, chữ, dàn trang, chuyển động, giao diện) và gợi ý cài đặt bằng code. Trộn hai phong cách theo một trục, hoặc tự xây hướng mới theo cùng bộ trường.
+- **Không nhìn giống AI.** Trước khi làm, skill bắt AI viết ra "một AI thông thường sẽ làm gì" và tránh đúng điều đó; sau khi làm, một script quét mã nguồn tìm 23 dấu hiệu của giao diện sinh tự động (gradient tím, chữ Inter, `transition: all`, phát sáng, thẻ kính, emoji làm biểu tượng, câu quảng cáo rỗng, nội dung giữ chỗ…) kèm lý do và cách thay; rồi một lượt soi bằng mắt theo từng chất liệu.
+- **Sáng tạo khi chưa có mẫu.** Không có mẫu phù hợp là tình huống bình thường: câu thiết kế, rút hình từ chính đề tài, ba phác nhỏ, một lần đổi góc nhìn, rồi hoàn thiện theo thứ tự. `studio.py spark` tung ra ràng buộc và một sự dịch chuyển khi đề bài quá rộng.
+- **Thư viện có sẵn.** 21.440 cấu hình giao diện và chuyển động, 20 công thức HUD và đạo cụ game, 7 mô hình 3D dựng bằng Blender.
 
 ## Một đề bài, bốn cách tạo hình
 
@@ -25,49 +36,101 @@ Mười hướng còn lại gồm khoa học viễn tưởng, thể thao, thủ 
 
 Trong [thư mục mẫu](skills/motion-atelier/assets/props/) có cả PNG và GLB. Có thể mở GLB bằng Blender. [Mã dựng hình](skills/motion-atelier/scripts/prop_study.py) cho phép dựng lại từng mẫu, điều chỉnh hình dáng, vật liệu, ánh sáng và máy ảnh trong Blender 4.3. Xem [lệnh dựng](skills/motion-atelier/references/game-art.md).
 
-## Cài đặt
+## Mọi phong cách thực
 
-Với Codex trên macOS hoặc Linux, cài vào thư mục cá nhân bằng các lệnh sau. Nếu đã có bản cài cùng tên, hãy giữ bản hiện tại và so sánh thay đổi trước khi cập nhật.
+![Bảng màu của 190 phong cách, xếp theo nhóm: mỗi ô là màu nền, tên và dải bảng màu của một phong cách](docs/catalog.svg)
 
-```sh
-git clone https://github.com/BaoNam324/motion-atelier.git
-cd motion-atelier
-mkdir -p "$HOME/.agents/skills"
-test ! -e "$HOME/.agents/skills/motion-atelier" && cp -R skills/motion-atelier "$HOME/.agents/skills/"
-```
+Mở [atlas phong cách](skills/motion-atelier/assets/atlas.html) sau khi tải về để xem từng phong cách chuyển động và đọc hồ sơ đầy đủ. Bảng màu phía trên do `tools/build_catalog_svg.py` sinh ra từ kho phong cách. Trên GitHub, tệp HTML hiển thị ở dạng mã.
 
-Trên Windows, tải ZIP từ GitHub, giải nén và chép nguyên thư mục `skills/motion-atelier` vào `%USERPROFILE%\.agents\skills\`. Nếu chỉ dùng trong một dự án, chép thư mục đó vào `.agents/skills/` của dự án. Mở phiên Codex mới và gọi `$motion-atelier`.
-
-Với công cụ AI khác hỗ trợ Agent Skills, cài nguyên thư mục [skills/motion-atelier](skills/motion-atelier/SKILL.md) theo hướng dẫn của công cụ. Giữ `assets`, `references`, `agents` và `scripts` cạnh `SKILL.md`. Các tiện ích tra cứu chạy ngoại tuyến với Python 3.9 trở lên, không cần khóa API. Blender chỉ cần khi dựng lại mô hình.
-
-## Thử giao việc cho AI
-
-> $motion-atelier Thiết kế HUD cho game khám phá hang động trên điện thoại. Dùng ánh sáng giả tưởng và chất liệu tả thực. Cho tôi xem khi nhân vật mất máu, hồi phục và khi bật giảm chuyển động.
-
-> $motion-atelier Tự thiết kế một máy thu tiếng mưa có hình dáng hài hước. Phác ba bóng đen khác nhau, chọn phương án đọc rõ nhất ở 96 px, dựng GLB và render ba góc. Đừng sao chép hình dáng các mẫu đèn.
-
-> $motion-atelier Thiết kế bảng theo dõi chuyến bay. Lấy nhịp chuyển cảnh của MX-0121 và giữ chữ dễ đọc khi đổi cửa ra máy bay. Kiểm tra ở 360 px và 1440 px.
-
-## Tra cứu và phối phong cách
-
-![Sáu minh họa chuyển động trong thư viện MX](docs/motion.gif)
-
-Mở `skills/motion-atelier/assets/gallery.html` sau khi tải về. Trên GitHub, tệp HTML hiển thị ở dạng mã. Bộ sưu tập có **21.440 cấu hình từ 78 thiết kế nền tảng**. UI26 giữ 20.000 cấu hình thuộc 42 nhóm giao diện. MX có 36 thiết kế bổ sung với 10 bảng màu và 4 nhịp chuyển động mỗi thiết kế. 20 hướng dẫn GM và 7 mô hình 3D được tính riêng.
+| Nhóm | Số lượng | Ví dụ |
+|---|---|---|
+| Hướng mượn dùng (`direction`) | 14 | tả thực, giả tưởng, hài hước, hoạt hình, pixel, low poly, ấm áp |
+| Trào lưu mỹ thuật và thiết kế (`movement`) | 33 | Bauhaus, De Stijl, cấu trúc luận Nga, Art Deco, Art Nouveau, phong cách Thụy Sĩ, Memphis, grunge, ukiyo-e, Wabi-sabi |
+| Chất liệu minh họa (`illustration`) | 26 | vector phẳng, ligne claire, truyện tranh, manga, bút mực, tranh khắc, risograph, in lưới, màu nước |
+| Dáng chữ (`type`) | 16 | Didone, sans hình học, grotesque, humanist, serif bệ, kiểu Art Deco, chữ viết, máy đánh chữ |
+| Giao diện (`ui`) | 26 | flat design, Material 3, Apple HIG, glassmorphism (kính), bento grid, brutalist web, Y2K, Frutiger Aero, HUD, signage |
+| Ngôn ngữ chuyển động (`animation`) | 20 | 12 nguyên lý, squash and stretch, anime, kinetic typography, morph, lò xo, stop-motion, glitch |
+| Dựng hình 3D (`render`) | 16 | PBR, vẽ tay, cel shading, comic shader, PS1, voxel, wireframe, đất nặn, kitbash |
+| Dáng hình điện ảnh và ảnh (`photo-film`) | 20 | Kodachrome, Portra, CineStill 800T, Tri-X, tilt-shift, HDR, VHS, teal-orange, bleach bypass |
+| Thế giới và thể loại (`world`) | 19 | cyberpunk, solar-punk, steampunk, cassette futurism, cao fantasy, dân gian kinh dị, viễn tây, cottagecore |
 
 ```sh
 cd skills/motion-atelier
+python scripts/studio.py styles --family movement --limit 40
+python scripts/studio.py style bauhaus
+python scripts/studio.py explore "la bàn dưới biển" --style fantasy --blend realistic --axis finish
+python scripts/studio.py spark "máy thu tiếng mưa" --media 3d,motion
+```
+
+Tìm kiếm hỗ trợ tiếng Việt có hoặc không dấu. Lệnh `explore` đưa ra ba phương án từ ba nhóm khác nhau để AI phát triển, kể cả khi không tìm được mẫu trực tiếp; `spark` thêm ràng buộc, một sự dịch chuyển và các dấu hiệu cần tránh. AI phụ trách phác thảo, thực hiện và đánh giá đầu ra theo [quy trình sáng tạo](skills/motion-atelier/references/originals.md).
+
+## Không nhìn giống AI
+
+Giao diện sinh tự động thường lùi về trung bình của dữ liệu huấn luyện: gradient tím, chữ Inter, một bố cục cân bằng, ba thẻ tính năng. Nó không xấu; nó không của ai cả. Skill xử lý ba nguyên nhân với ba bước:
+
+1. **Quyết định và ghi lại.** Câu thiết kế với ba tính từ; nguồn gốc của từng lựa chọn nhìn thấy được (màu từ vật liệu của đề tài, chữ từ loại chữ đề tài đã có, chuyển động từ cử chỉ người dùng).
+2. **Cổng kiểm tra trước khi làm.** Viết ra "một AI sẽ làm gì" và tránh đúng điều đó; gọi tên một quyết định người lạ sẽ nhận ra đầu tiên.
+3. **Kiểm tra và soi.** Chạy audit, rồi nhìn kết quả ở cỡ thật, thang xám, 96 px và khi tắt chuyển động; sửa lỗi lớn nhất rồi kiểm lại.
+
+```sh
+python scripts/slop_audit.py path/to/project        # exit 1 khi có dấu hiệu mức cao
+python scripts/slop_audit.py . --allow glass-card    # chấp nhận một ngoại lệ có lý do
+```
+
+```json
+{"id": "default-font", "severity": "medium", "line": 12,
+ "tell": "Identity font is Inter, Roboto, Poppins, Open Sans, Lato, Arial or the system font",
+ "instead": "Choose the type voice from the style record or from the subject (a trade, an era, a place)."}
+```
+
+Script chỉ thấy những gì cơ học; các dấu hiệu cần mắt (bố cục, độ tương phản sáng tối, hình ảnh sinh tự động, chất liệu 3D, nhịp chuyển động) nằm trong [danh sách soi bằng mắt](skills/motion-atelier/references/anti-slop.md). Một ngoại lệ có lý do được ghi nhận bằng `--allow` hoặc chú thích `slop-ok`. Chính atlas của repo cũng phải qua được kiểm tra này.
+
+## Cài đặt
+
+| Bạn dùng | Cách cài | Gọi |
+|---|---|---|
+| **Bất kỳ agent nào khác** (Claude Code, Codex, Cursor, Gemini CLI, Copilot, OpenCode, Windsurf, Zed, Cline, Amp, Roo, Kiro, Warp…) | `npx skills add BaoNam324/motion-atelier` rồi chọn agent; thêm `-g` để cài cho cả máy | Tên skill, hoặc `$motion-atelier` trên Codex |
+| **Claude Code** | `/plugin marketplace add BaoNam324/motion-atelier` rồi `/plugin install motion-atelier@motion-atelier`; hoặc chép thư mục vào `~/.claude/skills/` | `/motion-atelier` |
+| **Codex** | chép `skills/motion-atelier` vào `~/.agents/skills/` (máy) hoặc `.agents/skills/` (dự án) | `$motion-atelier` |
+| **Cursor, Gemini CLI, Copilot, OpenCode, Windsurf, Zed, Cline…** | lệnh `npx skills add` ở trên đặt vào `.agents/skills/` của dự án, hoặc `~/.agents/skills/` với `-g` | theo công cụ |
+| **Chat AI không có hệ thống tệp** (ChatGPT, Claude.ai, Gemini, Grok…) | đính kèm [`dist/motion-atelier.md`](dist/motion-atelier.md) vào tri thức dự án hoặc dán vào hướng dẫn tuỳ chỉnh | tự nhiên |
+
+Cài thủ công chung cho mọi công cụ hỗ trợ Agent Skills: tải ZIP, chép nguyên thư mục `skills/motion-atelier` vào thư mục skill của công cụ. Giữ `assets`, `references`, `agents` và `scripts` cạnh `SKILL.md`. Nếu đã có bản cài cùng tên, hãy giữ bản hiện tại và so sánh thay đổi trước khi cập nhật.
+
+Kiểm tra sau khi cài, chạy từ thư mục skill:
+
+```sh
+python scripts/studio.py styles --limit 3     # in JSON, không cần mạng
+```
+
+Các tiện ích chạy ngoại tuyến với Python 3.9 trở lên, không cần khóa API. Blender chỉ cần khi dựng lại mô hình.
+
+## Thử giao việc cho AI
+
+> $motion-atelier Thiết kế HUD cho game khám phá hang động trên điện thoại. Dùng world cyberpunk và chất liệu tả thực. Cho tôi xem khi nhân vật mất máu, hồi phục và khi bật giảm chuyển động.
+
+> $motion-atelier Tự thiết kế một máy thu tiếng mưa có hình dáng hài hước. Phác ba bóng đen khác nhau, chọn phương án đọc rõ nhất ở 96 px, dựng GLB và render ba góc. Đừng sao chép hình dáng các mẫu đèn.
+
+> $motion-atelier Thiết kế bảng theo dõi chuyến bay theo phong cách signage sân bay thập niên 1970. Lấy nhịp chuyển cảnh của MX-0121 và giữ chữ dễ đọc khi đổi cửa ra máy bay. Kiểm tra ở 360 px và 1440 px, rồi chạy slop audit.
+
+> /motion-atelier Trang chủ của một làng nghề đèn lồng. Hãy làm nó không nhìn giống AI: không gradient, không chữ Inter, không thẻ kính; bảng màu và chữ lấy từ làng nghề.
+
+## Thư viện giao diện và chuyển động
+
+![Sáu minh họa chuyển động trong thư viện MX](docs/motion.gif)
+
+Mở `skills/motion-atelier/assets/gallery.html` sau khi tải về. Bộ sưu tập có **21.440 cấu hình từ 78 thiết kế nền tảng**. UI26 giữ 20.000 cấu hình thuộc 42 nhóm giao diện. MX có 36 thiết kế bổ sung với 10 bảng màu và 4 nhịp chuyển động mỗi thiết kế. 20 hướng dẫn GM và 7 mô hình 3D được tính riêng.
+
+```sh
 python scripts/lookup.py "menu" --scope ui
 python scripts/lookup.py "kiến trúc" --scope mx --variants
 python scripts/lookup.py "skin súng" --scope game --full
 python scripts/lookup.py --id UI26-00001
-python scripts/studio.py explore "la bàn dưới biển" --style fantasy --blend realistic --axis finish
 ```
-
-Tìm kiếm hỗ trợ tiếng Việt có hoặc không dấu. Lệnh `explore` đưa ra ba phương án để AI phát triển, kể cả khi không tìm được mẫu trực tiếp. AI phụ trách phác thảo, thực hiện và đánh giá đầu ra theo [quy trình sáng tạo](skills/motion-atelier/references/originals.md).
 
 ## Học từ phản hồi
 
-Chỉ lưu khi người dùng muốn ghi nhớ. Mỗi lượt thích cộng một điểm, mỗi lượt không thích trừ một điểm khỏi phong cách tương ứng. Khi đề bài chưa chọn phong cách, điểm số làm thay đổi thứ tự đề xuất. Chỉ định phong cách trực tiếp luôn được ưu tiên. Ghi chú giúp AI điều chỉnh chi tiết. Chạy từ thư mục skill như trên.
+Chỉ lưu khi người dùng muốn ghi nhớ. Mỗi lượt thích cộng một điểm, mỗi lượt không thích trừ một điểm khỏi phong cách tương ứng. Khi đề bài chưa chọn phong cách, điểm số làm thay đổi thứ tự đề xuất. Chỉ định phong cách trực tiếp luôn được ưu tiên. Ghi chú giúp AI điều chỉnh chi tiết. Chạy từ thư mục skill.
 
 ```sh
 python scripts/studio.py learn fantasy like --profile mai --project sky --note "Giữ khoảng trống quanh lõi"
@@ -80,6 +143,10 @@ Thay số 1 bằng mã phản hồi trong lịch sử. Sở thích được tác
 
 ## Kiểm tra
 
-Từ thư mục gốc repo, chạy `python tests/check.py`. Bộ kiểm tra đọc toàn bộ mã mẫu, đối chiếu tham chiếu GM, thử tìm kiếm, kiểm tra cấu trúc GLB và kiểm tra việc lưu, tách và xóa sở thích.
+Từ thư mục gốc repo, chạy `python tests/check.py`. Bộ kiểm tra đọc toàn bộ mã mẫu, đối chiếu tham chiếu GM, kiểm tra kho phong cách, thử tìm kiếm, thử lệnh studio, chạy slop audit trên ba mẫu cố định, kiểm tra cấu trúc GLB, kiểm tra việc lưu, tách và xóa sở thích, và đối chiếu atlas với kho phong cách.
+
+## Giấy phép
+
+Mã, văn bản của skill, kho phong cách và atlas phát hành theo [giấy phép MIT](LICENSE). Tài nguyên của bên thứ ba (phông chữ nhúng, tên và nhãn hiệu) giữ giấy phép và chủ sở hữu riêng; xem [NOTICE.md](NOTICE.md).
 
 [Thông tin nguồn và phạm vi sử dụng](NOTICE.md)

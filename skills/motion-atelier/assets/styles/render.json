@@ -1,0 +1,1026 @@
+[
+  {
+    "id": "pbr-photorealism",
+    "name": "Physically based rendering (PBR)",
+    "label_vi": "PBR · kết xuất theo vật lý",
+    "aliases": [
+      "physically based rendering",
+      "photoreal 3D",
+      "PBR material",
+      "kết xuất vật lý",
+      "tả thực 3D",
+      "kết xuất thực tế"
+    ],
+    "family": "render",
+    "media": [
+      "3d",
+      "game",
+      "graphic",
+      "motion"
+    ],
+    "origin": "Physically based shading from film and product CG, codified in the Disney BRDF (2012) and the default in game engines and product viz since the mid-2010s.",
+    "idea": "Light behaves by rule: every surface is a measurable material (albedo, roughness, metalness) and the environment, not the artist, decides how it looks.",
+    "signatures": [
+      "Energy-conserving light: highlights widen and dim as roughness rises, never brighten",
+      "One material story per part: paint over metal, matte plastic, glass with thickness",
+      "Reflections come from the environment, blurred by roughness, not a painted-on shine",
+      "Wear at edges and contact points only, masked to 5–15% of a surface",
+      "Scale cues present: bevels, dust, depth of field, a known object"
+    ],
+    "avoid": [
+      "Uniform noise, scratches and dust over every surface plus bloom; real objects are worn where hands and edges meet",
+      "Metalness set to 0.5 or glossy plastic on everything; metals are 1.0, dielectrics 0.0",
+      "Detail lost for missing scale cues: no bevels, no depth of field, no dust",
+      "A uniform HDRI lighting everything; reflections must match the scene"
+    ],
+    "axes": {
+      "shape": "Manufactured geometry: 0.5–2 mm bevels on every edge, correct fasteners and seams, plausible wall thickness. Keep a scale cue (a hand, a coin, a known object) in the frame.",
+      "finish": "Roughness 0.35–0.6 for painted and matte plastic, 0.2–0.45 for brushed metal, 0.8–1.0 for rubber and fabric; metalness 1.0 for bare metal, 0.0 for everything else; glass IOR 1.45, transmission 0.95. IBL environment, ACES or AgX tone mapping, bloom threshold above 0.9.",
+      "palette": [
+        "#1C1C1E",
+        "#8A8A8A",
+        "#F2F0EB",
+        "#C8552D",
+        "#6E8C8A"
+      ],
+      "type": "Neutral sans with open counters and tabular numerals, like an instrument label; no display faces, no effects on text.",
+      "layout": "One subject lit from a motivated source, a calm ground, a readable value order (darkest, mid, lightest, accent) and nothing floating without a reason.",
+      "motion": "Weight-driven: accelerate with mass, settle with a little inertia (300–600 ms), contact shadows follow the object. Camera dollies and cuts like a real lens, 600–1200 ms moves, no UI-style bounce.",
+      "ui": "Opaque panels behind text, no material effects on type. State cues by value and shape; metallic toggles stay readable when lit from any angle."
+    },
+    "mood": [
+      "grounded",
+      "precise",
+      "trustworthy"
+    ],
+    "make": [
+      "three.js: MeshPhysicalMaterial + PMREMGenerator environment, ACESFilmicToneMapping, RoundedBoxGeometry for bevels, edge wear via a bevel-masked roughness map, a blurred shadow plane for contact.",
+      "Blender: Principled BSDF, Bevel modifier (2–3 segments) + Weighted Normal; EEVEE: AO, screen-space reflections, soft shadows; Cycles 256–512 samples + denoise."
+    ],
+    "pairs": [
+      "realistic",
+      "product-studio-render",
+      "architectural-viz"
+    ]
+  },
+  {
+    "id": "painterly-concept-art",
+    "name": "Painterly concept art",
+    "label_vi": "Concept art · nét cọ",
+    "aliases": [
+      "painterly",
+      "concept art painting",
+      "Arcane style",
+      "phác thảo ý tưởng",
+      "nét cọ",
+      "matte painting"
+    ],
+    "family": "render",
+    "media": [
+      "3d",
+      "game",
+      "graphic",
+      "motion"
+    ],
+    "origin": "Digital concept-art painting of the 1990s–2000s; popularised on screen by Arcane (2021, Fortiche), which lit and textured its 3D by hand.",
+    "idea": "The brushstroke, not the geometry, describes form: light is exaggerated, values grouped into two to four planes and texture carries the volume.",
+    "signatures": [
+      "Visible brushstrokes over every surface, following the form they describe",
+      "Two to four value planes per object plus a rim light, whatever the real light",
+      "Light and shadow painted in, not computed: highlights land where the eye needs them",
+      "Edges crisp at the focal point and lost into strokes elsewhere",
+      "Muted overall palette with one or two saturated accents"
+    ],
+    "avoid": [
+      "A painterly filter over a smooth render or a photo; strokes must follow form and be authored",
+      "One uniform texture noise plus bloom labelled 'paint'",
+      "Fully smooth, evenly lit models with a bit of grain: that is PBR, not painting",
+      "Strokes the same size everywhere; a painter varies them by distance and focus"
+    ],
+    "axes": {
+      "shape": "Silhouette simplified to a few big masses; small geometry skipped because strokes will carry it. Exaggerate proportions and the contour's flow; sharp focal shapes, soft elsewhere.",
+      "finish": "Hand-painted albedo holds 2–4 value steps and the lighting; roughness 0.7–0.9, metalness 0, no real reflections. Texture 512–1024 px so strokes stay 4–16 px and readable; rim light as a 3–5% gradient band.",
+      "palette": [
+        "#1F2233",
+        "#5E4A3D",
+        "#F2C57C",
+        "#D96A4B",
+        "#4E7C8A"
+      ],
+      "type": "Calligraphic display or a humanist serif with visible stroke contrast; text never shares the painted texture.",
+      "layout": "Painting composition: one focal point lit, dark masses framing it, diagonal leading strokes, a quiet corner for type.",
+      "motion": "Slow push-ins and dolly moves of 3–6 s with ease-in-out; cuts on action every 2–4 s; step-time 'on twos' (12 fps) and smear frames for punch moments.",
+      "ui": "Painted panels with flat opaque cores for text; strokes only at the edges. Buttons read by value, not texture; icons keep the brush weight of the frame."
+    },
+    "mood": [
+      "dramatic",
+      "handmade",
+      "cinematic"
+    ],
+    "make": [
+      "three.js: hand-painted albedo on MeshStandardMaterial (roughness 0.85, envMapIntensity 0.2), a painted light ramp, a Kuwahara-type post pass, outlines by inverted hull where needed.",
+      "Blender EEVEE: unlit or emission-driven painted textures, one key light, Fresnel-weighted hand-painted rim band in the shader; compositor strokes via a noise-driven vector blur."
+    ],
+    "pairs": [
+      "gouache",
+      "retro-anime-painted",
+      "cozy"
+    ]
+  },
+  {
+    "id": "hand-painted-stylized",
+    "name": "Hand-painted stylized",
+    "label_vi": "Vẽ tay cách điệu",
+    "aliases": [
+      "hand painted textures",
+      "TF2 style",
+      "Overwatch style",
+      "vẽ tay cách điệu",
+      "stylized 3D",
+      "painterly game art"
+    ],
+    "family": "render",
+    "media": [
+      "3d",
+      "game",
+      "graphic",
+      "motion"
+    ],
+    "origin": "Hand-painted texture look of Team Fortress 2 (2007) and the Overwatch (2016) school: lighting painted into the albedo, geometry kept simple.",
+    "idea": "Paint the lighting into the texture and keep the mesh plain: the brush does the detail, the shape stays a readable silhouette.",
+    "signatures": [
+      "Light, shadow and highlight baked into the albedo as 2–3 value steps",
+      "Simple smooth geometry; no small parts that a stroke could suggest",
+      "Exaggerated proportions and a silhouette that reads at gameplay distance",
+      "One sun and a sky term; little or no specular, no reflections",
+      "Wear and dirt painted where the story needs them, never evenly"
+    ],
+    "avoid": [
+      "Photo-sourced or scanned textures; the surface must show brush decisions",
+      "Four or more value steps and soft gradients per form; that reads as smooth CG",
+      "Plastic gloss and environment reflections: the style is matte",
+      "A procedural noise pattern with a 'painted' label on top"
+    ],
+    "axes": {
+      "shape": "Chunky, exaggerated proportions: oversized hands, tools and heads; smooth normals over simple forms. Detail density follows the gameplay read, not realism.",
+      "finish": "Roughness 0.6–0.9, metalness 0; albedo painted with 2–3 value planes (shadow at 55–70% of base, slightly cool; highlight warm). Texture 1024–2048 px, visible strokes 4–12 px. Rim by colour contrast, not a line.",
+      "palette": [
+        "#6B4F3A",
+        "#D7B37A",
+        "#B8382E",
+        "#4E7CA8",
+        "#2A2622"
+      ],
+      "type": "Rounded or slab-sans display with friendly weight; labels short and plain over busy painted panels.",
+      "layout": "Hero object large and central, one accent per side; ground painted as a value band so the feet never sink.",
+      "motion": "Snappy: anticipation, a 150–300 ms strike, a soft overshoot of 5% then settle. Third-person camera with no head bob and a short 80–120 ms lag on impacts.",
+      "ui": "Flat painted panels with a 2–3 px darker edge; text on the calmest value plane. Selected state by a lighter painted frame, not glow."
+    },
+    "mood": [
+      "warm",
+      "playful",
+      "crafted"
+    ],
+    "make": [
+      "three.js: MeshStandardMaterial with a painted albedo, roughness 0.8, envMapIntensity 0, HemisphereLight + one DirectionalLight; or MeshToonMaterial with a 3-step gradientMap to harden the painted planes.",
+      "Blender: paint the lighting into the albedo in Texture Paint, one Sun + world sky at low strength, EEVEE with reflections off and AO at 0.3; bake nothing that shadows the strokes."
+    ],
+    "pairs": [
+      "cartoon",
+      "cozy",
+      "painterly-concept-art"
+    ]
+  },
+  {
+    "id": "cel-shading",
+    "name": "Cel shading",
+    "label_vi": "Cel-shading · tô mảng",
+    "aliases": [
+      "toon shading",
+      "cel look",
+      "tô mảng",
+      "anime 3D",
+      "cel-shaded",
+      "NPR"
+    ],
+    "family": "render",
+    "media": [
+      "3d",
+      "game",
+      "graphic",
+      "motion"
+    ],
+    "origin": "Ink-and-paint animation cels of the 20th century; in games, The Legend of Zelda: The Wind Waker (2002) and Guilty Gear Xrd (2014).",
+    "idea": "Light is sorted into a few flat bands with hard borders; a drawn outline and a single shadow direction make 3D read as a drawn cel.",
+    "signatures": [
+      "Two or three flat value bands with hard edges",
+      "Shadow border fixed to the model by its normal, not sliding with the camera",
+      "Outline heavier at the silhouette and thinner inside, in the ink colour",
+      "Specular as one solid white shape, or none at all",
+      "Background allowed to be flatter and simpler than the characters"
+    ],
+    "avoid": [
+      "Soft shadow edges, 6+ ramp steps or real reflections: it turns back into smooth CG",
+      "Sobel post-process outlines that flicker and change width with depth",
+      "Bloom and ambient occlusion layered onto a cel; the cel is flat",
+      "Shadow hue left as a darker base; real cels shift it cooler"
+    ],
+    "axes": {
+      "shape": "Forms simplified as for drawing: large planes, few creases, silhouettes designed to read in flat black. Detail lives in the interior line, not geometry.",
+      "finish": "Toon ramp of 2–3 steps sampled with NearestFilter; shadow band at 60–70% of base value, hue shifted toward blue or violet; highlight band above NdotL 0.8. Roughness 1, metalness 0, no reflections. Outline 1.5–3% of object size (1.5–2.5 screen px near), thicker at the silhouette.",
+      "palette": [
+        "#1A1A2E",
+        "#2E86DE",
+        "#F7C9A0",
+        "#6C4AB6",
+        "#FFFFFF"
+      ],
+      "type": "Rounded heavy display or a brush face that matches the line; black ink text on flat panels, no shadow effects.",
+      "layout": "Flat graphic staging: characters large against a simple ground band; one accent colour per shot; rules and frames allowed.",
+      "motion": "Animation language: pose, smear, snap. Holds then 80–150 ms snaps, overshoot 10%, squash and stretch kept small; camera mostly static with whip pans between setups.",
+      "ui": "Buttons as flat cels with a drawn edge; states by band value (dark, mid, light) and by line weight. Text sits in flat areas, never across a shadow border."
+    },
+    "mood": [
+      "bold",
+      "graphic",
+      "energetic"
+    ],
+    "make": [
+      "three.js: MeshToonMaterial with a 3-step gradientMap (DataTexture, NearestFilter); outline via inverted hull (BackSide material, normals scaled 1.02–1.03); depth/normal Sobel only if width is normalised.",
+      "Blender EEVEE: Toon BSDF with a ramp of 2–3 stops, Freestyle at 2–3 px with silhouette weight, Shader to RGB for hand-placed shadows."
+    ],
+    "pairs": [
+      "cartoon",
+      "anime-cel",
+      "ink-outline-3d"
+    ]
+  },
+  {
+    "id": "comic-shader",
+    "name": "Comic shader",
+    "label_vi": "Comic shader · in truyện tranh",
+    "aliases": [
+      "comic book shader",
+      "ben-day dots",
+      "halftone 3D",
+      "in truyện tranh",
+      "comic style 3D",
+      "manga shader"
+    ],
+    "family": "render",
+    "media": [
+      "3d",
+      "game",
+      "graphic",
+      "motion"
+    ],
+    "origin": "Comic-book printing (black ink line, Ben-Day dots, CMYK, 1930s on) and games that put a drawn page on 3D: Comix Zone (1995), Viewtiful Joe (2003).",
+    "idea": "Render a printed comic page: ink line, four process colours, tone made of dots and a deliberate misregistration, so 3D read as a panel.",
+    "signatures": [
+      "Black ink line, variable weight, heavier at the silhouette",
+      "Colour limited to a few flat inks; shadow is a second ink or a dot screen, not a darker gradient",
+      "Ben-Day or halftone dots where tone is needed, flat ink where it is not",
+      "Slight misregistration of the ink layers at the edges",
+      "Warm paper white, never pure white; no specular or reflections"
+    ],
+    "avoid": [
+      "A halftone filter over a smooth render: dots belong to the mid-tones only, the flats stay clean",
+      "Misregistration, paper texture and stains stacked on every surface",
+      "Millions of colours with a comic outline; the palette should be countable",
+      "Glitch and motion lines as the whole 'comic' effect"
+    ],
+    "axes": {
+      "shape": "Bold, simplified shapes with strong silhouette and some hatching for form; interior lines as geometry (creases, hatching strips) rather than texture.",
+      "finish": "Unlit or a ramp of 2 steps; base ink plus a 25–40% darker ink for shadow; dot screen at 25–60% tone, 20–40 lines per inch (4–8 px cells on screen). Ink line 1.5–3% of object size; paper #F4EBD9; roughness 1, metalness 0.",
+      "palette": [
+        "#00ADEF",
+        "#EC008C",
+        "#FFF200",
+        "#1A1A1A",
+        "#F4EBD9"
+      ],
+      "type": "Condensed bold caps for titles, letterer's hand for captions; black ink on paper white, no effects.",
+      "layout": "Panel grid, splash page for the hero; speed lines along the diagonal; one accent ink per panel.",
+      "motion": "On twos (12 fps) with 1–2 frame snaps and smears; panel wipes and zip cuts; camera shakes on impacts; whip pans and snap zooms 80–120 ms.",
+      "ui": "Panels with thick black frames, flat colour fills, text in caption boxes with hard corners. States swap ink colour; hover is a dot-screen band, not a glow."
+    },
+    "mood": [
+      "punchy",
+      "graphic",
+      "nostalgic"
+    ],
+    "make": [
+      "three.js: posterize pass to N inks, screen-door dither for the dot tone, Sobel edge on depth+normal for the ink; render each ink layer with a 1–2 px offset for misregistration.",
+      "Canvas/SVG: quantise to CMYK, draw each plate with an SVG pattern of dots (4–8 px), multiply with paper colour; feComposite for the ink line."
+    ],
+    "pairs": [
+      "comic-book",
+      "halftone-print",
+      "cel-shading"
+    ]
+  },
+  {
+    "id": "ps1-retro-3d",
+    "name": "PS1 retro 3D",
+    "label_vi": "PS1 retro 3D",
+    "aliases": [
+      "playstation 1 style",
+      "psx aesthetic",
+      "low res 3d",
+      "affine warp",
+      "retro console 3d",
+      "32-bit"
+    ],
+    "family": "render",
+    "media": [
+      "3d",
+      "game",
+      "graphic",
+      "motion"
+    ],
+    "origin": "PlayStation console limits of 1994–2000: no z-buffer, affine texture mapping, vertices snapped to whole pixels, 15-bit textures at 320×240.",
+    "idea": "Rebuild the console's shortcuts as the look: a wobbling mesh, swimming textures and crude textures, lit only at the vertices.",
+    "signatures": [
+      "Affine texture warp: textures swim and bend as polygons turn toward the camera",
+      "Vertex snapping: polygons jitter and wobble as they move, from whole-pixel rounding",
+      "Vertex lighting only; no shadow maps and almost no specular",
+      "Low-resolution textures (64–256 px) with visible dithering and banding",
+      "Low poly counts and 320×240 output scaled up with hard pixels"
+    ],
+    "avoid": [
+      "Just lowering the resolution without affine warp and vertex snap; a blurry image is not a PS1 image",
+      "Modern PBR lighting, reflections and soft shadows on a PS1 model",
+      "Bilinear smoothing or anti-aliasing; the pixels must be hard",
+      "Adding CRT scanlines to everything; they came from the TV, not the console"
+    ],
+    "axes": {
+      "shape": "Models of 300–1500 triangles, chunky joints, separate limb parts, big hands and feet. Nothing curves unless it has to; silhouettes read at low res.",
+      "finish": "Texture 128–256 px, indexed 15-bit colour (visible banding), NearestFilter, no mipmaps. Render at 320×240 and scale by whole numbers. Lambert lighting at vertices, fog at 40–60 units, no specular, no shadows.",
+      "palette": [
+        "#1C1A2E",
+        "#4E5A3C",
+        "#C9B27B",
+        "#8C2F39",
+        "#6C8C9C"
+      ],
+      "type": "Chunky bitmap font or system sans with hard pixels; small caps, low-res glyphs, no anti-aliasing.",
+      "layout": "Fixed-camera framing: a wide empty stage with the subject centre, text in a bordered low-res box.",
+      "motion": "Low-sample animation (keys every 4–6 frames, 10–15 fps feel), rigid movement, tank-style character control; fixed cameras with hard cuts, 30 fps feel.",
+      "ui": "Low-res bitmap panels with 1 px borders, hard-shadowed text; health as chunky bars. Keep type at native pixel scale, never sub-pixel."
+    },
+    "mood": [
+      "crude",
+      "nostalgic",
+      "eerie"
+    ],
+    "make": [
+      "three.js: snap clip-space position to a 320×240 grid in the vertex shader (floor(x*g)/g), a GLSL ES 3.00 noperspective varying for affine UVs, NearestFilter 256 px textures, vertex lighting, fog.",
+      "Blender: Workbench or EEVEE with taa_render_samples=1, textures downscaled to 128 px with interpolation off, export at low vertex count; render at 320×240 and upscale nearest."
+    ],
+    "pairs": [
+      "pixel",
+      "low-poly",
+      "retro-anime-painted"
+    ]
+  },
+  {
+    "id": "voxel",
+    "name": "Voxel art",
+    "label_vi": "Voxel · khối lập phương",
+    "aliases": [
+      "voxel art",
+      "3d pixel",
+      "khối lập phương",
+      "8-bit 3d",
+      "magica voxel",
+      "cube art"
+    ],
+    "family": "render",
+    "media": [
+      "3d",
+      "game",
+      "graphic",
+      "motion"
+    ],
+    "origin": "Voxel terrain in Comanche: Maximum Overkill (1992) and the small-diorama voxel editors of the 2010s (MagicaVoxel); Minecraft made the cube a mainstream language.",
+    "idea": "Everything is built from equal cubes on an integer grid: one cube is one pixel, colour is flat per face and detail is suggested by a few cubes.",
+    "signatures": [
+      "Every form is a stack of equal cubes on an integer grid; nothing is smooth",
+      "Flat colour per face: top lightest, lit side mid, away side darkest",
+      "No textures, no gradients, no outlines; detail is one or two cubes",
+      "One directional light and a sky term, hard or no shadows",
+      "A limited palette, 16–32 colours for a whole scene"
+    ],
+    "avoid": [
+      "Random colours per cube; vary by 3–5% around a material colour, or not at all",
+      "Anti-aliased edges, smooth shading or bevelled cubes; the cube edge is the style",
+      "Textures painted on cube faces; the face is flat ink",
+      "Triangle-mesh props voxelised only in silhouette"
+    ],
+    "axes": {
+      "shape": "Unit cube as the measure; a character is 10–24 cubes tall, details down to 1 cube. Keep one voxel size across a scene so scale reads.",
+      "finish": "Unlit or Lambert: top face 100%, lit side 80–85%, away side 55–65% of base colour; AO only at inner corners, 15–25%. Roughness 0.8–1.0, metalness 0, no textures, palette of 16–32 colours.",
+      "palette": [
+        "#E8E4D8",
+        "#D94F3A",
+        "#3E8E7E",
+        "#F2C14E",
+        "#2B2B2B"
+      ],
+      "type": "Pixel or blocky sans at a size that matches the cube module; uppercase labels, hard edges.",
+      "layout": "A diorama on a base: one hero object centred, 3–5 supporting objects, empty grid around. A quarter-isometric 3/4 view with low or no perspective.",
+      "motion": "Stepped: animation keys every 2–3 frames at 12 fps, movement snapped to the grid where possible; camera orbits in 90° turns with a 250 ms ease-out, no roll, no handheld.",
+      "ui": "Buttons as 1-cube-high blocks with a darker bottom face for depth; text on a flat top face. States swap face colour; selected gets the accent cube."
+    },
+    "mood": [
+      "toylike",
+      "crisp",
+      "charming"
+    ],
+    "make": [
+      "three.js: InstancedMesh of BoxGeometry with per-face vertex colours (top/side/away multipliers), MeshLambertMaterial, no textures; or greedy-meshed chunks with a nearest-filtered palette atlas.",
+      "Blender: a 1 m cube, Array modifier on X/Y/Z, Remesh (voxel) to convert imports, Workbench studio light for the flat three-value faces."
+    ],
+    "pairs": [
+      "pixel",
+      "low-poly",
+      "miniature-diorama"
+    ]
+  },
+  {
+    "id": "wireframe-3d",
+    "name": "Wireframe 3D",
+    "label_vi": "Wireframe 3D · khung dây",
+    "aliases": [
+      "wireframe",
+      "vector display",
+      "khung dây",
+      "CAD line",
+      "hidden line",
+      "vector graphics 3d"
+    ],
+    "family": "render",
+    "media": [
+      "3d",
+      "game",
+      "graphic",
+      "motion"
+    ],
+    "origin": "Vector displays of 1960s–70s CAD and the arcade: Asteroids (1979), Battlezone (1980); before that, hidden-line engineering drawings.",
+    "idea": "The object is its edges and nothing else: a single-colour line of constant weight on black, drawn by a moving beam, with no shading.",
+    "signatures": [
+      "Only edges visible: no shaded faces, or faces just to hide lines",
+      "One line colour (green or white phosphor) of constant 1–2 px weight, not thinning with distance",
+      "Vertices as brighter points where lines meet; dense areas glow",
+      "Short phosphor persistence: lines leave a fading trail as the view turns",
+      "No texture, no fog, no shadow; depth read by perspective alone"
+    ],
+    "avoid": [
+      "Neon glow and bloom on every line; a vector display is a thin bright line on black",
+      "Coloured wireframe per object, rainbow by depth; the original was monochrome",
+      "Shaded faces under the lines; then it is a 3D model in a viewport, not a vector display",
+      "Line weight scaled by distance; the beam weight was constant"
+    ],
+    "axes": {
+      "shape": "Simple hulls with a clear edge skeleton: 200–800 edges per object, long straight segments, few curve segments. Detail must survive as lines, so skip small parts.",
+      "finish": "Line 1–2 px, constant; colour #41FF00 (P1 green) or #E0E0FF (white). Additive blend on black; persistence by not clearing the frame fully (fade 25–35% per frame). No lighting terms.",
+      "palette": [
+        "#0A0F0A",
+        "#41FF00",
+        "#B0FF6A",
+        "#E0E0FF",
+        "#3C8C3C"
+      ],
+      "type": "Stroke font (vector line lettering) or a geometric mono; all caps, thin weight, no fill.",
+      "layout": "Object centred in a black field with a thin frame; readouts at the corners as line text; empty space is the rule.",
+      "motion": "Redraw the frame like a beam: lines draw in sequence over 1–2 frames. Slow steady orbit 3–8 rpm, linear, no easing; low update rate 10–15 fps for flicker; rigid cuts.",
+      "ui": "Controls drawn as line boxes with line labels; state by line brightness or dash pattern. Keep text as strokes, no fills or shadows."
+    },
+    "mood": [
+      "technical",
+      "cold",
+      "retro-futurist"
+    ],
+    "make": [
+      "three.js: EdgesGeometry + LineSegments (or Line2 for constant pixel width), faces in background colour with polygonOffset for hidden lines; additive blending and a low-alpha clear for persistence.",
+      "Blender: Wireframe modifier or Freestyle (silhouette + crease, 2 px, emission green), EEVEE with a black world and no lights."
+    ],
+    "pairs": [
+      "op-art",
+      "constructivism",
+      "hud-fui"
+    ]
+  },
+  {
+    "id": "clay-render",
+    "name": "Clay render",
+    "label_vi": "Clay render · đất nặn",
+    "aliases": [
+      "clay render",
+      "clay model",
+      "đất nặn",
+      "untextured render",
+      "model review",
+      "matte clay"
+    ],
+    "family": "render",
+    "media": [
+      "3d",
+      "game",
+      "graphic",
+      "motion"
+    ],
+    "origin": "Modelling-clay reviews in automotive and product design since the 1930s; in 3D, the untextured 'clay' pass used to judge form before materials.",
+    "idea": "Strip colour and texture to judge pure form: one matte material, soft studio light, shape read only by light and shadow.",
+    "signatures": [
+      "One uniform matte material in grey or warm beige over every part",
+      "Large soft sources: broad highlights, soft-edged shadows, no hard specular",
+      "Contact shadows soft and dark under parts; crevices darker by occlusion only",
+      "Neutral grey or white background; no environment reflections",
+      "Optional tape lines or a darker seam marking parting lines"
+    ],
+    "avoid": [
+      "Colour, texture or glossy plastic on a 'clay'; it stops being a form study",
+      "Pastel 'cute clay' with toy colours: that is an illustration style, not a clay render",
+      "Hard sun and cast shadows that hide the form; the light should model, not dramatise",
+      "Bloom, reflections and depth of field stacked on for drama"
+    ],
+    "axes": {
+      "shape": "Proportions honest and complete: every fillet, seam and fastener present at true scale, as the model will be judged for form. No detail skipped.",
+      "finish": "Base #B5B0A8 (grey clay) or #C8B49C (beige); roughness 0.85–0.95, metalness 0, no textures except a 0.5–1% fingerprint bump. Two or three large area lights, AO at 20–30% in crevices, no environment map.",
+      "palette": [
+        "#B5B0A8",
+        "#E8E4DC",
+        "#3A3836",
+        "#2E5C8A",
+        "#C8B49C"
+      ],
+      "type": "Neutral sans with a technical voice; annotation style with leader lines, lowercase units.",
+      "layout": "Object centred on an infinite sweep, three-quarter view, 15–20% margin; annotations off the object on a leader line.",
+      "motion": "Turntable 30–60 s per revolution, linear; or a slow orbit of 20–40 s. Cuts between views as 400–600 ms cross-dissolves; staggered fade-ins of 100 ms per part. No bounce.",
+      "ui": "Panels in the same grey with darker text; controls flat with a 1 px darker edge. Selected state by a thin accent outline, the 'tape line'."
+    },
+    "mood": [
+      "calm",
+      "sculptural",
+      "neutral"
+    ],
+    "make": [
+      "three.js: MeshStandardMaterial (#B5B0A8, roughness 0.9, envMapIntensity 0), 2–3 RectAreaLights, a blurred shadow plane for contact; no textures, no extra tone-mapping contrast.",
+      "Blender: Workbench render with studio light and no matcap, or Principled BSDF (roughness 0.9) under large area lights in EEVEE, AO on, grey world."
+    ],
+    "pairs": [
+      "minimal",
+      "claymorphism",
+      "product-studio-render"
+    ]
+  },
+  {
+    "id": "kitbash-hardsurface",
+    "name": "Kitbash hard surface",
+    "label_vi": "Kitbash hard-surface · lắp ghép",
+    "aliases": [
+      "kitbash",
+      "hard surface",
+      "greeble",
+      "lắp ghép",
+      "miniature model",
+      "nurnies"
+    ],
+    "family": "render",
+    "media": [
+      "3d",
+      "game",
+      "graphic",
+      "motion"
+    ],
+    "origin": "Film miniature work of the 1970s–80s: ships and stations built from plastic model kits and found parts, as on Star Wars (1977); 'greeble' and 'nurnie' are its words.",
+    "idea": "A machine with a job: every surface a panel with a function, detail in three sizes with quiet panels between, and wear at edges.",
+    "signatures": [
+      "Panel lines divide the hull into functional areas; some panels quiet, some dense",
+      "Three detail sizes in rough 5:2:1 proportion: big blocks, medium greebles, small nurnies",
+      "Kit parts recognisable: tank treads, plug connectors, tubing, tape and decals",
+      "Materials contrast: painted metal, bare brushed edges, matte plastic, glass",
+      "Symmetric structure with local asymmetry in the details"
+    ],
+    "avoid": [
+      "Random boxes and pipes pasted on a surface with no logic; every part should look like it does something",
+      "Detail at the same density everywhere; the quiet panels make the dense ones read",
+      "Perfect symmetry on every panel and perfectly clean surfaces",
+      "Smooth shading over chamfers; hard surface lives in crisp, bevelled edges"
+    ],
+    "axes": {
+      "shape": "Start from a readable block silhouette (a wedge, a cylinder, a T), then cut in panels at 10–20% of the block size. Chamfer every edge at one consistent angle; keep a part count of 20–60 pieces per prop.",
+      "finish": "Painted panels roughness 0.35–0.5, metalness 0; brushed metal roughness 0.2–0.35, metalness 1; dirty plastic roughness 0.6–0.8. Panel lines 0.5–1% of object size; edge wear by a bevel mask, 5–10% coverage.",
+      "palette": [
+        "#A8A8A4",
+        "#3C3C3C",
+        "#1C1C1C",
+        "#C8552D",
+        "#D4A017"
+      ],
+      "type": "Technical grotesque or a stencil face for labels and numbers; small, high contrast, aligned to panels.",
+      "layout": "Three-quarter view, low angle for scale; one light from above and behind so edges catch; the hero detail in the upper third.",
+      "motion": "Mechanical: hinges and pistons move on their real axes, ease-in-out 300–500 ms, settle with a small stop. Slow parallax moves 5–10 s, turntable 15–30 s; no rubbery deformation.",
+      "ui": "Panels styled as hull plates with bevel highlights; text like stencilled labels; states by a small indicator lamp (one accent) and a brighter plate edge."
+    },
+    "mood": [
+      "engineered",
+      "used",
+      "monumental"
+    ],
+    "make": [
+      "three.js: build from bevelled boxes (RoundedBoxGeometry), MeshStandardMaterial with an HDRI environment, panel lines as inset geometry or a roughness map, edge wear via a curvature mask.",
+      "Blender: Bevel modifier (2–3 segments) + Weighted Normal for crisp shading, Array and Mirror for repeated modules, plate-style decals; bake pointiness for edge wear."
+    ],
+    "pairs": [
+      "sci-fi",
+      "realistic",
+      "pbr-photorealism"
+    ]
+  },
+  {
+    "id": "architectural-viz",
+    "name": "Architectural visualisation",
+    "label_vi": "Phối cảnh kiến trúc · archviz",
+    "aliases": [
+      "archviz",
+      "architectural rendering",
+      "phối cảnh kiến trúc",
+      "architectural illustration",
+      "property render",
+      "3d walkthrough"
+    ],
+    "family": "render",
+    "media": [
+      "3d",
+      "game",
+      "graphic",
+      "motion"
+    ],
+    "origin": "Architectural illustration from Hugh Ferriss charcoal (1920s–30s) to 3ds Max and V-Ray studios of the 2000s and real-time engines since the 2010s.",
+    "idea": "The building is the hero: true two-point perspective, materials from a library, golden-hour light and people as scale figures, nothing else.",
+    "signatures": [
+      "Vertical lines stay vertical: a two-point perspective with the camera level or a shift lens",
+      "Material library look: named wood, concrete, glass, brushed steel, each correctly rough",
+      "Golden-hour or blue-hour sun with soft shadows, lit windows, pools of light on the ground",
+      "People and cars as scale figures, slightly soft, never the subject",
+      "Sky from an HDRI, foreground planting, a calm white or pale-grey context"
+    ],
+    "avoid": [
+      "Tilted verticals and a wide-angle lens turned up: the giveaway of a snapshot, not a visualisation",
+      "No people, furniture or scale cues; the space reads as a dollhouse",
+      "Over-saturated lawn, pool and blue sky, the real-estate cliché; the building should dominate",
+      "Glowing windows and blown highlights in daylight"
+    ],
+    "axes": {
+      "shape": "Exact geometry to the drawing: floor heights, mullion sizes, railing heights, door widths true to the millimetre. Façade rhythm regular, with one deliberate break.",
+      "finish": "Concrete roughness 0.7–0.9, wood 0.4–0.6, glass roughness 0.05–0.1 with transmission 0.9 and IOR 1.45, steel frames metalness 0.9 at roughness 0.3–0.5. Sun 15–30° high, soft shadows, HDRI sky at –1 to 0 EV.",
+      "palette": [
+        "#C9C5BD",
+        "#8FA6B2",
+        "#E8D5B0",
+        "#3C4A52",
+        "#6E8C5A"
+      ],
+      "type": "Light geometric sans for titles, small caps for labels; plans with line weights, no display effects.",
+      "layout": "One-point or two-point composition with the entrance or key façade in the third; horizon low, sky 40–50% of the frame; a foreground element for depth.",
+      "motion": "Walkthrough: camera slides at 0.5–1.5 m/s on a straight dolly path with slow turns of 200–400 ms ease-in-out; shots 6–12 s, cross-dissolves 500–1000 ms. No handheld.",
+      "ui": "Plans and readouts as thin line drawings over pale panels; controls small and quiet, text with tabular numerals for dimensions; state by line weight and one accent."
+    },
+    "mood": [
+      "aspirational",
+      "clean",
+      "spatial"
+    ],
+    "make": [
+      "three.js: MeshPhysicalMaterial glass, PMREM HDRI sky, DirectionalLight shadows with a 5° radius, ACES tone mapping, CSM for large scenes; level camera with setViewOffset for the shift lens.",
+      "Blender: Cycles 256–512 samples + OIDN denoise, HDRI sky, Sun with a 2–5° angle, level camera with shift-Y for two-point perspective, people as soft billboard figures."
+    ],
+    "pairs": [
+      "realistic",
+      "minimal",
+      "pbr-photorealism"
+    ]
+  },
+  {
+    "id": "product-studio-render",
+    "name": "Product studio render",
+    "label_vi": "Sản phẩm · studio",
+    "aliases": [
+      "product render",
+      "studio product shot",
+      "product photography",
+      "hình sản phẩm",
+      "packshot",
+      "cgi product"
+    ],
+    "family": "render",
+    "media": [
+      "3d",
+      "game",
+      "graphic",
+      "motion"
+    ],
+    "origin": "Studio product photography of mid-1900s advertising and catalogues, moved into CG by the clean Apple-style product renders of the 2000s.",
+    "idea": "One object, one seamless backdrop, one large soft light: the product is shown as exactly itself, with no story but the material.",
+    "signatures": [
+      "Seamless background, white or a soft gradient, with no horizon line",
+      "Long rectangular softbox reflections following the form, top and side",
+      "Precise bevels and seams, every edge catching a thin highlight",
+      "Matte plastic, polished metal and glass in contrast, no dirt",
+      "Product fills 60–70% of the frame, centred or on the third, no props"
+    ],
+    "avoid": [
+      "Props, splashes and droplets around the product; studio renders are empty except the object",
+      "Dramatic coloured gels on the product; colour comes from the product itself",
+      "Floating in a dark gradient with heavy bloom: that is a teaser, not a studio render",
+      "Sloppy bevels and wobbly seams; at this magnification every edge is examined"
+    ],
+    "axes": {
+      "shape": "Exact manufactured geometry: 0.5–2 mm bevels on a 20 cm object (0.25–1%), true parting lines, correct button travel and thread pitch. No proportions 'corrected'.",
+      "finish": "Matte plastic roughness 0.4–0.6, metalness 0; anodised aluminium metalness 1, roughness 0.35–0.5; polished metal roughness 0.08–0.15; glass roughness 0.02, transmission 0.95. Roughness maps vary by 5–10%; no AO.",
+      "palette": [
+        "#F4F4F4",
+        "#1C1C1E",
+        "#8E8E93",
+        "#C8552D",
+        "#B0B4B8"
+      ],
+      "type": "Neutral geometric sans, regular weight, sentence case; specifications in tabular numerals on a pale panel.",
+      "layout": "Product centred, three-quarter view at 15–20° elevation, soft reflection or contact shadow below; margins generous, type outside the object.",
+      "motion": "Turntable 10–20 s per revolution, linear; feature push-ins 2–4 s with ease-in-out; light sweep across the form in 500–800 ms; hard cuts or 300–500 ms dissolves. No shake.",
+      "ui": "Cards as seamless sweeps with the same soft top light; shadows soft and low; buttons as bevelled plates with one accent. Text dark on pale or pale on dark, never on the product."
+    },
+    "mood": [
+      "clean",
+      "confident",
+      "precise"
+    ],
+    "make": [
+      "three.js: MeshPhysicalMaterial with a RoomEnvironment PMREM, 3 large RectAreaLights (top softbox, two side strips), RoundedBoxGeometry bevels, a soft contact-shadow plane, ACESFilmicToneMapping.",
+      "Blender: Cycles 256–512 samples, three area lights (1 top 1×1 m, two strip lights), seamless white backdrop, 85 mm lens at f/8, transparent film option."
+    ],
+    "pairs": [
+      "minimal",
+      "pbr-photorealism",
+      "realistic"
+    ]
+  },
+  {
+    "id": "miniature-diorama",
+    "name": "Miniature diorama",
+    "label_vi": "Mô hình thu nhỏ · diorama",
+    "aliases": [
+      "diorama",
+      "miniature scene",
+      "mô hình thu nhỏ",
+      "isometric diorama",
+      "3d scene",
+      "scale model"
+    ],
+    "family": "render",
+    "media": [
+      "3d",
+      "game",
+      "graphic",
+      "motion"
+    ],
+    "origin": "Museum habitat dioramas of the 1890s–1910s (Carl Akeley), tokusatsu miniature sets and the independent-game diorama scenes of the 2010s.",
+    "idea": "A slice of world on a base: a bounded scene read from above, built small on purpose, with the edges of the base showing.",
+    "signatures": [
+      "A visible base: a slab, a disc or a floating block of terrain with cut edges",
+      "Viewed from above at 30–60°, so the scene reads as a model on a table",
+      "Handmade material cues: painted foam, brushed plastic, scale foliage",
+      "Dense with props in the middle, calm at the edges; one story",
+      "Depth of field that treats the scene as centimetres tall"
+    ],
+    "avoid": [
+      "A full-scale scene with tilt blur added; miniature comes from scale cues, not blur alone",
+      "Random props to fill the base; each one should belong to the story",
+      "Cute pastel isometric rooms with nothing happening; a diorama has a scene",
+      "A base without thickness or edge treatment, so it floats as a tile"
+    ],
+    "axes": {
+      "shape": "Scale 1:35 to 1:87, figures 20–40 mm tall; the base 200–400 mm with a 2–5 mm bevel or a clean cut. Exaggerate key details by 10–20% so they read at scale.",
+      "finish": "Painted foam and plastic: roughness 0.6–0.8, metalness 0; visible brush strokes, printed textures at 20–40% of real scale. Glass and water glossy (roughness 0.05–0.1). Camera 25–35° FOV, f/2.0–f/4, focus on the hero prop.",
+      "palette": [
+        "#C9B27B",
+        "#4E5A3C",
+        "#6B4F3A",
+        "#E8E0D0",
+        "#8C2F39"
+      ],
+      "type": "Museum label style: small serif or humanist sans, title in caps, a figure number; type off the base.",
+      "layout": "Hero story in the centre third, support at two corners, empty base edge 10–15% all round; a lighting key from upper left.",
+      "motion": "Stop-motion feel: step-time at 12 fps, poses held 2–4 frames; camera slow tilt and orbit in 8–12 s moves, no handheld; ripple fans and smoke loops of 2–4 s.",
+      "ui": "Cards as bases with a lit top and darker edge; text on the pale base. Selected card rises 2–4 px with its shadow; focus by a lit edge, not a glow."
+    },
+    "mood": [
+      "intimate",
+      "handcrafted",
+      "narrative"
+    ],
+    "make": [
+      "three.js: high camera, BokehPass or a custom tilt-shift pass (focus band on the hero), MeshStandardMaterial with hand-painted textures, soft shadows; build the base as a bevelled box.",
+      "Blender: Cycles with a wide aperture (f/2.8), a 35–50 mm lens at 45° elevation, hand-painted textures and a bevelled base; slight scale exaggeration on props."
+    ],
+    "pairs": [
+      "cozy",
+      "tilt-shift",
+      "voxel"
+    ]
+  },
+  {
+    "id": "retro-anime-painted",
+    "name": "Retro anime painted background",
+    "label_vi": "Nền anime vẽ tay cổ điển",
+    "aliases": [
+      "80s anime background",
+      "90s anime art",
+      "gouache anime",
+      "nền anime vẽ tay",
+      "retro anime",
+      "cel anime background"
+    ],
+    "family": "render",
+    "media": [
+      "3d",
+      "game",
+      "graphic",
+      "motion"
+    ],
+    "origin": "Hand-painted cel-anime backgrounds of the 1980s–90s (Royal Space Force 1987, Akira 1988) and the airbrushed poster art of the same era.",
+    "idea": "Backgrounds painted in poster colour on paper: big flat masses with brush texture, air-brushed light and atmospheric perspective, never photoreal.",
+    "signatures": [
+      "Poster colour (gouache-like) texture in every surface, flat but with visible strokes",
+      "Clouds in stacked flat lobes with a lit rim, not photographic",
+      "Airbrushed glow: neon, sunsets and city lights bleed softly into the sky",
+      "Atmospheric perspective by hue: distant objects shift to pale blue",
+      "Warm light against cool shadow, one or two saturated accents"
+    ],
+    "avoid": [
+      "Pink-and-blue gradient with random katakana: that is vapourwave, not a 1980s background",
+      "Crisp digital painting with no texture; the poster colour must show",
+      "Photoreal clouds and glass; the light should be painted, not simulated",
+      "Perfectly clean vector edges; a painted edge is slightly wobbly"
+    ],
+    "axes": {
+      "shape": "Architecture and machines drawn in honest perspective with slightly exaggerated scale; big shapes first, detail as short painted strokes, nothing smaller than 3–4 px at output.",
+      "finish": "Hand-painted lighting only, roughness 0.7–0.9, metalness 0, no reflections. Texture 1024–2048 px with strokes 4–16 px. Aerial perspective: saturation –30–50% and hue +10–20% toward sky blue with distance. Shadow planes cool, highlight planes warm.",
+      "palette": [
+        "#1F1B3A",
+        "#F2965A",
+        "#4FC1C9",
+        "#F7C9A0",
+        "#E8E0D0"
+      ],
+      "type": "Condensed gothic or a brush-lettered display; captions small and plain, in a solid box.",
+      "layout": "Wide establishing frame: horizon low, sky 50–60% of the height, a single strong light source; character or vehicle small against the scene.",
+      "motion": "Limited animation: on twos (12 fps), smears and whip pans; slow horizontal background scrolls and push-in zooms 3–6 s; optical compositing wobble of 1–2 px.",
+      "ui": "Painted sky panels for chrome; text in flat pale boxes with a 1 px dark edge. States by a warm or cool repaint of the panel; no neon glow."
+    },
+    "mood": [
+      "nostalgic",
+      "cinematic",
+      "warm"
+    ],
+    "make": [
+      "three.js: hand-painted background planes with MeshBasicMaterial, parallax at 1:0.5:0.2 for fore/mid/back, cel characters via MeshToonMaterial; add a 1–2 px gate-weave wobble in a post pass.",
+      "Blender EEVEE: emission or unlit painted textures on planes, 2D-style parallax via camera offset, fog by distance as a pale blue tint in the compositor."
+    ],
+    "pairs": [
+      "anime-cel",
+      "painterly-concept-art",
+      "gouache"
+    ]
+  },
+  {
+    "id": "pixel-3d-hd2d",
+    "name": "HD-2D (pixel sprites in 3D)",
+    "label_vi": "HD-2D · pixel trong 3D",
+    "aliases": [
+      "hd-2d",
+      "octopath traveler style",
+      "pixel 3d",
+      "2d sprites 3d world",
+      "sprite in diorama",
+      "16-bit 3d"
+    ],
+    "family": "render",
+    "media": [
+      "3d",
+      "game",
+      "graphic",
+      "motion"
+    ],
+    "origin": "Octopath Traveler (2018, Square Enix) named it HD-2D: 16-bit-style sprites in 3D dioramas with depth of field, bloom and spot lights.",
+    "idea": "Pixel sprites from a 16-bit game placed inside a real 3D set: the sprites stay hard and tiny, the world around them gets light, blur and depth.",
+    "signatures": [
+      "Sprites 32–48 px tall in a 16–32 colour palette, hard pixels, scaled by whole numbers",
+      "Environment modelled in 3D but textured with pixel art, nearest filtered",
+      "Strong tilt-shift blur: the hero plane sharp, near and far soft",
+      "Bloom and spot lights on the 3D world; sprites unlit and unaffected",
+      "Sprites billboard to the camera; shadows as soft blobs under feet"
+    ],
+    "avoid": [
+      "Bilinear filtering on sprites or sub-pixel scaling; the pixel grid is the style",
+      "Smooth high-res textures in the environment; they must be pixel art too",
+      "Unlimited bloom and HDR glow; the 16-bit palette should still read",
+      "Sprites lit by the scene lights; they are flat and keep their own palette"
+    ],
+    "axes": {
+      "shape": "Sprite 32–48 px tall for a character, props 8–24 px; environment in true 3D with 1 tile = 1 unit. Keep the proportions of the 16-bit era: big head, simple limbs.",
+      "finish": "NearestFilter everywhere, no mipmaps, no AA. Environment roughness 0.8–1.0, metalness 0, pixel textures 64–128 px. Depth of field f/2.8 with focus on the hero plane; bloom threshold 0.7, strength 0.3–0.5.",
+      "palette": [
+        "#1F1B3A",
+        "#2E86DE",
+        "#F7C9A0",
+        "#F2C14E",
+        "#8C2F39"
+      ],
+      "type": "Pixel font at native scale for names and menus, or a crisp system font for long text; all hard-edged.",
+      "layout": "Side-on 2D framing inside a 3D set: path in the lower third, buildings rising behind, foreground props blurred; one light source with a visible pool.",
+      "motion": "Sprite loops of 4–8 frames stepped at 8–12 fps, no interpolation; camera slow 3D orbit or dolly at 0.5–1.5 m/s with ease-in-out; 200–400 ms dissolves between scenes.",
+      "ui": "Menus as 16-bit framed panels with hard pixel corners; text on a flat dark panel; selection by a pixel cursor and a 1 px outline, not glow."
+    },
+    "mood": [
+      "nostalgic",
+      "theatrical",
+      "crisp"
+    ],
+    "make": [
+      "three.js: Sprite or plane with a NearestFilter texture scaled by whole pixels, MeshLambertMaterial pixel textures for the set, BokehPass for tilt-shift, UnrealBloomPass (threshold 0.8, strength 0.4); antialias false.",
+      "Blender EEVEE: pixel textures with interpolation off, planes billboarded to the camera, a wide-aperture DOF focused on the sprite plane, bloom in the compositor."
+    ],
+    "pairs": [
+      "pixel",
+      "pixel-sprite-animation",
+      "miniature-diorama"
+    ]
+  },
+  {
+    "id": "ink-outline-3d",
+    "name": "Ink outline 3D",
+    "label_vi": "Mực tàu · viền mực 3D",
+    "aliases": [
+      "ink line 3d",
+      "sumi-e render",
+      "okami style",
+      "mực tàu",
+      "brush outline 3d",
+      "ink wash 3d"
+    ],
+    "family": "render",
+    "media": [
+      "3d",
+      "game",
+      "graphic",
+      "motion"
+    ],
+    "origin": "Japanese sumi-e ink painting and the woodblock-print line reworked into 3D by Okami (2006, Clover Studio): brush-drawn outlines over flat washes.",
+    "idea": "Draw the world in brush line, then tint: outlines of varying width, flat washes inside, paper showing as white, ink used as an event as well as an edge.",
+    "signatures": [
+      "Brush outlines that swell at pressure points and taper at the ends; never a constant line",
+      "Flat washes inside the lines, 2–3 tones per form, with paper white left as part of the shape",
+      "Warm paper ground with fibre texture, never pure white",
+      "Ink splashes and strokes as effects: the line can be animated to draw itself",
+      "A single vermilion seal or accent as the only saturated colour"
+    ],
+    "avoid": [
+      "Black Sobel outline on a 3D model plus a red seal stamp: a constant line is not a brush",
+      "Ink splatter on every surface; splashes mark events, edges are clean",
+      "Photographic textures under the lines; the fill must be a wash",
+      "Pure black and pure white; ink is warm and paper is cream"
+    ],
+    "axes": {
+      "shape": "Forms as a painter would draw them: a few long curves, economy of line, silhouette first. Details as single strokes, not modelled geometry.",
+      "finish": "Line 2–6 px with width driven by curvature and view angle (1.5–3% of object size); ink #1C1A18, paper #F2E8D5, washes at 20–35% opacity, 2–3 tones. Roughness 1, metalness 0, unlit.",
+      "palette": [
+        "#F2E8D5",
+        "#1C1A18",
+        "#B23A2E",
+        "#4E7C8A",
+        "#E8A0B4"
+      ],
+      "type": "Brush or calligraphic face for titles; plain serif for body on paper; a seal-red square as the mark.",
+      "layout": "Scroll composition: strong diagonal, paper empty for 40–50% of the frame, the subject in the lower or upper third; vertical text is allowed.",
+      "motion": "Lines draw on 300–600 ms with a decelerating tail; washes flood after the line, 120–180 ms later; camera drifts slowly, limited step-time animation for characters (on twos).",
+      "ui": "Buttons as brush-stroke frames; text on flat paper; states by ink density and a vermilion seal for selected. No shadows, no gradients."
+    },
+    "mood": [
+      "poetic",
+      "restrained",
+      "flowing"
+    ],
+    "make": [
+      "three.js: depth/normal edge pass driving a stroke texture along the line (UV offset by view angle for width), unlit flat fills, paper texture as the ground; reveal with an animated threshold on a noise field.",
+      "Blender: Freestyle with a brush-like stroke shader (width by curvature and depth) or an inverted hull with noise displacement; EEVEE emission washes on paper."
+    ],
+    "pairs": [
+      "ink",
+      "ukiyo-e",
+      "hand-painted-stylized"
+    ]
+  }
+]

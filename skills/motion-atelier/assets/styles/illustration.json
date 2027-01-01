@@ -1,0 +1,1705 @@
+[
+  {
+    "id": "flat-vector",
+    "name": "Flat vector illustration",
+    "label_vi": "Vector phẳng · minh họa phẳng",
+    "aliases": [
+      "flat illustration",
+      "vector art",
+      "flat design",
+      "minh họa vector",
+      "đồ hoạ phẳng",
+      "vector minimal"
+    ],
+    "family": "illustration",
+    "media": [
+      "graphic",
+      "ui",
+      "motion",
+      "game",
+      "3d"
+    ],
+    "origin": "Vector tools (Illustrator, later Sketch and Figma) and the flat-design turn in tech around 2010–2014; startup and product illustration of the 2010s.",
+    "idea": "Every object is a closed Bézier shape with one flat fill: depth comes from a second tone of the same hue, never from texture, gradients or outlines.",
+    "signatures": [
+      "Closed shapes with flat fills and no outline, or one uniform outline weight everywhere",
+      "Two or three tones of one hue per object; no texture, no photo, no gradient",
+      "One corner radius repeated; shapes overlap and fuse, lines never cross",
+      "People as mannequins: dot eyes, mitten hands, hair as one blob, no facial modelling",
+      "A shared palette of 3–5 colours used by every asset in the set"
+    ],
+    "avoid": [
+      "Gradient fills, glossy highlights and soft drop shadows: one hard-edged second tone is the whole shading system",
+      "Long shadows and tilt-shift diagonals unless chosen deliberately; they are a 2014 trope",
+      "Scenes built from dozens of unrelated colours; one palette rules the set",
+      "Default 10% tints for depth: use two solid tones with a clear value step"
+    ],
+    "axes": {
+      "shape": "Build from circles, rounded rectangles and smooth single-curve Béziers. Keep one corner radius (e.g. 8 px on a 64 px module). People: head circle, torso one rounded shape, mitten hands with a thumb, legs as tapered strokes. Overlap shapes by at least 10% of the smaller one so silhouettes fuse; tangent joints, never crossing lines.",
+      "finish": "Flat fills with hard edges. Depth by exactly one lighter or darker tone of the same hue (lightness ±12–18%) as a hard-edged shape on the shadow side. No grain, no gradient, no inner glow; an optional 2 px darker rim on one edge is the maximum.",
+      "palette": [
+        "#F5F1EA",
+        "#2B2D42",
+        "#4F6DFF",
+        "#FF7A59",
+        "#FFC857"
+      ],
+      "type": "One geometric sans in two weights (regular, semibold); sentence case; left-aligned in a clear block; numerals proportional; never outlined, warped or set along a shape's edge.",
+      "layout": "Margins of at least 15% of the canvas; one focal object at 60% of the frame; text on a flat area away from the figure; an 8 px grid; the same ground colour for every asset in the set.",
+      "motion": "Morphs between shapes of equal point count, ease-in-out cubic, 240–400 ms; reveals by clip or scale from 0.9; secondary objects staggered 60–80 ms; no bounce, no physics, no 3D rotation; loop at about 60 bpm.",
+      "ui": "Controls as rectangles sharing the illustration's corner radius; states by value step (hover one tone darker, active two), not by shadow; illustration only in empty areas, never under text; icons follow the same fill rule."
+    },
+    "mood": [
+      "clean",
+      "friendly",
+      "orderly"
+    ],
+    "make": [
+      "SVG: each object = base path + darker 'side' path inside a clipPath of the base; palette as CSS custom properties so one set retints; no filters.",
+      "Motion: animate path `d` between equal-point paths, `transition: transform 300ms cubic-bezier(.4,0,.2,1)`; reveal with `clip-path: inset()`; stagger 60 ms via `animation-delay`.",
+      "3D version (three.js): MeshToonMaterial with a 2-step gradientMap (DataTexture 2x1), no envMap, flat colours; optional white outline by an inverted-hull BackSide pass."
+    ],
+    "pairs": [
+      "corporate-memphis",
+      "flat-design",
+      "isometric-vector"
+    ]
+  },
+  {
+    "id": "corporate-memphis",
+    "name": "Corporate Memphis (Alegria)",
+    "label_vi": "Corporate Memphis · minh họa big tech",
+    "aliases": [
+      "alegria",
+      "big tech illustration",
+      "corporate flat",
+      "tech illustration",
+      "minh họa doanh nghiệp",
+      "flat people"
+    ],
+    "family": "illustration",
+    "media": [
+      "graphic",
+      "ui",
+      "motion"
+    ],
+    "origin": "The Alegria system drawn by Buck for Facebook in 2017, named after the 1980s Memphis group; copied across big-tech marketing and product illustration from about 2018.",
+    "idea": "Rubber-limbed, faceless figures signal ease and inclusion for a brand: it is a system of exaggerated proportions and flat shapes, not a picture of any person.",
+    "signatures": [
+      "Tiny head, long bendy arms and legs, oversized hands and feet; bodies as flat shapes in motion",
+      "Skin in flat unnatural colours (purple, blue, beige) so no ethnicity is implied",
+      "Faces blank or reduced to a dot and a curve; hair as one blob; clothes without folds",
+      "Secondary props as flat icons: huge laptops, clouds, speech bubbles, rings, squiggles and half-circles",
+      "Recognisable at once as '2019 tech illustration'; the look itself now reads as a corporate default"
+    ],
+    "avoid": [
+      "It is widely seen as a cliché of 2018–2022 tech marketing: use it knowingly (parody, legacy brand), never as the default 'friendly' look",
+      "Real facial features, natural skin tones or anatomy; the blankness is the system",
+      "Gradients, shadows and 3D blobs to make it 'richer'; it is flat with one flat tone per shape",
+      "Mixing a second style (outlines, realism) into one scene; a system only works whole"
+    ],
+    "axes": {
+      "shape": "Figures from 5–7 flat shapes: head about 1/7 of body height, torso trapezoid, limbs as tapered curves bending beyond anatomy (elbows at 120° when relaxed), hands twice natural size, feet as wedges. Props at 1.5–2x scale so they read as icons. Every figure mid-gesture: leaning, reaching, legs apart.",
+      "finish": "Flat fills, one tone per shape, no outlines, no ground shadow. Depth only by one lighter tone on one side of the torso or a leg. Clothing, hair and props take the brand palette; one prop may carry a stripe or dot pattern; no texture, no gloss.",
+      "palette": [
+        "#F3F6FF",
+        "#4A5CF0",
+        "#FF8A65",
+        "#FDBA12",
+        "#3DDC97"
+      ],
+      "type": "Rounded geometric sans, one medium weight, sentence case; short button labels; no serifs; body text in a plain dark ink on a pale ground, never on the illustration.",
+      "layout": "One hero figure at 50–70% of the frame, cropped at waist or legs, placed at 3/4; props scattered on a loose 3-point rhythm; large empty brand-colour ground; text in its own column, never over the figure.",
+      "motion": "Elastic limbs: cubic-bezier(.68,-0.55,.265,1.55), 450–700 ms; idle bob of ±2% scale on a 3 s loop; props drift 8–12 px on a slow sine; entrances slide-and-fade 250 ms; tempo relaxed.",
+      "ui": "Keep the interface itself plain: dark ink on pale ground, buttons with radius = half their height; illustration only in empty states, onboarding and marketing blocks; status colours separate from the illustration palette."
+    },
+    "mood": [
+      "friendly",
+      "corporate",
+      "upbeat"
+    ],
+    "make": [
+      "Limbs as SVG paths with `stroke-width: 24; stroke-linecap: round; fill: none` so they bend like rubber; animate a quadratic curve's control point for the gesture; shared CSS palette variables.",
+      "Idle: CSS `@keyframes` on `translateY(0 → -6px)` 3 s ease-in-out; limb gestures with WAAPI `transform: rotate()` and `easing: 'cubic-bezier(.68,-0.55,.265,1.55)'` 500 ms.",
+      "3D version (three.js): capsules and spheres with MeshBasicMaterial vertex colours, no lights, no envMap; rotate the rig with a spring for the gesture."
+    ],
+    "pairs": [
+      "flat-vector",
+      "memphis",
+      "flat-design"
+    ]
+  },
+  {
+    "id": "ligne-claire",
+    "name": "Ligne claire (clear line)",
+    "label_vi": "Ligne claire · đường kẻ rõ",
+    "aliases": [
+      "clear line",
+      "tintin style",
+      "hergé",
+      "franco-belgian comics",
+      "atome style",
+      "đường nét rõ"
+    ],
+    "family": "illustration",
+    "media": [
+      "graphic",
+      "motion",
+      "game",
+      "3d",
+      "ui"
+    ],
+    "origin": "Hergé's Tintin, from 1929 in Le Petit Vingtième; codified in the 1940s–50s and revived in 1980s France as the 'atome style' (Chaland, Benoît).",
+    "idea": "One uniform line draws everything with equal importance: no hatching, no cast shadows, flat colour and suppressed detail, so the eye can travel anywhere in the panel.",
+    "signatures": [
+      "Line of constant weight everywhere (0.5–0.75 mm at print size), same for foreground and distance",
+      "Flat colours in a middle key; no gradients, no hatching; black only for hair, tyres and dark clothes",
+      "Details suppressed ('downplaced'): a machine or a street drawn with the fewest marks that make it readable",
+      "Solid blacks in small local spots; most of the panel coloured, the paper white for skies and walls",
+      "Colours of similar value and low saturation so no hue jumps out of the panel"
+    ],
+    "avoid": [
+      "Hatching, rim light or soft gradients; they break the evenness of the clear line",
+      "Line weight varying with distance or pressure (that is a comic or ink look)",
+      "Over-detailed machinery and crowds; Hergé researched everything and drew only what is needed",
+      "Mixing periods: cars, radios and clothing stay 1940s–50s unless the whole story is updated"
+    ],
+    "axes": {
+      "shape": "Geometric, slightly stiff figures: oval head, dot eyes, small nose, simple 4-finger hands; vehicles and buildings as true volumes in 2-point perspective with far vanishing points; everything obeying perspective like a stage set; wide 'cinema' panels with at least three depth planes.",
+      "finish": "Uniform outline (#1C1C1C) around every shape including inner edges; fills flat, mid-value, muted (cream walls, olive uniforms, navy, one red or yellow accent); paper white stays white; no texture, no grain, no shading except a rare flat shadow shape.",
+      "palette": [
+        "#F7F3E8",
+        "#1C1C1C",
+        "#1F5FA8",
+        "#C8362B",
+        "#E9B949"
+      ],
+      "type": "Rounded humanist sans or neat comic lettering in mixed case; captions in pale ribbon boxes; signs and vehicle lettering in 1940s–50s styles; numerals in a plain sans or slab.",
+      "layout": "Wide panels staged left to right; horizon high; the focal figure at a third; speech above heads in a clean area; flat skies with a single cloud shape; solid colour fields rather than gradients.",
+      "motion": "Even and limited: held poses, 2–3 drawings per gesture at 12 fps on twos; vehicles move linearly; arrivals ease out with an 80 ms settle; no smear frames or squash; walks at 24 frames per cycle; tempo brisk and matter-of-fact.",
+      "ui": "Panels as rectangles with a 2 px uniform outline and flat fills; buttons as outlined flat shapes (one line, one fill), hover darkens the fill one step; icons drawn with the same uniform line; black sans on cream; no soft shadows."
+    },
+    "mood": [
+      "orderly",
+      "nostalgic",
+      "reportorial"
+    ],
+    "make": [
+      "SVG: every shape `stroke: #1c1c1c; stroke-width: 2.5` (at 1000 px width), `stroke-linejoin: round`, flat fills, no filters; downplace by deleting detail until the object still reads at 25% zoom.",
+      "3D (three.js/Blender): toon material with 2 tones and no specular; outline by inverted hull at constant screen width (Blender Freestyle, 1.5 px); ambient flat light; fog off.",
+      "Motion: animate at 12 fps (`animation-timing-function: steps(12)`) with pose-to-pose keyframes; no blur; smoke and dust as scalloped flat shapes."
+    ],
+    "pairs": [
+      "cel-shading",
+      "mid-century-illustration",
+      "flat-vector"
+    ]
+  },
+  {
+    "id": "comic-book",
+    "name": "American comic book",
+    "label_vi": "Comic book Mỹ · truyện tranh siêu anh hùng",
+    "aliases": [
+      "marvel style",
+      "superhero comic",
+      "ben-day",
+      "truyện tranh mỹ",
+      "comic",
+      "four colour"
+    ],
+    "family": "illustration",
+    "media": [
+      "graphic",
+      "motion",
+      "game",
+      "3d",
+      "type"
+    ],
+    "origin": "US comic books on newsprint from the late 1930s, printed in four process colours; the dynamic Marvel house style of the 1960s (Kirby, Ditko, Lee) fixed the look.",
+    "idea": "Ink draws the figure and flat colour only fills it: bold contour, hatched shadows and overprinted dots turn each panel into a poster with a cry of action.",
+    "signatures": [
+      "Heavy ink contours of varied weight, solid black spotting and crosshatch shadows on one side",
+      "Flat colour fills with visible Ben-Day dots, printed a hair off-register against the ink line",
+      "Exaggerated anatomy: big chests and small waists, extreme foreshortening, action on a diagonal",
+      "Hand-lettered sound effects and shouts inside the panel; Kirby-style 'krackles' and dot textures on energy",
+      "Hard black panel rules, broken by a figure or a burst at the key moment"
+    ],
+    "avoid": [
+      "Airbrush gradients and painterly rendering: comic-book colour is flat dots on newsprint",
+      "Perfect registration; the colour should sit 1–2 px off the ink line on yellowed paper",
+      "A 'comic filter' that only dots the shadows and adds grey gradients and a typed font",
+      "The same face on every hero; every silhouette must be recognisable in solid black"
+    ],
+    "axes": {
+      "shape": "Figures 7.5–8 heads tall, shoulders 2.5 head-widths, gestures with foreshortened limbs (a foot toward the camera at 2x scale); composition on a strong diagonal; a reaction head inset in a corner; objects as solid volumes with sharp folds.",
+      "finish": "India-ink contours 0.3–1.2 mm, tapered; crosshatching and solid black shadows on one side only; colour flat, mid-value, on newsprint (#E8DCC0) with 20–30% dot coverage per tone; warm-black ink; one white highlight per glossy surface.",
+      "palette": [
+        "#E8DCC0",
+        "#1B1410",
+        "#D7262D",
+        "#1F5FA8",
+        "#F2C230"
+      ],
+      "type": "Hand lettering: uppercase condensed comic caps in white on balloons with a black outline; sound effects as heavy display letters warped to the action; captions in a box.",
+      "layout": "Grid of 3–6 panels per page, 6 mm gutters; one splash panel per page; figures overlap borders at the key moment; balloons at the top-left leading the eye in a Z; the biggest black shape leads.",
+      "motion": "Snap and smear: 2–3 drawings per action at 12 fps on twos, overshoot then settle (elastic, 350 ms); impact poses held 150 ms with a white flash; speed lines follow the moving limb; tempo punchy.",
+      "ui": "Panels with a 3 px black rule; buttons as black-outlined shapes with flat fill and a hard 4 px offset shadow; text uppercase in balloons or boxes; hover fills a burst shape, active shifts 4 px into the shadow."
+    },
+    "mood": [
+      "heroic",
+      "punchy",
+      "nostalgic"
+    ],
+    "make": [
+      "Halftone colour layer: `background: radial-gradient(circle, #d7262d 30%, transparent 32%) 0 0/4px 4px` on the fill shapes, `mix-blend-mode: multiply` over the newsprint colour; offset the layer 1.5 px from the ink.",
+      "Paper: `feTurbulence type='fractalNoise' baseFrequency='0.9'` → `feColorMatrix` to a faint cream noise, then multiply at 8%; ink contours as SVG strokes with `stroke-linecap: round` and varied widths.",
+      "Impact: CSS `@keyframes` with `steps(1)` holds and `transform: scale(1.15)` overshoot; smears by `feGaussianBlur` + `feDisplacementMap` on a duplicate layer."
+    ],
+    "pairs": [
+      "halftone-print",
+      "pop-art",
+      "comic-shader"
+    ]
+  },
+  {
+    "id": "manga",
+    "name": "Manga (Japanese comics)",
+    "label_vi": "Manga · truyện tranh Nhật Bản",
+    "aliases": [
+      "jp comic",
+      "screentone",
+      "shonen",
+      "shojo",
+      "truyện tranh nhật",
+      "manga style"
+    ],
+    "family": "illustration",
+    "media": [
+      "graphic",
+      "motion",
+      "game",
+      "3d",
+      "ui",
+      "type"
+    ],
+    "origin": "Osamu Tezuka's 'story manga' of the late 1940s–50s (Astro Boy): Disney-influenced cartooning, cinematic paneling, black-and-white with screentone on cheap paper.",
+    "idea": "Everything is built from black ink and one grey: screentone dots, speed lines and white paper carry time, motion and emotion inside panels that read right to left.",
+    "signatures": [
+      "Monochrome: black ink, white paper and grey from screentone; colour only on covers or a spot-colour first page",
+      "Screentone as a flat grey texture of dots or lines; one tone per material or shadow, hard edges",
+      "Speed lines, focus lines and sweat or tear symbols concentrated on one point",
+      "Large expressive eyes with several highlights, small nose and mouth, hair in sharp clumps",
+      "Right-to-left reading; panels from thin strips to full-bleed spreads, page as a unit"
+    ],
+    "avoid": [
+      "Smooth grey gradients: tone is a texture of dots or lines, never a soft blend",
+      "Full detail everywhere: only the focal face and hands are finished, the rest is simplified",
+      "Colour interiors: manga is black and white; a full-colour 'manga' is anime or cover art",
+      "Tone everywhere; it should mark one material or one shadow, not every area"
+    ],
+    "axes": {
+      "shape": "Eyes with an iris about 60% of eye height and 2–3 white highlights; tiny nose, small mouth; hair in pointed clumps; bodies 6–8 heads tall; hands drawn with all fingers and careful joints; mecha and architecture in crisp perspective with technical detail.",
+      "finish": "Black India ink, white paper, screentone greys at 10–60% dot density; one tone per material, one tone for shadows with a hard edge; no airbrush; highlights as white cut-outs; speed lines drawn with a ruler, tapering; a faint paper grain.",
+      "palette": [
+        "#F6F4EE",
+        "#14110F",
+        "#9A9996",
+        "#5B5855",
+        "#C8362B"
+      ],
+      "type": "Hand-lettered or a rounded comic sans in Japanese; sound effects drawn as objects in the scene; captions in thin-ruled boxes; vertical text right-to-left when authentic; furigana beside kanji.",
+      "layout": "Right-to-left reading; 4–8 panels per page of varying width; a big panel for the key moment, thin strips for beats; white gutters; speech outside the faces; chapter title on a large face or a full-bleed spread.",
+      "motion": "Limited animation: held drawings with speed lines, 2–3 drawings per action, smears and inverted-ink impact frames; 4–8 frames at 24 fps for a surprise, long still holds for thought; tempo staccato.",
+      "ui": "Panels as thin-ruled rectangles; screentone only for inactive areas, pure white for reading; buttons as black-outlined rounded rectangles, white fill, 2 px hard offset; active state inverts to black fill; furigana-size text at least 12 px."
+    },
+    "mood": [
+      "dramatic",
+      "graphic",
+      "youthful"
+    ],
+    "make": [
+      "Screentone in CSS: `background: radial-gradient(circle at 1px 1px, #14110f .6px, transparent .7px) 0 0/3px 3px`, cell size set by tone density; or an SVG `pattern` of 4 px circles; layer with `mix-blend-mode: multiply` over the ink art.",
+      "Speed lines on canvas: N tapered triangles radiating from a focal point (random length 30–60% of radius, alpha 0.3–1), redrawn per frame; never a static image. Paper: cream #f6f4ee with `feTurbulence` at 3%.",
+      "Ink line: SVG `stroke-linecap: round`, 1.5–2 px, tapered by a second thinner stroke offset 0.5 px; highlights as white shapes clipped by the hair path."
+    ],
+    "pairs": [
+      "anime-cel",
+      "anime-limited",
+      "pen-ink"
+    ]
+  },
+  {
+    "id": "anime-cel",
+    "name": "Anime cel",
+    "label_vi": "Anime cel · hoạt hình Nhật kiểu cel",
+    "aliases": [
+      "anime",
+      "90s anime",
+      "cel animation",
+      "retro anime",
+      "hoạt hình nhật",
+      "genga"
+    ],
+    "family": "illustration",
+    "media": [
+      "graphic",
+      "motion",
+      "3d",
+      "game",
+      "ui",
+      "video"
+    ],
+    "origin": "Japanese TV and feature animation painted on celluloid sheets (cels) from the 1960s to the 1990s: flat cel colour, hard shadow shapes, painted background art.",
+    "idea": "Characters as flat painted cels with two tone steps and a line, set against soft painterly backgrounds: the colour is bright, the light is hard-edged and the air lives in the painted art.",
+    "signatures": [
+      "Character colours in 2–3 flat steps (base, shadow, highlight) with hard edges; line in dark brown or a darker tint of the fill, not pure black",
+      "Shadow shapes drawn as design objects, parallel to one light direction, consistent across the shot",
+      "Backgrounds in gouache-like poster colour with soft gradation, fine detail and lower contrast than the characters",
+      "Highlights as white cut-outs with sharp edges; hair with one band highlight",
+      "Traces of the era: slight paint unevenness, dust, film grain and a warm or cool grade per scene"
+    ],
+    "avoid": [
+      "Gradients, glossy 3D shading or soft shadows on characters; cel colour is flat with hard edges",
+      "Backgrounds as flat as the characters; painted air, distance and light belong to the background",
+      "Pure black outlines; anime ink is dark sepia or a darker tone of the fill colour",
+      "Saturating everything; skin is pale, whites are off-white, only one accent is vivid"
+    ],
+    "axes": {
+      "shape": "Characters 6–7 heads tall with large eyes, small nose and mouth; hair in clumps with 2–3 pointed spikes each; hands simplified with all fingers; objects reduced to clean shapes with one or two drawn lines; shadows as simple polygons (under the neck, hair, skirt) from one 45° light.",
+      "finish": "Flat fills, 2 tone steps per colour (shadow at 80% lightness of the base, same hue), hard edges; ink line 1–2 px in dark sepia (#3B2A22); white highlights with hard edges; faint paint unevenness; film grain and slight bloom only on light sources.",
+      "palette": [
+        "#F2E9D8",
+        "#3B2A22",
+        "#7FB2D9",
+        "#E36C4F",
+        "#6FA36B"
+      ],
+      "type": "Rounded Japanese gothic sans or hand lettering; titles in a soft script or painted letters with a thin dark outline; subtitles plain; numerals in the same rounded face.",
+      "layout": "Cinematic 16:9 framing by thirds; characters off-centre with 10% headroom; big skies and long horizons; a soft foreground object for depth; titles lower-left over a calm area.",
+      "motion": "Limited animation at 24 fps, mostly on twos and threes (8–12 drawings per second); held poses with 2–3 drawings per gesture; smears and pop-up impact frames; camera pans and zooms on the painted background (multiplane); quiet tempo with bursts.",
+      "ui": "Panels and buttons as flat cel shapes with a sepia line and 2 tone steps; one accent colour per screen; dark sepia text on off-white; a soft painted backdrop only in empty areas; states by tone step, never by glow."
+    },
+    "mood": [
+      "nostalgic",
+      "bright",
+      "cinematic"
+    ],
+    "make": [
+      "three.js: MeshToonMaterial with a 3-step gradientMap (DataTexture 3x1: shadow, base, light) and an inverted-hull BackSide outline; no envMap; ACES tone mapping off.",
+      "Background: flat gradient plus `feTurbulence`-distorted cloud shapes; composite characters over it; add film grain at 6% and a slight warm `feColorMatrix` grade.",
+      "2D motion at 12 fps with `animation-timing-function: steps(12)`; hard shadow shapes as separate paths that follow the limb; hair highlight = a white band inside a clipPath of the hair."
+    ],
+    "pairs": [
+      "cel-shading",
+      "anime-limited",
+      "retro-anime-painted"
+    ]
+  },
+  {
+    "id": "editorial-illustration",
+    "name": "Editorial illustration",
+    "label_vi": "Minh họa biên tập · báo và tạp chí",
+    "aliases": [
+      "conceptual illustration",
+      "magazine illustration",
+      "op-ed art",
+      "minh họa báo chí",
+      "illustration concept"
+    ],
+    "family": "illustration",
+    "media": [
+      "graphic",
+      "ui",
+      "motion",
+      "type",
+      "photo"
+    ],
+    "origin": "American newspaper and magazine illustration, from The New Yorker covers of the 1920s to the metaphor-led New York Times op-ed pages of the 1970s–2000s.",
+    "idea": "One idea, one picture: a visual metaphor that pays off in a second and makes the reader think, drawn to size, on deadline, in a medium chosen to carry the argument.",
+    "signatures": [
+      "A single visual metaphor (a scale shift, a substitution, one altered detail) that summarises the article's idea",
+      "Lots of empty space around one focal object",
+      "The medium chosen for the topic: scratchy ink for politics, soft collage for memory, cut paper for consumer stories",
+      "No literal depiction of the article's events; the picture argues rather than illustrates",
+      "Figure-ground play and everyday objects made strange"
+    ],
+    "avoid": [
+      "A literal scene of the article ('a person at a laptop'); editorial art shows the idea, not the subject",
+      "Stock tropes: handshakes, light bulbs, gears, a skyline with an arrow",
+      "Decorative blobs and gradients from the flat-vector kit; the medium is part of the argument",
+      "Three metaphors in one image; keep one"
+    ],
+    "axes": {
+      "shape": "Reduce the concept to one object and one transformation (scale ×10, swapped material, one missing part). Silhouettes readable at a 60 mm column width. Figures as archetypes without individual faces unless a public figure is caricatured. The focal object takes at most 50% of the frame.",
+      "finish": "Let the medium show: visible brush, pencil grain, cut-paper edge or halftone. One texture across the whole image; no photorealism unless photo-collage is the concept; contrast high enough to read in print.",
+      "palette": [
+        "#F7F4EF",
+        "#1C1B19",
+        "#C24A2E",
+        "#2D5B8A",
+        "#E0B84C"
+      ],
+      "type": "Captions and credits in a small humanist sans; headlines belong to the publication, not to the art; lettering inside the image only when it is part of the concept; lining numerals.",
+      "layout": "Concept centred with a 20–30% empty margin; portrait or square for a column, landscape for a spread; a quiet corner left for the headline; one focal point, no secondary action.",
+      "motion": "The reveal of the metaphor: one build-up of 800–1500 ms with ease-in-out, a 120 ms hold and a tiny settle; nothing else moves; the payoff (the swap, the scale change) lands on one beat.",
+      "ui": "Use as a hero or article thumbnail, not inside controls; keep it at least 200 px wide so the metaphor reads; text off the image; alt text states the metaphor; a 1.2:1 crop with the focal object centred."
+    },
+    "mood": [
+      "witty",
+      "thoughtful",
+      "timely"
+    ],
+    "make": [
+      "Cut-paper look: SVG paths with a 1 px lighter edge (`stroke: #fff`) over a duplicate offset (x+2, y+3) in a darker tone; `feTurbulence baseFrequency='0.02'` → `feDisplacementMap scale 4` for a hand-cut wobble.",
+      "Pencil grain: `feTurbulence type='fractalNoise'` → `feComposite operator='in'` with the shape, `mix-blend-mode: multiply` on cream; motion: WAAPI, 1200 ms `cubic-bezier(.4,0,.2,1)`, one key change."
+    ],
+    "pairs": [
+      "editorial",
+      "dada-collage",
+      "pencil-sketch"
+    ]
+  },
+  {
+    "id": "pen-ink",
+    "name": "Pen and ink",
+    "label_vi": "Bút mực · vẽ pen và mực",
+    "aliases": [
+      "ink drawing",
+      "dip pen",
+      "india ink",
+      "line and wash",
+      "vẽ mực",
+      "bút sắt"
+    ],
+    "family": "illustration",
+    "media": [
+      "graphic",
+      "motion",
+      "3d",
+      "game",
+      "type"
+    ],
+    "origin": "Steel-nib pen drawing with India ink, the standard reproduction line of 19th-century books and magazines, carried on by illustrators into the mid-1900s.",
+    "idea": "A steel nib gives a line that swells and thins with pressure and runs dry; tone is built only from lines and dots, so the drawing is all marks and no smears.",
+    "signatures": [
+      "Lines of varying weight with swelling curves and hairline thinness; strokes stop and start visibly",
+      "Tone built only from hatching, crosshatching or stipple; no smudging, no grey wash",
+      "Pure black ink on white paper; paper white is the only light",
+      "Contour lines follow the form (cross-contour) and thicken on the shadow side",
+      "Dry breaks at stroke ends where the nib skips over the paper tooth"
+    ],
+    "avoid": [
+      "Airbrush or charcoal smudge: pen and ink never blends; every tone is a line or a dot",
+      "A single-weight vector stroke: line weight varies within one stroke",
+      "Overworking; a line is permanent, so the drawing needs no more marks than necessary",
+      "Random hatching directions; hatch angle follows the form, usually 45° to the main contour"
+    ],
+    "axes": {
+      "shape": "Forms defined by contour lines that swell on convex curves and thin on flats; interior detail by cross-contour lines 4–8 mm apart at print size; curved hatching on rounded volumes, straight on flat ones; edges never outlined twice; anatomy drawn carefully, figures 7 heads tall.",
+      "finish": "India ink (#14120F) on white or cream paper; nib lines 0.2–1.0 mm; hatching 3–6 lines per mm for dark tones, crosshatch at 90° for the darkest; stipple dots 0.3 mm for soft mid tones; paper white for all highlights; no wash, no eraser marks.",
+      "palette": [
+        "#FBF9F3",
+        "#14120F",
+        "#7A7670",
+        "#2C4C7A",
+        "#B23A2A"
+      ],
+      "type": "Hand-lettered capitals or a high-contrast serif in the lettering tradition of engraved books; small caps for labels; leader lines to parts; oldstyle numerals.",
+      "layout": "A full-page book plate with a caption below in a smaller size; the drawing inside an inset rectangle with a 0.5 pt rule; margin vignettes for details; dense tone on one side, white on the other; the focal point where the hatching is darkest.",
+      "motion": "Draw-on: paths reveal by `stroke-dashoffset` at 300–800 ms per stroke, quick ease-out; hatching groups appear in 40 ms stagger; camera fixed; no zooms, no fades; ink-flow wipes; tempo steady like a hand drawing.",
+      "ui": "Icons in 1.5 px ink line with hatching in one corner for depth; buttons as outlined ink rectangles with white fill and a 2 px hatched shadow; hover thickens the line to 2.5 px; black serif text on white; no rounded corners except where a nib makes them."
+    },
+    "mood": [
+      "crisp",
+      "literary",
+      "timeless"
+    ],
+    "make": [
+      "Tapered nib line: SVG stroke with a rough edge via `feTurbulence baseFrequency='0.04'` + `feDisplacementMap scale 1.5`; or draw on canvas with width a function of speed so lines swell on curves.",
+      "Hatching: SVG `pattern` of lines at 45°; darkness by layering 2–3 patterns (45°, 135°, 90°) with `mix-blend-mode: multiply`; stipple by random `<circle>` elements inside a clipPath.",
+      "Draw-on: `stroke-dasharray` = pathLength, animate `stroke-dashoffset` to 0 with `cubic-bezier(.2,.7,.3,1)` 500 ms; hatch patterns revealed by a clipPath wipe along the hatching direction."
+    ],
+    "pairs": [
+      "engraving-crosshatch",
+      "ink",
+      "pencil-sketch"
+    ]
+  },
+  {
+    "id": "engraving-crosshatch",
+    "name": "Engraving and crosshatch",
+    "label_vi": "Khắc in · gạch chéo crosshatch",
+    "aliases": [
+      "copperplate engraving",
+      "banknote style",
+      "intaglio",
+      "steel engraving",
+      "khắc đồng",
+      "guilloche"
+    ],
+    "family": "illustration",
+    "media": [
+      "graphic",
+      "type",
+      "3d",
+      "game",
+      "motion"
+    ],
+    "origin": "Copperplate and steel engraving of the 1700s–1800s for books, banknotes and maps: tone cut as lines into metal, printed as intaglio ink on paper.",
+    "idea": "Light is a line: tone exists only as the density and cross of engraved lines, so the picture is a system of ruled hatches that darkens where the burin worked more.",
+    "signatures": [
+      "All tone built from parallel engraved lines, crosshatched in up to four directions for the darkest areas",
+      "Line direction follows the form (curved hatching around volumes) with a cool regularity",
+      "Pure black ink on off-white paper; no wash, no grey; the darkest area is still lines",
+      "Micro-detail everywhere: every texture is itself rendered in hatch",
+      "Lettering integrated: serif capitals with hatched shading, guilloché and rosette frames on banknotes"
+    ],
+    "avoid": [
+      "Digital noise or random lines; hatching is ruled and regular, with burin precision",
+      "Smooth gradients or blur; values change by adding a hatch direction or tightening the spacing",
+      "Charcoal grain and dry brush; the engraved line is clean, sharp and thin",
+      "A 'vintage' brown wash; engraving is black on off-white paper"
+    ],
+    "axes": {
+      "shape": "Volumes described by curved hatch that follows the surface; ellipses and perspective drawn with precision; idealised classical faces and anatomy; crisp contours with interior hatch at 60° to the edge; ovals or rectangles as frames with rule and hatch shading.",
+      "finish": "Intaglio ink (#15120E) on off-white laid paper (#F4EEDF); primary hatch 0.15 mm at 8–12 lines per mm, a second cross at 90°, a third at 45° for shadows; the line swells in the dark and thins to nothing in the light; raised ink and a plate mark on real prints.",
+      "palette": [
+        "#F4EEDF",
+        "#15120E",
+        "#7E6F5B",
+        "#8A1C1C",
+        "#22406B"
+      ],
+      "type": "High-contrast Didone or engraved Roman capitals with hatched shading inside the letters; small caps and letterspacing for titles; lining numerals; italic labels with leader lines; fine rule frames.",
+      "layout": "Symmetrical plate or vignette: centred subject, hatch-dark edges fading to white; text in a cartouche or on a band; banknote layout: portrait left, guilloché rosette centre, denomination in four corners.",
+      "motion": "Slow reveal: hatch groups wipe in with an 80 ms stagger per group, like the plate being printed; camera glides 2–3% scale over 6–10 s, ease-in-out; nothing bounces; tempo measured.",
+      "ui": "Banknote UI: cream ground, 1 pt engraved rules, buttons as engraved cartouches with hatch fill; hover adds a cross direction (one step darker); black serif text at least 14 px; icons drawn in hatch inside a guilloché frame; no glow."
+    },
+    "mood": [
+      "precise",
+      "archival",
+      "stately"
+    ],
+    "make": [
+      "Canvas hatch from an image: three line-grid layers (0°, 60°, 120°) whose line width comes from the source luminance, composited with `globalCompositeOperation='multiply'`; tone exists only as line density.",
+      "Burin edge: `feTurbulence baseFrequency='0.9'` → `feColorMatrix` for a fine tooth; `feDisplacementMap scale 0.5` for a slightly imperfect line; vignette by a radial mask on cream.",
+      "3D (three.js): a ShaderMaterial that maps luminance to the number of screen-space line sets (3 angles) drawn per pixel; no textures, flat colours only."
+    ],
+    "pairs": [
+      "pen-ink",
+      "victorian-ornamental",
+      "didone-display"
+    ]
+  },
+  {
+    "id": "linocut-woodcut",
+    "name": "Linocut and woodcut",
+    "label_vi": "Khắc gỗ và linocut · in khối",
+    "aliases": [
+      "block print",
+      "woodblock",
+      "linogravure",
+      "relief print",
+      "in khắc gỗ",
+      "linocut"
+    ],
+    "family": "illustration",
+    "media": [
+      "graphic",
+      "motion",
+      "game",
+      "type",
+      "3d"
+    ],
+    "origin": "Relief printing: the European woodcut since the 1400s, the German Expressionist woodcut of 1905–25 and the linocut (carved linoleum) taken up by artists from about 1905.",
+    "idea": "What is not carved prints: every mark is a cut in the block, so the image is a few bold shapes in ink with white gouges, printed as separate blocks per colour.",
+    "signatures": [
+      "Bold flat ink areas and carved white lines; the gouge visible as a white line with a bulge at its end",
+      "Black and white or 2–4 flat colours, each from its own block, slightly out of register",
+      "No tone except through carved texture: hatch gouges, dots, wood grain",
+      "Simplified frontal figures and thick contours; nothing drawn, everything cut",
+      "Ink sits on the surface unevenly; edges crisp but softened by the paper"
+    ],
+    "avoid": [
+      "Fine tonal gradation or airbrush; tone is cut texture, never blended",
+      "Perfect registration between colour blocks; a 1–2 mm shift is the look",
+      "Thin delicate outlines that could only be drawn; a line must be at least as wide as the gouge",
+      "Digital noise sold as grain; real grain is paper and wood, visible only inside the ink"
+    ],
+    "axes": {
+      "shape": "Forms reduced to 3–5 large shapes; contours 2–4 mm wide at print size; faces frontal or in profile with features cut as a few marks; figures squat and heavy; buildings and trees as silhouettes; 2–3 depth planes with no perspective detail.",
+      "finish": "Oil-based block ink on soft paper: matte, slightly uneven, the paper embossed by the block; solid colours (black, one warm red or orange, one blue or green, cream paper); white lines with a rounded gouge end; the block edge leaves a margin.",
+      "palette": [
+        "#EFE4CC",
+        "#16130F",
+        "#C2331B",
+        "#2D5D8C",
+        "#D9A441"
+      ],
+      "type": "Hand-carved-looking capitals, heavy and slightly irregular; wood type and expressionist titling; blocky numerals; lettering cut as part of the block, white on black.",
+      "layout": "Poster composition: one big shape, few elements, the title carved at top or bottom; 8% margins with the block edge showing; a strong diagonal or vertical; the subject cropped by the sheet; no vignette.",
+      "motion": "Cutout motion: shapes move as whole pieces on 6 parallax layers (3° spread); stamp reveals: each colour block stamps in (scale 1.02→1, 120 ms, ease-out) 150 ms apart; camera fixed; tempo stark.",
+      "ui": "Buttons as carved blocks: solid ink fill, white carved label, 3 px irregular edge; hover swaps the ink for the accent colour; cards with a visible block edge; text on flat ink or paper; icons as bold black and white cut shapes."
+    },
+    "mood": [
+      "bold",
+      "raw",
+      "earthy"
+    ],
+    "make": [
+      "Carved white line: SVG base shape in ink colour; white lines as `<path>` with `stroke-linecap: round` and a small circle at the end (the gouge end); roughen edges only: `feTurbulence baseFrequency='0.02 .3'` → `feDisplacementMap scale 2`.",
+      "Multi-block colour: 3 stacked layers each offset (`transform: translate(1.5px, -1px)`), `mix-blend-mode: multiply` where they overlap; paper: multiply a cream `feTurbulence` at 8%.",
+      "Stamp motion: WAAPI `transform: scale(1.03)→1`, 140 ms ease-out, delay 150 ms per colour layer; parallax with `translate3d` at 0.02–0.06 of scroll."
+    ],
+    "pairs": [
+      "expressionism",
+      "screenprint",
+      "engraving-crosshatch"
+    ]
+  },
+  {
+    "id": "screenprint",
+    "name": "Screenprint / serigraphy",
+    "label_vi": "In lưới · serigraph",
+    "aliases": [
+      "silkscreen",
+      "serigraphy",
+      "silkscreen print",
+      "in lưới",
+      "silk screen",
+      "pop art print"
+    ],
+    "family": "illustration",
+    "media": [
+      "graphic",
+      "type",
+      "motion",
+      "ui",
+      "3d"
+    ],
+    "origin": "Stencilling through mesh, taken up for posters and textiles in the 1930s; the print medium of 1960s Pop Art (Warhol's Marilyn and soup-can screens).",
+    "idea": "Each colour is a separate stencil pushed flat through mesh: the image is overlapping opaque spot colours with hard edges, and where they overlap the ink multiplies.",
+    "signatures": [
+      "Flat opaque spot colours, one per screen; edges crisp with a slight mesh serration",
+      "Colours overlap to make new colours (yellow over blue = green) instead of mixing inks",
+      "No continuous tone; gradients only by halftone dot or by uneven hand-pulled banding",
+      "Photo-derived shapes enlarged to high contrast, or bold hand-cut stencils; registration crosses in the margin",
+      "Ink sits thick, matte or glossy, on paper with tiny pinholes and roller marks"
+    ],
+    "avoid": [
+      "Smooth CMYK gradients and soft blends; a screenprint is a few flat inks",
+      "Perfect vector edges everywhere; real pulls have unevenness and bleed",
+      "More than 5–6 screens; the palette is the design",
+      "Outlines drawn after printing; every line is a stencil edge"
+    ],
+    "axes": {
+      "shape": "Bold silhouette shapes in 2–4 colours; figures reduced to poster icons; halftone photos at 30–45° at 20–40 lpi; lettering as large cut-out shapes; hard asymmetric crops; at most 5 value levels.",
+      "finish": "Opaque flat ink on smooth paper; multiply where colours overlap; edges with a faint serration and tiny pinholes; a 1 mm misregister and a few ghost prints; matte (water-based) or glossy (vinyl) ink; no texture except halftone and pull marks.",
+      "palette": [
+        "#F2E9D4",
+        "#15130F",
+        "#E8362A",
+        "#1C63B7",
+        "#F4C430"
+      ],
+      "type": "Heavy grotesque, slab or hand-cut poster letters; tight fitting; type knocked out of a colour field; condensed numerals; one line only, big.",
+      "layout": "Poster grid: 10% margin, title at top in one or two lines, image below, a footer in small caps; the image cropped by the sheet; the strongest colour on the focal shape; asymmetry by a big field.",
+      "motion": "Layers print one by one: each colour snaps in with a squeegee wipe (left to right, 200 ms, ease-in-out) 150 ms apart; a 1 px registration shake at arrival; nothing else moves; tempo steady like a press.",
+      "ui": "Buttons as flat spot-colour shapes with hard edges and a 2 px second colour offset on hover (a misregister cue); text knocked out of the colour; states by swapping colour order, never by glow; cards with a 1 mm misregistered accent edge."
+    },
+    "mood": [
+      "graphic",
+      "vivid",
+      "direct"
+    ],
+    "make": [
+      "Overlap: each colour as an SVG layer with `mix-blend-mode: multiply` over a paper base; edges: `feTurbulence baseFrequency='0.5'` → `feDisplacementMap scale 1` per layer for the serrated edge.",
+      "Halftone photo: `background-image: radial-gradient(circle, #15130f 22%, transparent 24%); background-size: 5px 5px; transform: rotate(35deg)` on a clipped layer; or an SVG `pattern`.",
+      "Print reveal: animate `clip-path: inset(0 100% 0 0)` to `inset(0 0 0 0)` 220 ms ease-in-out, delay 150 ms per colour; add a 1 px translate jitter at the end."
+    ],
+    "pairs": [
+      "pop-art",
+      "risograph",
+      "halftone-print"
+    ]
+  },
+  {
+    "id": "risograph",
+    "name": "Risograph print",
+    "label_vi": "Risograph · in stencil RISO",
+    "aliases": [
+      "riso",
+      "riso print",
+      "risograph print",
+      "in riso",
+      "stencil duplicator",
+      "soy ink print"
+    ],
+    "family": "illustration",
+    "media": [
+      "graphic",
+      "type",
+      "ui",
+      "motion"
+    ],
+    "origin": "RISO Kagaku's stencil duplicator, Japan, 1980s; adopted by studios and zines in the 2000s–10s for its grainy soy ink, fluorescent colours and two-drum misregistration.",
+    "idea": "Translucent soy ink pushed through a paper master: every layer is one drum colour, and the look is the grainy stipple, the fluorescent spot ink and the 1–3 mm shift between passes.",
+    "signatures": [
+      "One flat ink per drum; 2–3 colours per print, each slightly out of register with the others",
+      "Grainy stipple in every tone, stronger at the edges of a shape and at the end of a drum",
+      "Overlapping inks multiply to darker mixed colours (fluorescent pink over blue = purple)",
+      "Fluorescent pink, orange, blue or yellow as the signature spot colour on cream or recycled paper",
+      "No grey: black is a drum like the others and prints as soft charcoal"
+    ],
+    "avoid": [
+      "CMYK process and smooth gradients; riso is 2–3 spot inks with stipple",
+      "Clean vector edges; real riso has soft grainy edges, drum marks and mottling",
+      "Pure white paper; riso inks sit on cream, speckled stock",
+      "Perfect registration; if the layers align exactly, the print stops looking printed"
+    ],
+    "axes": {
+      "shape": "Shapes drawn as flat fills and hatching, simple bold forms, a hand-drawn line 1–2 mm, hatch and stipple drawn into the artwork; bold or hand-drawn lettering; a zine layout with overlapping images, stamps and photocopied forms at 1.15x photocopy contrast.",
+      "finish": "Translucent ink on uncoated stock; 5–10% grain everywhere; halftone at 60–80 lpi turning into irregular dots; layer edges soft by 1 mm; drum streaks in one direction; colour by multiply; one fluorescent ink, one dark (black, blue, green) and one mid (yellow, teal).",
+      "palette": [
+        "#F1EAD8",
+        "#2B2B2B",
+        "#FF48B0",
+        "#0078BF",
+        "#FFE800"
+      ],
+      "type": "Typewriter mono, bold grotesque or hand-lettered sans; two-colour type misregistered by 1–2 mm for a shadow effect; mono numerals; 8 pt black captions; Japanese and Latin mixed in small print.",
+      "layout": "Zine or poster: 8% margins, two columns, images overlapping type, a stamp or a fold; the second colour on one element only (a circle, a headline) so the misregistration reads; the fluorescent on the focal shape; grain allowed into photos.",
+      "motion": "Each colour pass prints separately: wipe-in 250 ms, staggered 180 ms, ending with a 1 mm settle shift; grain static (no shimmer); paper 'feed' slide 300 ms ease-in-out; tempo mechanical but soft.",
+      "ui": "Paper ground #F1EAD8, black type, one fluorescent accent for the primary action; buttons as flat ink shapes with a 1 mm offset second colour behind; hover swaps which colour is in front; icons in two inks; text at least 14 px, never on the pink."
+    },
+    "mood": [
+      "lo-fi",
+      "warm",
+      "witty"
+    ],
+    "make": [
+      "Two ink layers over cream, `mix-blend-mode: multiply`, second offset `translate(1.5px,-2px)`; grain: `feTurbulence type='fractalNoise' baseFrequency='0.7'` → `feComposite operator='in'` with the ink at 20%.",
+      "Stipple: halftone the image on canvas with a 4x4 Bayer matrix at 6 px cell, then multiply the ink colour; soft drum edges: `feMorphology operator='erode' radius 0.4` + `feGaussianBlur 0.3`.",
+      "Drum streak: `repeating-linear-gradient(90deg, transparent 0 40px, rgba(0,0,0,.03) 41px 43px)` over the whole print; animate passes with `clip-path: inset()` 250 ms."
+    ],
+    "pairs": [
+      "screenprint",
+      "halftone-print",
+      "constructivism"
+    ]
+  },
+  {
+    "id": "halftone-print",
+    "name": "Halftone print",
+    "label_vi": "In halftone · bán sắc",
+    "aliases": [
+      "halftone",
+      "ben-day dots",
+      "dots",
+      "newspaper print",
+      "bán sắc",
+      "pop art dots"
+    ],
+    "family": "illustration",
+    "media": [
+      "graphic",
+      "motion",
+      "3d",
+      "game",
+      "type"
+    ],
+    "origin": "Halftone process (Frederic Ives, 1880s) that let newspapers print photos as dots of ink; Ben-Day dots in commercial print; enlarged by Lichtenstein in the 1960s.",
+    "idea": "Every tone is a grid of one ink: only the dot size changes, so the image is a pattern of dots on paper that becomes a picture at reading distance and a texture up close.",
+    "signatures": [
+      "Image made only of dots (or lines) of one ink per channel; paper shows between them",
+      "Tone = dot size at a fixed pitch; even the darkest areas keep visible paper unless fully solid",
+      "Dot grid at 45° for black, 30° and 60° for colours (rosette pattern in CMYK)",
+      "Hard edges: a halftoned shape has a stair-step or scalloped edge",
+      "One flat paper colour; no gradient except through the dots"
+    ],
+    "avoid": [
+      "Soft gradients and anti-aliased dots; real halftone is a hard grid of round dots",
+      "Random dots (stipple); halftone is a regular screen",
+      "Millimetre-scale noise sold as 'halftone'; choose a pitch visible at arm's length (2–6 px on screen)",
+      "Grey background; the paper is white and does the lightening"
+    ],
+    "axes": {
+      "shape": "Forms from high-contrast silhouettes and a 5–7 step value ramp; contours eaten by the dot grid; circles stay round at the dot scale; photos reduced to 4 tones first, then dotted; letters kept solid or converted to the same screen.",
+      "finish": "One ink (black or one spot colour) on white; round dots at 30–45°, 6–10 dots per cm in print (4–8 px pitch on screen); crisp edges; no anti-aliasing; multiply where two inks overlap; slight misregister if CMYK.",
+      "palette": [
+        "#FAF8F2",
+        "#1A1A1A",
+        "#E63B2E",
+        "#1D6FD1",
+        "#F2C13D"
+      ],
+      "type": "Grotesque or condensed sans, solid or outlined; large letters themselves halftone-screened; hand lettering with dots in the Lichtenstein manner; big solid numerals for contrast.",
+      "layout": "Poster or comic panel: one close-up crop (a face, a hand), 10% margin, a flat background of solid or dotted colour; one caption box; dots run off the edge; no vignette.",
+      "motion": "Dots scale from 0 to final size with ease-out 400–600 ms (a 'tone bloom'); one grid pitch, dots never change position; transitions by morphing dot radius per cell; hard image swaps; steady tempo; no blur.",
+      "ui": "Text never screened: buttons with solid fill and a screened shadow area; 4 px dot pitch for backgrounds; hover enlarges the dots one step (lightens or darkens); one spot colour; black on white for all labels."
+    },
+    "mood": [
+      "graphic",
+      "retro",
+      "mass-produced"
+    ],
+    "make": [
+      "Canvas AM-screen halftone: for each 5 px cell take the mean luminance L and fill a circle of radius r = cell * sqrt(1 - L) at the cell centre, grid rotated 45°; ordered Bayer 8x8 threshold gives an FM-style alternative.",
+      "CSS: `background: radial-gradient(circle, #1a1a1a 30%, transparent 32%) 0 0/5px 5px` with `transform: rotate(35deg)`, masked by a posterized image (`mask-image`, `contrast()` filter to quantise to 4 steps).",
+      "three.js: post-process shader that quantises luminance to 5 steps and multiplies by a rotated dot grid (`fract(uv * freq)`); disable mipmaps and antialias for hard dots."
+    ],
+    "pairs": [
+      "pop-art",
+      "comic-book",
+      "risograph"
+    ]
+  },
+  {
+    "id": "airbrush",
+    "name": "Airbrush",
+    "label_vi": "Airbrush · bút phun sơn",
+    "aliases": [
+      "spray art",
+      "airbrushed",
+      "van art",
+      "custom paint",
+      "sơn phun",
+      "aerograph"
+    ],
+    "family": "illustration",
+    "media": [
+      "graphic",
+      "type",
+      "3d",
+      "motion",
+      "ui"
+    ],
+    "origin": "US custom vans, boardwalk T-shirt stands and the airbrushed fantasy, sci-fi and album covers of the 1970s–80s; chrome lettering, eagles, skeletons and cosmic backgrounds.",
+    "idea": "A fine spray of paint builds tone without a mark: seamless gradients, soft glows and hard frisket edges, so forms look moulded, glossy and slightly wet.",
+    "signatures": [
+      "Seamless gradients with no visible brush mark; every surface polished and lit",
+      "A soft halo of colour fading to nothing around highlights and edges",
+      "Hard-edged shapes from frisket or masks set against soft spray; the mix of crisp and soft",
+      "Chrome and metal as a white horizon line over a dark reflection band following the contour",
+      "Cosmic and kustom motifs: planets, grids, water drops, eagles, flames, women, skulls"
+    ],
+    "avoid": [
+      "Visible brush strokes or grain; airbrush is an unmarked smooth field",
+      "HDR bloom on everything; a highlight is one hard white shape with a soft halo",
+      "Noise and 'grain overlay' to make it retro; the look is clean, glossy and airless",
+      "Fantasy motifs outside the 1970s–80s palette (deep blue, purple, orange, magenta on black)"
+    ],
+    "axes": {
+      "shape": "Rounded volumes under a single light; forms idealised, heavy and sculptural (chrome letters, muscular figures); spheres and ellipses everywhere; frisket-cut edges straight and crisp; every object a glossy solid with a highlight upper-left and a rim light opposite.",
+      "finish": "Seamless gradients in 3–5 stops; a 3–8 mm soft halo at edges; highlights a white core fading over 10–20 mm; chrome = 3 hard bands (white, sky-blue, dark) following the contour with a wavy horizon; painted on fine board or cloth; no texture.",
+      "palette": [
+        "#0D0B1E",
+        "#E8E6F0",
+        "#FF6A1F",
+        "#C72C8E",
+        "#3B2CB3"
+      ],
+      "type": "Chrome lettering or a heavy script with a horizon line through the letter, a soft glow and a highlight sweep; slanted, tall, with flared serifs; chrome numerals; all hand-painted forms.",
+      "layout": "A central emblem (an eagle, a name, a unicorn) on a black or cosmic field; a radial glow behind it; a vignette fade to black at 20%; symmetric; no margins; text bent around the emblem.",
+      "motion": "Slow breathing glow: a 3–6 s sine on the halo; chrome highlights sweep once along the letter over 1200 ms ease-in-out; nothing snaps; a slow push-in; dreamy tempo; dissolves only.",
+      "ui": "Reserve airbrush for hero art and large display text, not controls; buttons glossy with a single specular and a soft 6 px glow on hover; text in high contrast with a dark halo; keep body text away from gradients."
+    },
+    "mood": [
+      "glossy",
+      "dreamy",
+      "macho"
+    ],
+    "make": [
+      "Soft gradients: SVG `linearGradient`/`radialGradient` with 5 stops; a highlight layer with `feGaussianBlur stdDeviation='6'`; chrome: a 5-stop gradient (white, sky, dark, light, white) along the letter height.",
+      "Crisp/soft mix: `maskImage` with a `linearGradient` to fade one edge of a shape while keeping the other sharp; or a duplicate: a `filter: blur(8px)` copy under a sharp one.",
+      "Glow motion: `@keyframes` 4 s ease-in-out on `filter: drop-shadow(0 0 12px)` between two radii; a highlight sweep by animating a clipped gradient `x1`/`x2`."
+    ],
+    "pairs": [
+      "psychedelic",
+      "lowbrow-pop-surrealism",
+      "painterly-concept-art"
+    ]
+  },
+  {
+    "id": "paper-cutout",
+    "name": "Paper cut-out / collage",
+    "label_vi": "Giấy cắt dán · cut-out",
+    "aliases": [
+      "cut paper",
+      "paper collage",
+      "matisse cutouts",
+      "papercut",
+      "giấy cắt",
+      "cut-out"
+    ],
+    "family": "illustration",
+    "media": [
+      "graphic",
+      "motion",
+      "3d",
+      "game",
+      "ui"
+    ],
+    "origin": "Matisse's late cut-outs (1943–54), 'drawing with scissors' in painted paper; collage in mid-century children's books (Ezra Jack Keats, 1962).",
+    "idea": "Scissors draw: every shape is a piece of paper with a cut edge and its own flat colour, and the picture is a stack of these pieces with tiny shadows between them.",
+    "signatures": [
+      "Flat coloured paper shapes with visible scissor-cut edges: slightly wobbly, never perfectly straight",
+      "Layers stacked with a soft 1–2 mm shadow and 1–2 mm gaps between pieces",
+      "One paper per colour (painted, printed, tissue, newsprint); the texture is paper, not paint",
+      "No outlines, no shading inside a piece; form is entirely the silhouette",
+      "Gouache-painted paper or found printed paper (newsprint, maps) as the colour source"
+    ],
+    "avoid": [
+      "Vector-perfect edges and gradient fills; cut paper has a hand edge and one flat tone",
+      "Shadows on every layer; the shadow is tiny and only at an overlap",
+      "Drawn details inside a piece; a piece is one colour and one silhouette",
+      "Fuzzy 'paper texture' overlays that ignore the cut; grain belongs to each paper"
+    ],
+    "axes": {
+      "shape": "Silhouettes that read in solid black: leaves, bodies, fish, faces in profile with a few cuts for features; big shapes first, small ones on top; no internal drawing; edges as curves with a 1–2 px wobble; a figure from 4–8 pieces.",
+      "finish": "Each piece: flat colour with the faint tooth of its paper (0.5% noise) and a 1–2 px lighter edge where the cut catches light; `drop-shadow(0 1px 2px rgba(0,0,0,.15))` only between layers; matte, no gloss; paper colours dense and slightly uneven.",
+      "palette": [
+        "#F6F1E7",
+        "#1E5AA8",
+        "#E23B2E",
+        "#F2B705",
+        "#1E8A5A"
+      ],
+      "type": "Cut lettering: letters cut from paper, one colour each, slightly irregular baseline; or a soft humanist sans on plain paper; titles as big cut letters; numerals simple.",
+      "layout": "Flat and frontal, no perspective; the sheet as the ground; pieces spread with air between them; a pinned or glued edge visible; asymmetry; one dominant colour (blue, red or green) over a cream ground; no frame.",
+      "motion": "Cutout motion: pieces as rigid flat layers (no bend, no squash) sliding on 3–6 parallax layers (2–4%); hinged joints at elbows; reveals by pieces sliding in from off-screen 250–400 ms ease-out; camera pans; 12 fps on twos.",
+      "ui": "Cards as paper pieces with a 2 px offset shadow and a visible paper edge; buttons as cut shapes with a paper shadow; hover lifts 2 px and grows the shadow; text on flat paper; icons cut from one colour with a tiny shadow; no gradients."
+    },
+    "mood": [
+      "playful",
+      "handmade",
+      "bright"
+    ],
+    "make": [
+      "Cut edge: SVG path with `filter` = `feTurbulence baseFrequency='0.05'` → `feDisplacementMap scale 3`, plus a 1 px `stroke: rgba(255,255,255,.35)` paper edge; `drop-shadow(0 2px 2px rgba(0,0,0,.18))` between layers only.",
+      "Paper grain: multiply a `feTurbulence type='fractalNoise' baseFrequency='0.9'` at 4% inside each piece; painted-paper unevenness: a low-frequency (0.03) turbulence multiplied at 8%.",
+      "Motion: pieces as `<g>` translated with CSS `cubic-bezier(.2,.8,.2,1)` 300 ms; `steps(12)` timing for an on-twos feel; parallax per layer of 0.03."
+    ],
+    "pairs": [
+      "cutout-motion",
+      "dada-collage",
+      "picture-book"
+    ]
+  },
+  {
+    "id": "charcoal",
+    "name": "Charcoal drawing",
+    "label_vi": "Than vẽ · charcoal",
+    "aliases": [
+      "charcoal drawing",
+      "vine charcoal",
+      "figure drawing",
+      "vẽ than",
+      "life drawing"
+    ],
+    "family": "illustration",
+    "media": [
+      "graphic",
+      "motion",
+      "3d",
+      "game"
+    ],
+    "origin": "Willow and compressed charcoal, the academic life-drawing medium since the 1500s; Seurat's conté drawings on laid paper (1880s) and 20th-century studio art.",
+    "idea": "Powder pressed into paper tooth: the line is soft, dusty and erasable, and light is made by lifting charcoal out rather than by adding white.",
+    "signatures": [
+      "Velvety matte blacks and smoky greys; nothing glossy or liquid",
+      "Visible paper tooth in the mid tones (the grain skips between ridges)",
+      "Broad smudged masses for tone, sharpened by compressed-charcoal accents and eraser highlights",
+      "Construction lines and measurement marks left visible; the search for the form stays",
+      "Edges that dissolve into the paper rather than ending in a line"
+    ],
+    "avoid": [
+      "Pencil-hard, uniform lines: charcoal line varies in density and breaks over the tooth",
+      "Tight digital 'pencil' hatching with clean white gaps; charcoal tone is a smudged field",
+      "A flat digital black fill; the darkest dark is layered, slightly uneven, with sheen",
+      "Fixing the drawing until it looks vector; keep the dust, the finger marks and the eraser lifts"
+    ],
+    "axes": {
+      "shape": "Gesture-first construction: 2–3 long gesture lines per limb, ovals for skull and ribcage, 7.5-head proportions; contours found by multiple overlapping strokes; the focal area (face, hands) refined, edges elsewhere left open; hatching loose and directional, never tight.",
+      "finish": "Willow charcoal for soft mid tones, compressed for crisp darks; smudge with a paper stump or finger in one direction; kneaded eraser for lifted highlights; dust settling below strokes; paper tooth visible (grain 2–4 px); white chalk only on tinted paper.",
+      "palette": [
+        "#EDE6D8",
+        "#1B1917",
+        "#6F6A63",
+        "#3D3A36",
+        "#C9B99A"
+      ],
+      "type": "A handwritten pencil-like hand or a light humanist serif; annotations like a studio note, small, in the margin; no display type; handwritten numerals; a title in the corner.",
+      "layout": "The figure placed with more space on the side it faces; 20% margins; the sheet is the frame (torn edge, tape); value plan 70% light, 20% mid, 10% dark with the dark at the focal point; no border, no vignette.",
+      "motion": "Drawn on at speed: contour lines follow the gesture 300–600 ms, smudge fields fade in 200 ms later, eraser highlights last; 12 fps hand-drawn jitter of 1–2 px (boil); no smooth easing curves; tempo like a hand drawing.",
+      "ui": "Charcoal for hero art and sketches, not controls; if used: dark charcoal text on cream, a 2 px irregular underline for focus, buttons as smudged rectangles with a hand edge; hover darkens by smudge; no rounded corners, no gradients."
+    },
+    "mood": [
+      "raw",
+      "moody",
+      "tactile"
+    ],
+    "make": [
+      "Canvas: strokes as many short overlapping segments at alpha 0.1 with jitter; smear: `ctx.filter = 'blur(1.5px)'` drawn twice with an offset; paper tooth: multiply a laid-pattern noise at 15%.",
+      "SVG: shapes with `feTurbulence type='fractalNoise' baseFrequency='0.9'` → `feComposite in` at 60% so the tooth skips; `feGaussianBlur 1` on smudged areas; highlights erased with a `mask`.",
+      "Boil: 3 frame variants swapped at 8 fps (`steps(1)`); draw-on via `stroke-dashoffset` with `steps(24)` for a hand feel."
+    ],
+    "pairs": [
+      "pencil-sketch",
+      "soft-pastel",
+      "wabi-sabi"
+    ]
+  },
+  {
+    "id": "pencil-sketch",
+    "name": "Pencil sketch",
+    "label_vi": "Phác thảo bút chì · sketch",
+    "aliases": [
+      "graphite",
+      "sketch",
+      "pencil drawing",
+      "industrial design sketch",
+      "phác thảo",
+      "vẽ chì"
+    ],
+    "family": "illustration",
+    "media": [
+      "graphic",
+      "motion",
+      "3d",
+      "game",
+      "ui"
+    ],
+    "origin": "Graphite pencil sketching: notebook and atelier drawing since the 1800s, and the industrial-design marker-and-pencil rendering tradition of the 20th century.",
+    "idea": "A drawing that shows its thinking: light construction lines, quick overlay strokes and confident final lines; graphite is a range from silver to warm black, never ink.",
+    "signatures": [
+      "Construction lines, axes and ellipses left visible under the finished contours",
+      "Searching lines: several overlapping strokes for one edge, the final one darker",
+      "Graphite greys from silver (H) to warm black (8B); shading by hatching, not smudging",
+      "Highlights as bare paper; shadows in 3–4 value steps",
+      "Handwritten annotations, arrows, dimension lines and a title block"
+    ],
+    "avoid": [
+      "A clean single-weight vector line; sketch lines are exploratory and layered",
+      "Photoreal rendering or colour fills beyond one marker grey and one highlighter yellow",
+      "A uniform 'sketchy jitter' filter; search lines concentrate at the start and at curved joins",
+      "Ruled mechanical edges everywhere; keep the loose ellipse and the overdrawn vanishing point"
+    ],
+    "axes": {
+      "shape": "Start with an axis line and a box (one or two vanishing points), then ellipses for round parts; final contours darker over 2–3 lighter attempts; hard-surface objects with rounded corners and visible seams; figures blocked as 30/60/90 proportions; perspective honest even when lines are loose.",
+      "finish": "Graphite on white or cream sketch paper: H grades for construction (silver grey, 0.3 mm), B grades for contour (warm grey-black, 0.5–1 mm); hatching at 45° in 3 value steps; bare paper as highlight; an optional cool-grey marker fill (20–50%) and a yellow highlighter on the feature.",
+      "palette": [
+        "#FAF7F0",
+        "#2B2A28",
+        "#8C8984",
+        "#4A4845",
+        "#F2C230"
+      ],
+      "type": "Hand-lettered architect's caps (narrow, 1 px stroke), small annotations in a casual script; title block bottom-right with name, date and scale; handwritten numerals; no display fonts.",
+      "layout": "The object on the sheet with its axes extended to the sheet edge; 10% margins; arrows and notes in the surrounding space; three or four thumbnails in one corner; the title block in the opposite corner; the drawing rotated 2–5°.",
+      "motion": "Draw-on in the order a hand draws: axes 200 ms, construction 400 ms, contour 600 ms, hatching 500 ms; linear or ease-out with a slight overshoot at stroke ends; 12 fps with boil (1 px jitter); no morphs, no fades; deliberate tempo.",
+      "ui": "Hand-drawn UI: 2 px graphite strokes with a 1 px boil; controls as hand-drawn rectangles and arrows; text in a casual hand font or humanist sans, dark grey on paper; focus shown by a circled scribble; no solid black fills."
+    },
+    "mood": [
+      "provisional",
+      "honest",
+      "quick"
+    ],
+    "make": [
+      "Rough pencil line: SVG `stroke` with `feTurbulence baseFrequency='0.03'` → `feDisplacementMap scale 2`, `stroke-linecap: round`, drawn twice at opacity 0.8 with a 1 px offset; construction lines at 0.25 opacity.",
+      "Boil: 3 variants of the displacement seed toggled at 8 fps with CSS `steps(1)`; draw-on by `stroke-dasharray`/`dashoffset` 400 ms ease-out; marker fill `#8c8984` at 50% with multiply.",
+      "three.js: `MeshBasicMaterial` + an inverted-hull 2 px grey outline; edges roughened by screen-space noise in the outline pass; ground grid as faint graphite lines."
+    ],
+    "pairs": [
+      "hand-drawn-ui",
+      "marker-explainer",
+      "pen-ink"
+    ]
+  },
+  {
+    "id": "soft-pastel",
+    "name": "Soft pastel",
+    "label_vi": "Pastel mềm · vẽ pastel",
+    "aliases": [
+      "pastel",
+      "pastel drawing",
+      "dry pastel",
+      "pastel colours",
+      "vẽ pastel"
+    ],
+    "family": "illustration",
+    "media": [
+      "graphic",
+      "motion",
+      "3d",
+      "game"
+    ],
+    "origin": "Dry pastel sticks of pure pigment, the portrait medium of 18th-century Paris and, with Degas and the Impressionists, a painting medium in its own right.",
+    "idea": "Dry colour laid side-on: the paper's tooth holds the pigment, strokes stay visible as cross-hatched strokes, and colours stay luminous because almost no binder dims them.",
+    "signatures": [
+      "Visible parallel and cross strokes of pure colour; adjacent hues mix in the eye, not on the palette",
+      "Paper tooth showing through the mid tones where the stick skips",
+      "Soft dusty edges; a halo of powder around a shape; no hard ink lines",
+      "Light by reserved bare paper or white chalk; darks by layered complementary strokes",
+      "A matte, slightly frosted surface; no gloss, no impasto"
+    ],
+    "avoid": [
+      "Airbrush gradients and soft blur; pastel is a texture of strokes and tooth",
+      "Pure saturated 'candy' colour everywhere; most of the sheet is a tinted ground with two or three accents",
+      "Uniform coverage; the tinted paper must show in at least a third of the mid tones",
+      "A digital grain overlay; the tooth belongs to the paper and shows only where pastel is thin"
+    ],
+    "axes": {
+      "shape": "Forms built from a few large masses with softened edges; the instant of a gesture (a dancer mid-turn, a café singer); interiors and figures from odd angles (from above, in a mirror); rounded silhouettes; no outlines; shapes completed by the viewer.",
+      "finish": "Side-of-stroke fields 8–20 mm wide; cross-strokes in complementary pairs (blue-violet over orange for shadows); tooth visible in 30–40% of mid tones; highlights by bare paper or white chalk; edges soft over 2–4 mm; matte and powdery; no fixative darkening unless wanted.",
+      "palette": [
+        "#BFA98A",
+        "#2E2A3A",
+        "#E39A3B",
+        "#6F8FB5",
+        "#C2485A"
+      ],
+      "type": "A light humanist serif or a delicate script; handwritten captions; no heavy display; oldstyle numerals; the title small and unobtrusive.",
+      "layout": "Cropped like a Degas: figures cut by the frame, off-centre, a large empty floor or sky; 3–4 value masses; the accent colour on one figure; no border; the sheet's paper colour as the ground.",
+      "motion": "Strokes appear as strokes: each band wipes in along its direction 150–250 ms, in clusters, 800–1200 ms in total; ease-out; a slow 1% breathing drift; no morphing, no blur; 8–12 fps if animated by hand; gentle tempo.",
+      "ui": "Tinted paper ground, dark charcoal text at least 14 px; buttons as soft pastel swatches with a 2 mm edge fade; the focus ring as a chalk-white line; no shadows; one accent per screen; text off the hatched areas."
+    },
+    "mood": [
+      "tender",
+      "luminous",
+      "fleeting"
+    ],
+    "make": [
+      "Strokes: canvas `lineTo` with `lineWidth` 8–20 and a jittered path at `globalAlpha` 0.7; erase a paper-tooth mask (noise threshold at 60%) with `destination-out` so pigment skips the valleys; cross-strokes in two hues with multiply.",
+      "SVG: shapes with `feTurbulence baseFrequency='0.8'` → `feComponentTransfer type='discrete'` → `feComposite in` for tooth; soft edges: `feGaussianBlur 1.5` on a duplicate at 50%; paper colour as the base rect.",
+      "Reveal: `clip-path` polygon animated along the stroke direction 200 ms per band, staggered 40 ms; `@media (prefers-reduced-motion)` falls back to opacity 400 ms."
+    ],
+    "pairs": [
+      "impressionism",
+      "charcoal",
+      "gouache"
+    ]
+  },
+  {
+    "id": "marker-explainer",
+    "name": "Marker and explainer sketch",
+    "label_vi": "Vẽ marker · whiteboard explainer",
+    "aliases": [
+      "copic",
+      "marker rendering",
+      "whiteboard explainer",
+      "industrial design sketch",
+      "vẽ marker"
+    ],
+    "family": "illustration",
+    "media": [
+      "graphic",
+      "motion",
+      "ui",
+      "3d",
+      "game"
+    ],
+    "origin": "Chisel-tip alcohol markers in design-studio product rendering from the 1980s, and the whiteboard-style explainer video of the 2000s–10s.",
+    "idea": "One tool, one colour: a fat chisel stroke draws and writes at once; grey ramps model the product and a single accent hue says 'this is the point'.",
+    "signatures": [
+      "Bold chisel-tip strokes of one width with square ends, committed in one pass",
+      "Form from 3–4 flat grey ramps laid in broad strokes; visible stroke ends",
+      "One accent hue (orange, cyan, green) for the feature under explanation; everything else grey or black",
+      "Handwritten labels, arrows, circled numbers and underlines as part of the drawing",
+      "White marker paper with faint bleed-through and a few strokes past the edge"
+    ],
+    "avoid": [
+      "Photoreal rendering or many colours; one grey ramp and one hue are the rule",
+      "Smooth vector gradients; the marker ramp is a set of flat steps with visible stroke boundaries",
+      "Overworked lines; markers are committed in one pass, no sketchy searching",
+      "Doodles that point at nothing; every arrow and circle must label or explain"
+    ],
+    "axes": {
+      "shape": "The product or diagram in one- or two-point perspective, corners rounded, edges confident in one stroke; arrows thick with a simple triangular head; icons in 3–5 strokes; stick figures with circle heads; letters in a casual marker hand (uppercase, 2–4 mm x-height).",
+      "finish": "Flat greys in 3–4 steps (10%, 30%, 50%, 70% cool grey), square stroke ends, edges darker where the marker pools; one accent hue at full strength; white paper; the shadow side in the darkest grey; a faint streak along each stroke.",
+      "palette": [
+        "#FAFAF7",
+        "#2B2B2B",
+        "#9A9A98",
+        "#5E5E5C",
+        "#FF6A13"
+      ],
+      "type": "Handwritten marker caps, tall and narrow, with a slight lean; headings underlined twice; body text in the same hand, smaller; numerals circled; no typefaces except for captions.",
+      "layout": "The subject at 50% of the frame, surrounded by labels and arrows pointing to features; number badges 1-2-3 in reading order; the title at the top-left; margin space for the labels; nothing dead-centre.",
+      "motion": "Draw-on at hand speed: strokes 150–350 ms, ease-out, in drawing order; labels appear after their arrow; holds between steps 400–800 ms; 12 fps boil on lines; static camera or a slow push; conversational tempo.",
+      "ui": "Use for empty states, onboarding and tooltips as illustration; controls stay plain: text on white, one accent button; focus as a hand-drawn circle; hover draws an underline; labels in a readable hand font or sans at least 14 px."
+    },
+    "mood": [
+      "plain-spoken",
+      "energetic",
+      "practical"
+    ],
+    "make": [
+      "Chisel stroke: SVG `stroke-linecap: butt`, `stroke-width` 6–8, square ends; a 1 px darker edge by a duplicate stroke offset 1 px at 0.6 opacity; streak: `feTurbulence baseFrequency='0 0.4'` at 6% along the stroke.",
+      "Grey ramp: 4 flat fills (#e6e6e4, #9a9a98, #5e5e5c, #2b2b2b) as separate shapes with edges at the chisel angle (30°); the accent hue on one shape only.",
+      "Draw-on: Web Animations API on `stroke-dashoffset` 250 ms ease-out; arrows drawn after the part they label; `steps(12)` for boil."
+    ],
+    "pairs": [
+      "hand-drawn-ui",
+      "draw-on-explainer",
+      "pencil-sketch"
+    ]
+  },
+  {
+    "id": "gouache",
+    "name": "Gouache",
+    "label_vi": "Gouache · màu nước đục",
+    "aliases": [
+      "designers gouache",
+      "body colour",
+      "gouache painting",
+      "màu gouache",
+      "opaque watercolour"
+    ],
+    "family": "illustration",
+    "media": [
+      "graphic",
+      "motion",
+      "3d",
+      "game"
+    ],
+    "origin": "Opaque watercolour (designers' gouache), the mid-century studio medium for advertising and animation concept art: Disney's visual development of the 1940s–60s.",
+    "idea": "Opaque matte colour in flat, poster-like shapes: each stroke covers what is under it, light colours sit on dark, and the picture is designed in a few large value masses.",
+    "signatures": [
+      "Matte, opaque, flat colour; lights can be painted over darks",
+      "Shapes simplified to a few values; detail grouped into large masses",
+      "Visible brush marks at the edges of shapes, opaque and soft",
+      "Muted, sophisticated colour; black used sparingly as a colour, never as an outline",
+      "Light painted as shapes (a warm shape on a cool shape), not as glow"
+    ],
+    "avoid": [
+      "Watercolour transparency and white paper showing through; gouache is opaque",
+      "Airbrush smoothness or digital gradients; the surface is flat matte with visible strokes",
+      "Ink outlines; forms separate by value, not by line",
+      "Over-rendering; the style is poster-like simplification and colour design"
+    ],
+    "axes": {
+      "shape": "Objects reduced to geometric masses; perspective flattened; scale shifted for drama (a huge shadow, a small figure); repeated shapes (a row of trees) as rhythm; figures stylised, 5–6 heads tall, hands as simple shapes; interior detail under 30%.",
+      "finish": "Matte opaque colour, two or three values per object (light, mid, shadow as flat shapes), brush marks visible at the edge (2–3 mm), no glaze, no gloss; faint paper texture; edges soft, never inked; highlights as painted lighter shapes.",
+      "palette": [
+        "#F1E3C6",
+        "#1F3B4D",
+        "#E0603A",
+        "#4F8A6B",
+        "#E9B949"
+      ],
+      "type": "Mid-century: a geometric sans or a bold humanist serif; titles hand-lettered with a brush (thick and thin), mixed case; geometric numerals; small captions.",
+      "layout": "Poster: one big shape with a clear silhouette, the horizon high or low, 70% in one value; the focal point by colour contrast; asymmetry; text in a flat area; 10% margins.",
+      "motion": "Limited, on twos: shapes slide and change colour rather than morph; the camera pans on painted layers (multiplane); calm tempo with long holds and quick action bursts; 24 fps with 12 drawings per second; no rubber-hose or squash.",
+      "ui": "Gouache for illustration and empty-state backgrounds; controls as flat shapes with a 2 px darker edge (the brush mark); text on a flat value; hover swaps one value step; icons painted as flat shapes without outlines."
+    },
+    "mood": [
+      "matte",
+      "designed",
+      "nostalgic"
+    ],
+    "make": [
+      "Flat shapes with brushy edges: SVG shapes + `feTurbulence baseFrequency='0.08'` → `feDisplacementMap scale 3`; matte paper: multiply a 4% noise; no gradients; values by separate flat shapes with a soft 1 px edge.",
+      "three.js: MeshToonMaterial with a 3-step gradientMap and flat muted `color`; no specular; outline off; backdrop as a flat gradient.",
+      "Motion: WAAPI `transform` on shape groups 500 ms `cubic-bezier(.4,0,.6,1)`, optionally `steps(12)`; colour change by swapping the fill."
+    ],
+    "pairs": [
+      "mid-century-illustration",
+      "painterly-concept-art",
+      "picture-book"
+    ]
+  },
+  {
+    "id": "botanical-scientific",
+    "name": "Botanical and scientific illustration",
+    "label_vi": "Minh họa thực vật và khoa học",
+    "aliases": [
+      "botanical illustration",
+      "natural history plate",
+      "scientific illustration",
+      "herbarium",
+      "minh họa thực vật"
+    ],
+    "family": "illustration",
+    "media": [
+      "graphic",
+      "type",
+      "ui",
+      "3d"
+    ],
+    "origin": "Natural-history plates of the 1600s–1800s: Maria Sibylla Merian's insect studies, Linnaean naming and Redouté's roses, printed as engravings and hand-coloured.",
+    "idea": "The specimen is the hero, isolated on white and drawn to scale with every diagnostic part shown: the plate is evidence before it is decoration.",
+    "signatures": [
+      "One specimen centred on white with nothing else: no background, no cast shadow",
+      "Root, stem, leaf, flower and fruit shown together even if from different seasons; dissections beside",
+      "Precise line with fine wash; veins, hairs and serrations drawn; edges never blurred",
+      "Lettered labels (a, b, c or 1, 2, 3) with leader lines and a scale bar",
+      "Latin binomial in italics (genus capital, species lowercase) with author and plate number"
+    ],
+    "avoid": [
+      "Decorative flourishes, frames, drop shadows or painterly backgrounds; the plate is a record",
+      "Stylising or 'cute-ifying' the plant; accuracy of parts and proportion is the point",
+      "Coloured paper or vignettes; paper is white (cream only with age)",
+      "Bloom, gradients and 3D gloss; shading is a flat tonal step in one light direction"
+    ],
+    "axes": {
+      "shape": "Draw from a real specimen: leaf count, arrangement (opposite or alternate) and flower parts (petal number, stamens) exact; the whole plant plus magnified details at ×2–5; the root if diagnostic; habit, dissections and seed as 3–5 elements on one plate; orthographic elevation, no perspective.",
+      "finish": "Ink line 0.1–0.3 mm over flat watercolour wash in 2–3 tones per part, hard edges, light from the upper left, one tonal step for shading; fine hatching only in darker areas; paper white; no gloss; slight yellowing only when reproducing an old plate.",
+      "palette": [
+        "#FBF9F3",
+        "#2B2A26",
+        "#6B8E3D",
+        "#C94B4B",
+        "#D9A441"
+      ],
+      "type": "Latin binomials in italic serif (genus capital, species lowercase), family in roman caps, labels in italic letters or numerals; a small serif for author citations; 'Plate 12' at the top; small, letterpress-like.",
+      "layout": "Specimen centred with a 20% margin; labels around the edges joined by thin straight leader lines; details in the lower corners; a two-line caption block at the bottom; a scale bar at the lower right; plate number top right.",
+      "motion": "Scientific reveal: draw the line first (600–1000 ms), then washes fill in 300 ms in the order root, stem, leaf, flower; labels appear with leader lines last (100 ms stagger); fixed camera or a slow 5% zoom on a detail; measured tempo.",
+      "ui": "White ground, ink text in a serif at least 14 px; hairline rules; icons as line specimens with one flat wash; buttons as outlined rectangles that take the wash on hover; no shadows; corner radius at most 2 px."
+    },
+    "mood": [
+      "precise",
+      "patient",
+      "archival"
+    ],
+    "make": [
+      "Wash: SVG shapes with flat fills + a darker shadow shape (same hue, −12% lightness) clipped to the shape; ink line 1 px dark sepia; paper white with `feTurbulence` at 3% for age.",
+      "Line: `stroke-dasharray` draw-on 800 ms linear; washes reveal by `clip-path` wipe 300 ms; leader lines drawn after labels; scale bar as an SVG line with ticks.",
+      "Labels in a serif italic; `font-variant: small-caps` for the family; the plate number as a CSS `counter`."
+    ],
+    "pairs": [
+      "pen-ink",
+      "engraving-crosshatch",
+      "art-nouveau"
+    ]
+  },
+  {
+    "id": "isometric-vector",
+    "name": "Isometric vector",
+    "label_vi": "Vector đẳng trục · isometric",
+    "aliases": [
+      "isometric",
+      "isometric illustration",
+      "axonometric",
+      "2.5d",
+      "đẳng trục",
+      "dimetric"
+    ],
+    "family": "illustration",
+    "media": [
+      "graphic",
+      "game",
+      "motion",
+      "3d",
+      "ui"
+    ],
+    "origin": "Engineer's axonometric projection, codified in the 1820s; adopted by 1980s pixel games and by 2010s tech illustration as flat vector scenes with no vanishing points.",
+    "idea": "Three axes at equal angles and no vanishing points: a world seen from a god's 45° where every object is a small flat-shaded box and scale never changes with distance.",
+    "signatures": [
+      "Three axes at 120° to each other (30° to the horizontal); verticals stay vertical",
+      "No perspective: parallel lines stay parallel, far and near objects the same size",
+      "Three flat values per box (top light, left mid, right dark) from one fixed light",
+      "Stacked platforms, cutaway rooms and tiny figures; no horizon or sky",
+      "Clean flat colours in a limited palette; a simple flat drop shape as the only shadow"
+    ],
+    "avoid": [
+      "Mixing perspective and isometric in one scene (converging lines break the grid)",
+      "Inconsistent axis angles between objects (true 30° against pixel 2:1); pick one grid for the whole scene",
+      "Realistic shading, glossy reflections or fog; shading is three flat values per material",
+      "Extruding objects at random for decoration; every box sits on the grid"
+    ],
+    "axes": {
+      "shape": "Build on a 30°/30° grid (or 2:1 dimetric for pixel): cubes, prisms and cylinders with elliptical tops at one ratio; one unit = 32 px edge; small objects 0.5 unit, buildings 6–20 units; everything aligned to the axes; no rotated objects unless on a diagonal sub-grid; cutaways with one wall removed.",
+      "finish": "Flat fills, three values per material: top 100% lightness, left face 80%, right face 60% (same hue); no gradients, no reflections; one accent colour for the hero object; crisp vector edges; the cast shadow a flat darker rhombus on the floor.",
+      "palette": [
+        "#F3F4F6",
+        "#2E3440",
+        "#4F8FD9",
+        "#F2A93B",
+        "#E5533C"
+      ],
+      "type": "Geometric sans, regular and medium; sentence case; labels outside the scene with thin leader lines; lining numerals; a monospaced face for coordinates and stats; no italics.",
+      "layout": "One floating island or a stacked platform in the centre; 20% margin; pieces grouped by function; text outside the scene at the left or bottom; a set as a grid of 3–4 islands; no horizon, no ground beyond the platforms.",
+      "motion": "Objects drop in from above with an ease-out bounce (400–500 ms), staggered 60 ms; platforms assemble piece by piece; the camera pans along an axis at constant speed; no perspective zoom; a 5% whole-scene bob on a 4 s loop; orderly, mechanical tempo.",
+      "ui": "Text and controls orthographic, outside the scene; buttons as small isometric blocks that depress 4 px on press (ease-out 120 ms); icons on the same grid; hover raises 4 px; one accent per state."
+    },
+    "mood": [
+      "orderly",
+      "miniature",
+      "technical"
+    ],
+    "make": [
+      "CSS 3D: `transform: rotateX(35.264deg) rotateZ(45deg)` for true isometric (or `rotateX(60deg) rotateZ(45deg)` for the 2:1 pixel grid); faces as 3 divs with 3 flat tones; `transform-style: preserve-3d`.",
+      "SVG: `transform: matrix(0.866,0.5,-0.866,0.5,0,0)` projects the top face; side faces by `skewY(30deg)` and `skewY(-30deg)`; no perspective projection anywhere.",
+      "Motion: `translateY(-200px)→0` with `cubic-bezier(.2,1.4,.4,1)` 450 ms, stagger 60 ms; hover: the top face `translate(-8px,-4px)` and 4 px more side face."
+    ],
+    "pairs": [
+      "flat-vector",
+      "voxel",
+      "bento-grid"
+    ]
+  },
+  {
+    "id": "graffiti-wildstyle",
+    "name": "Graffiti wildstyle",
+    "label_vi": "Graffiti wildstyle · chữ phố New York",
+    "aliases": [
+      "graffiti",
+      "wildstyle",
+      "piece",
+      "spray can art",
+      "tag",
+      "graffiti chữ"
+    ],
+    "family": "illustration",
+    "media": [
+      "graphic",
+      "type",
+      "motion",
+      "game",
+      "3d"
+    ],
+    "origin": "New York City writing culture of the 1970s–80s: spray-painted names on subway cars and walls, evolving from tags to interlocking 'wildstyle' pieces.",
+    "idea": "The name is the picture: letters are bent, interlocked and armed with arrows until outsiders can barely read them, then finished with outline, 3D and highlight like a painted vehicle.",
+    "signatures": [
+      "Letters interlocked, stretched and transformed, with arrows, spikes and curls ending in points",
+      "Layers: fill colour, outline (contrasting or darker), 3D extrusion, a white or light highlight line",
+      "A background colour field (cloud, soft fade) separating the piece from the wall",
+      "Glossy highlight bubbles and drips; soft spray at the edge of a fill",
+      "The writer's name and crew, a crown or halo above, a cartoon mascot beside it"
+    ],
+    "avoid": [
+      "A computer 'graffiti font' set in a text box; real letters are hand-designed as one composition",
+      "Uniform spray texture and perfect vector curves; the fill has streaks, drips and soft edges",
+      "Legibility forced by printing the word plain; the style is hard to read but structurally still letters",
+      "Wall texture as an overlay; the wall is the real ground and the paint sits on it"
+    ],
+    "axes": {
+      "shape": "Design the letters as one unit: overlap 30–40%, each stretched along a shared baseline (or two), arrows ending in sharp triangles, every letter connected; lean 10–15° to the right; letters 1.5–2x taller than wide; 5–7 letters; the mascot one letter tall.",
+      "finish": "Spray paint on a rough wall: fill in 1–3 flat colours with a soft 2–4 mm overspray edge and a cloud background in another hue; outline 3–6 mm in a dark contrasting colour; 3D extrusion below the baseline; glossy white bubbles and a thin light line inside the top-left of each letter; drips in dark paint.",
+      "palette": [
+        "#4D4C49",
+        "#F7F3EA",
+        "#FF2D8E",
+        "#16C2E6",
+        "#F5D21B"
+      ],
+      "type": "Hand-drawn letters only; the word must be built, not typed; tags in single-stroke marker letters (throw-ups bubbly); crew names smaller; a signature tag in the corner.",
+      "layout": "The name fills 70–80% of the wall horizontally with a 5% margin from the edge; arrows cross into the margins; the mascot in the lower corner; the crown or halo above the first letter; the baseline curves, never a centred straight line.",
+      "motion": "Painted on: fills flood in 200–400 ms left to right like a sweep, the outline draws on 600 ms, highlights snap in; the piece bobs 2% on the beat (90–110 bpm); drips grow downward over 2 s; no 3D spin beyond the extrusion.",
+      "ui": "Graffiti as headline or backdrop only; controls plain with solid dark fills, white labels and a 2 px outline; hover pops the outline colour; never set body text in a graffiti hand below 32 px; body text in a plain sans."
+    },
+    "mood": [
+      "loud",
+      "proud",
+      "kinetic"
+    ],
+    "make": [
+      "Spray edge: SVG fill with `feTurbulence baseFrequency='0.9'` → `feDisplacementMap scale 6` + `feGaussianBlur 0.6`; drips as thin paths with `stroke-linecap: round` growing by dashoffset.",
+      "Layers: fill → cloud background (radial-gradient, `blur(8px)`) → outline (`stroke: #000; stroke-width: 10; paint-order: stroke fill`) → extrusion (duplicate 8 px lower, darker) → clipped white ellipses as highlights.",
+      "Wall: multiply a `feTurbulence type='turbulence' baseFrequency='0.04'` concrete texture at 30%; brick pattern as `repeating-linear-gradient`."
+    ],
+    "pairs": [
+      "brush-sign-lettering",
+      "stencil-street-art",
+      "lowbrow-pop-surrealism"
+    ]
+  },
+  {
+    "id": "stencil-street-art",
+    "name": "Stencil street art",
+    "label_vi": "Stencil · nghệ thuật đường phố",
+    "aliases": [
+      "stencil graffiti",
+      "banksy style",
+      "blek le rat",
+      "stencil art",
+      "stencil phố"
+    ],
+    "family": "illustration",
+    "media": [
+      "graphic",
+      "motion",
+      "game",
+      "3d",
+      "ui"
+    ],
+    "origin": "Spray paint through cut stencils on city walls: 1980s Paris (Blek le Rat) and, from the late 1990s, Bristol (Banksy); the method of military crates and signage.",
+    "idea": "One cut card, a few seconds of spray: a stencil image is the smallest set of shapes that still reads, in one or two flat colours with a halo of overspray on a real wall.",
+    "signatures": [
+      "Flat shapes in 1–3 colours with hard stencil edges and a soft overspray halo",
+      "Islands held by bridges: thin gaps inside shapes where the stencil stayed connected",
+      "The wall shows through: brick, concrete, rust and older posters are the ground",
+      "Reduced to the minimum silhouette; no interior lines except cut lines",
+      "A motif repeated across a city with a twist: rats, children, soldiers, balloons"
+    ],
+    "avoid": [
+      "Airbrushed gradients or photo realism; the stencil is flat shapes",
+      "Vector-clean edges without overspray; a real stencil has 2–6 mm of soft spray at the edge",
+      "A drawn line inside a shape; a line exists only if it was cut",
+      "'Urban grunge' overlays on a clean vector picture; the texture is the wall, not a filter"
+    ],
+    "axes": {
+      "shape": "Design for the cut: every shape connected (bridge 3–5 mm) and readable at 10 m; figures as silhouettes with 2–4 interior cut-outs for detail; faces in profile or three-quarter; no line thinner than the bridge; one figure, one gesture.",
+      "finish": "Matte spray paint on a rough ground; the edge crisp with 2–6 mm soft overspray; 2–3 flat colours (black, white, one red); the wall texture at full strength; drips rare; stencil lines slightly soft at 1 px.",
+      "palette": [
+        "#6E6862",
+        "#15130F",
+        "#F4F1EA",
+        "#D4342A",
+        "#3F6FB5"
+      ],
+      "type": "Stencil-cut lettering: heavy hand-cut sans with letters joined by bridges; tags in marker; captions in white stencilled capitals; cut numerals; no serif.",
+      "layout": "Placed on the wall at human scale (1–2 m tall); a figure at the lower third, a one-line caption under it; over half raw wall; never framed; it interacts with existing street elements (pipes, signs).",
+      "motion": "Stamp: the image appears in one pass (opacity 0→1 in 120 ms) with a quick 1 px shake; overspray fades 200 ms; no draw-on; a figure may walk in a 4-pose loop; blunt tempo.",
+      "ui": "Icons as stencils: 2 colours, hard edges with a 3 px soft edge (drop-shadow blur); buttons flat black or white on wall grey; hover adds the red; stencilled caps at least 16 px; no gradients."
+    },
+    "mood": [
+      "blunt",
+      "satirical",
+      "urban"
+    ],
+    "make": [
+      "Overspray: a `filter: blur(3px)` duplicate below a hard shape on top; or `feMorphology dilate` + `feGaussianBlur` + `feComposite over` for the halo; irregular edge: `feTurbulence baseFrequency='0.2'` → `feDisplacementMap scale 2`.",
+      "Wall: `feTurbulence type='fractalNoise' baseFrequency='0.08'` → `feColorMatrix` to grey at 40% with multiply; brick lines as a `repeating-linear-gradient`; older posters as low-contrast rectangles under 50% grey.",
+      "Stamp animation: WAAPI `opacity` 0→1 120 ms `steps(2)` and a 1 px `translate` shake for 60 ms."
+    ],
+    "pairs": [
+      "graffiti-wildstyle",
+      "screenprint",
+      "constructivism"
+    ]
+  },
+  {
+    "id": "lowbrow-pop-surrealism",
+    "name": "Lowbrow / pop surrealism",
+    "label_vi": "Lowbrow · pop surrealism",
+    "aliases": [
+      "lowbrow",
+      "pop surrealism",
+      "lowbrow art",
+      "juxtapoz",
+      "tranh lowbrow",
+      "pop surreal"
+    ],
+    "family": "illustration",
+    "media": [
+      "graphic",
+      "3d",
+      "game",
+      "motion",
+      "type"
+    ],
+    "origin": "Los Angeles from the 1990s (Juxtapoz, 1994): underground comix, hot-rod and kustom art, pulp and B-movie imagery, big-eye paintings and old-master glaze technique.",
+    "idea": "Subversive pop culture painted with the finish of the old masters: cute turned creepy, nostalgic objects made strange, every surface rendered with a glossy varnish.",
+    "signatures": [
+      "Museum glaze technique (smooth blending, varnished highlights) applied to cartoon and pulp subjects",
+      "Big-eyed, porcelain-skinned innocents in candy-coloured worlds that turn sinister",
+      "Nostalgic Americana: vintage packaging, toys, TV sets, badges, comics, hot-rod flames",
+      "Cute-creepy contrast: meat, dolls, eyeballs, religious kitsch, sugar",
+      "Crammed, saturated composition with a glossy resin surface and tight rendering"
+    ],
+    "avoid": [
+      "Random weirdness; pop surrealism is a satire with a target, not a collage of oddities",
+      "Only the 'big-eyed girl': that is the cliché; use it knowingly or subvert it",
+      "Airbrush gloss with no narrative; the craft serves a dark idea",
+      "Pure pastel prettiness; something must be wrong underneath"
+    ],
+    "axes": {
+      "shape": "Figures doll-like: head a quarter of the body, eyes a third of the face, tiny nose and mouth, long neck and limbs; objects as scaled-up pop relics with exact period design; arranged like a cabinet of curiosities, centred and frontal, little perspective.",
+      "finish": "Oil and glaze: smooth blended modelling, no visible brush, sharp highlights with a wet varnish look; saturated candy colours next to sickly pastels; backgrounds flat and matte; a dark vignette; airbrush gloss only on eyes and liquids.",
+      "palette": [
+        "#2A1430",
+        "#F6D9D2",
+        "#E0306B",
+        "#49B7C6",
+        "#F6C445"
+      ],
+      "type": "Hand-lettered carnival, hot-rod or pulp-title lettering: chunky, outlined, bulbous, or a bouncing script; the title in one corner like a pulp cover; numerals in the same style; body text in a plain serif.",
+      "layout": "A centred icon-like figure with symmetrical clutter; 85% of the frame filled; a thin dark border; a pulp cover or vintage box; the title at the top; one focal face; vignette to black.",
+      "motion": "Slow and uncanny: eyes blink (120 ms, once in 4 s), highlights glint; a slow 2% push; claymation-like holds at 12 fps; music-box tempo; no snappy UI easing; dissolves over 500 ms.",
+      "ui": "Keep it to hero art, splash screens and collectibles; controls in a plain sans over dark plum; buttons as glossy pills with a single hard specular; hover brightens the specular; text never on the glossy figure."
+    },
+    "mood": [
+      "uncanny",
+      "sugar-coated",
+      "subversive"
+    ],
+    "make": [
+      "Glaze: 3 flat tones per form (base, shade, light) in SVG with `feGaussianBlur 4` between them, then a hard white ellipse highlight + `feSpecularLighting` for a varnish look; vignette radial gradient to #2a1430.",
+      "Candy colours: saturate with `feColorMatrix type='saturate' values='1.4'` on the fills only; eye glint as a clipped white circle with `mix-blend-mode: screen`.",
+      "Blink: WAAPI on an eyelid `scaleY` 1→0.1→1 in 120 ms every 3–6 s; a slow push `scale(1)→1.02` over 10 s linear."
+    ],
+    "pairs": [
+      "surrealism",
+      "graffiti-wildstyle",
+      "airbrush"
+    ]
+  },
+  {
+    "id": "picture-book",
+    "name": "Children's picture book",
+    "label_vi": "Sách tranh · thiếu nhi",
+    "aliases": [
+      "childrens book illustration",
+      "picture book",
+      "kids book art",
+      "storybook",
+      "sách tranh",
+      "truyện tranh thiếu nhi"
+    ],
+    "family": "illustration",
+    "media": [
+      "graphic",
+      "motion",
+      "game",
+      "3d",
+      "ui"
+    ],
+    "origin": "Illustrated children's books from Potter's Peter Rabbit (1902) and the Little Golden Books (1942) to Sendak's Wild Things (1963) and Carle's collage (1969).",
+    "idea": "A warm world drawn for a child to enter: rounded soft-edged forms, gentle light, a character with big readable emotions, and details that reward a second look at reading distance.",
+    "signatures": [
+      "Rounded, soft shapes; nothing sharp; edges soft or textured (pencil, gouache, collage, pastel)",
+      "Characters with large heads and big eyes; emotion shown on the whole face and body",
+      "Warm light and a limited, slightly sweet palette; one clear focal character per spread",
+      "Foreground, middle ground and background each as a simple plane; small animals and objects to find",
+      "A visual motif (a colour, an object, a shape) repeated across the pages"
+    ],
+    "avoid": [
+      "Scary, sharp or over-realistic detail; a child must feel safe in the picture",
+      "Adult 'cute' kitsch: pastel gradients, sparkles and emoji-like blushing faces",
+      "Clutter and tiny text; one idea per spread, read aloud in 20 seconds",
+      "Digital vector flatness with no warmth; texture belongs to the medium (brush, pencil, paper)"
+    ],
+    "axes": {
+      "shape": "Head a third to a quarter of the body; eyes large and set low; hands as mittens or four stubby fingers; animals anthropomorphic but with their key feature (beak, tail); trees as lollipops, clouds as cotton, houses as boxes with triangle roofs; circles and rounded rectangles throughout.",
+      "finish": "Soft and matte: gouache, watercolour, coloured pencil, pastel or collage; edges softened over 2–4 mm; warm diffuse light (afternoon) with no harsh shadows; texture visible but fine; no gloss, no bloom.",
+      "palette": [
+        "#FBF3E4",
+        "#3D2B1F",
+        "#E98B5B",
+        "#7FAE72",
+        "#F4C542"
+      ],
+      "type": "Rounded humanist serif or friendly sans; large (at least 18 pt in print); short lines; mixed case; dialogue in the same face; titles hand-lettered with a bounce; round numerals.",
+      "layout": "A landscape spread of 2:1; the focal character at a third looking into the page; text in a calm area (top or bottom 15%); plenty of air; a page turn hides a small surprise (a new colour, a new animal); soft frames or none.",
+      "motion": "Gentle: ease-in-out 400–700 ms, a breathing loop of ±2% on 3 s, a blink every 2–4 s; things settle softly; the camera pans slowly across the spread (a 5% Ken Burns over 4 s); limited squash; bedtime tempo.",
+      "ui": "Big targets (at least 56 px), rounded, with a soft 2 px shadow; labels in a friendly sans at least 18 px; one accent for the action; read-aloud highlighting by a soft underline; no small print; illustration behind controls kept quiet."
+    },
+    "mood": [
+      "warm",
+      "safe",
+      "wondering"
+    ],
+    "make": [
+      "Soft gouache: SVG flat shapes with `feGaussianBlur 1.2` on a lighter duplicate and `feTurbulence baseFrequency='0.04'` → `feDisplacementMap scale 2` for a hand edge; multiply paper grain at 6%.",
+      "Warm light: overlay a warm-yellow `linear-gradient` at 10% with `mix-blend-mode: soft-light`; vignette corners at 5% opacity in warm brown.",
+      "Motion: WAAPI `transform: translateY` sine 3 s ±2 px; blink: eyelid `scaleY` 80 ms every 3 s; Ken Burns `scale(1→1.05)` 4 s linear; respect `prefers-reduced-motion`."
+    ],
+    "pairs": [
+      "gouache",
+      "paper-cutout",
+      "cutout-motion"
+    ]
+  }
+]

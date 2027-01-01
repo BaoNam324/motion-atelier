@@ -2,6 +2,18 @@
 
 Work in the requested medium. A HUD task needs screens and state behavior. An art brief can end with a concept sheet, mesh, texture set or render as requested. Keep example assets original and fictional. The Lạc Vân sample is a decorative game prop.
 
+## Pick the art direction
+
+The `world` family of the style catalog decides the look of a game (cyberpunk, solar-punk, steampunk, high fantasy, folk horror, and so on); the `render` family decides how it is shaded (PBR, hand-painted stylized, cel shading, retro console, voxel); the `ui` family decides how menus and HUDs are drawn. Read the world first, then the render style, and only then a HUD language:
+
+```sh
+python scripts/studio.py styles --family world
+python scripts/studio.py style hand-painted-stylized
+python scripts/studio.py explore "hang động dưới biển" --family world --blend hud-fui --axis ui
+```
+
+Form, material and light rules for the assets are in [modeling-3d.md](modeling-3d.md); motion rules in [motion-craft.md](motion-craft.md).
+
 ## Select a recipe
 
 | Topic | IDs |

@@ -1,0 +1,1266 @@
+[
+  {
+    "id": "cyberpunk",
+    "name": "Cyberpunk",
+    "label_vi": "Cyberpunk · đường phố tương lai",
+    "aliases": [
+      "high tech low life",
+      "neo-noir",
+      "blade runner style",
+      "tương lai tối",
+      "dystopian city"
+    ],
+    "family": "world",
+    "media": [
+      "graphic",
+      "3d",
+      "game",
+      "motion",
+      "ui",
+      "video",
+      "photo"
+    ],
+    "origin": "Early-1980s fiction (William Gibson's Neuromancer, 1984) and films such as Blade Runner (1982): 'high tech, low life'.",
+    "idea": "A future that arrived unevenly: corporate towers and street stalls in the same frame, technology everywhere but worn, hacked and owned by someone else, and colour living in the light, not the paint.",
+    "signatures": [
+      "Vertical contrast: corporate glass and advertising above, street stalls, ducts and cables below",
+      "Colour in the light: signs, screens and headlights stain wet surfaces; the materials themselves are grey, beige and rust",
+      "Layered signage in several scripts at several depths; nothing is clean; everything is a brand",
+      "Technology is bulky, used and modified: taped screens, exposed cables, jury-rigged prosthetics",
+      "Night, rain or humidity that makes every surface reflective; faces lit from below by a screen"
+    ],
+    "avoid": [
+      "Pink/cyan neon on everything: the cliché; real cyberpunk is mostly sodium orange, white fluorescent and one or two signal colours",
+      "Holograms and holographic signs as wallpaper; a screen is a light source with content and an owner",
+      "Clean sci-fi minimalism (white galleries, pristine chrome): this world is maintained by underpaid people",
+      "Black trench coats and mirror shades as the only costume; add uniforms, workwear, cheap synthetic fabrics"
+    ],
+    "axes": {
+      "shape": "Stacked volumes: boxy 1970s tech with rounded corners (CRT monitors, cassette decks, keypads), exposed conduits, patch bays, hoses; vehicles low and wedge-shaped with wheel arches; prosthetics as visible mechanical hardware; canopies, pipes and scaffolds added over older facades; density concentrated in the bottom 3 m of a street.",
+      "finish": "Wet, matte, worn: paint chipped to primer, beige plastic gone yellow, chrome pitted, glass smeared; light from hard point sources (sodium, fluorescent, LED) with coloured bounce; anisotropic reflections on wet asphalt; thin lit fog; no bloom except on screens; grime at contact points and in corners.",
+      "palette": [
+        "#141216",
+        "#2B2F36",
+        "#E8E1CF",
+        "#FF7A1A",
+        "#37D3E0"
+      ],
+      "type": "Condensed grotesque and utilitarian mono for machine labels; signage in mixed scripts (Latin plus at least one CJK); uppercase for corporate, lowercase for street; mono numerals; stencil numbers on crates; type as environment, never as decoration.",
+      "layout": "Street level at eye height; 70% clutter and 30% visible sky; signage stacks top-down; the focal point a lit doorway or a screen; human figures small against the volume; horizons blocked by towers; five or more depth planes.",
+      "motion": "Mechanical with weight: shutters, servos and iris openers (ease-in-out 300–600 ms); screens flicker with 50 Hz jitter; ads cut hard at 6 fps; crowds flow, they do not bounce; rain streaks diagonally; restless tempo with long holds on faces.",
+      "ui": "For full interfaces defer to cyberpunk-ui; in scene: CRT text on dark panels with a faint scanline (at least 14 px), mono or condensed sans, one signal colour per state; screens have a bezel and a glow that stays on the device; physical toggles, keypads and readouts; no glass transparency."
+    },
+    "mood": [
+      "humid",
+      "restless",
+      "unequal"
+    ],
+    "make": [
+      "Wet asphalt: three.js MeshStandardMaterial with a noise roughness map (0.1 wet, 0.8 dry) and an envMap captured from the neon signs (PMREMGenerator); bloom via UnrealBloomPass, threshold 0.9 so only light sources bloom.",
+      "Signage: CSS `text-shadow: 0 0 12px currentColor` + `mix-blend-mode: screen`; scanlines: `repeating-linear-gradient(0deg, transparent 0 2px, rgba(0,0,0,.25) 2px 4px)`; grime: `feTurbulence` multiplied at 15%.",
+      "3D: kitbash rounded boxes (bevel), cables as catenary `TubeGeometry` curves; light: one warm sodium point light + one cool area light, fog colour = light colour."
+    ],
+    "pairs": [
+      "cyberpunk-ui",
+      "noir",
+      "cassette-futurism"
+    ]
+  },
+  {
+    "id": "solar-punk",
+    "name": "Solarpunk",
+    "label_vi": "Solarpunk · tương lai xanh",
+    "aliases": [
+      "solar punk",
+      "ecofuturism",
+      "green utopia",
+      "tương lai sinh thái",
+      "eco futurism"
+    ],
+    "family": "world",
+    "media": [
+      "graphic",
+      "3d",
+      "game",
+      "motion",
+      "ui",
+      "photo",
+      "video"
+    ],
+    "origin": "Named in an online manifesto in 2014 and grown on Tumblr through the 2010s as optimistic climate fiction; visual ancestors: Art Nouveau, Ghibli films and garden cities.",
+    "idea": "A future that solved its energy and climate problems but still has work: a plural, repair-based civilisation grown green over its older infrastructure, with visible systems and many hands.",
+    "signatures": [
+      "Old buildings with new green layers: solar panels, wind turbines, balconies, gardens and trellises on 20th-century shells",
+      "Visible small-scale infrastructure: gutters, cisterns, laundry lines, beehives, solar heaters, trams, bicycles",
+      "Art Nouveau curves and stained glass meet photovoltaics and plant science",
+      "Muted sun-warmed materials: stained concrete, wood, bamboo, brass, terracotta, aged glass; never white",
+      "People maintaining things: farmers, repairers, electricians; multi-generational, non-Western, diverse"
+    ],
+    "avoid": [
+      "A white utopia with glass domes and pristine architecture: the cliché; solarpunk is lived-in, repaired and stained",
+      "The corporate 'green city' render: skyscraper gardens, HDR sun, nobody in sight; the movement is community, not a developer's pitch",
+      "Untouched wilderness as the ideal; here nature is cultivated, tended and harvested",
+      "Just 'trees on roofs'; the technology must be legible and must do work in the story"
+    ],
+    "axes": {
+      "shape": "Organic curves on human-scale volumes: barrel vaults, catenary canopies, spiral stairs, window boxes; towers capped with wind scoops and solar flowers; ornament structural, in the Art Nouveau manner; tools small, hand-built and repairable; gardens in every courtyard; 3–5 storeys dominant; asymmetry.",
+      "finish": "Warm matte materials: stained concrete, bamboo, aged brass, terracotta, wood, hand-blown glass, painted metal; vegetation dense with species variety; glass sun-stained; light warm, hazy and golden with a soft green bounce off foliage; no gloss; a little dust and pollen; everything used.",
+      "palette": [
+        "#F4E8C1",
+        "#2F4F3A",
+        "#C6A75A",
+        "#E27A3F",
+        "#6E9A7C"
+      ],
+      "type": "An Art Nouveau-inspired display with botanical curves over a humanist sans; mixed case; labels like garden signs and cooperative notices; lining numerals; hand-painted and stencil lettering on tanks and tools; several scripts of the region.",
+      "layout": "Layered like a hillside town: buildings cascade down; a foreground garden, midground facades, background turbines; 80% filled with air at the top; the focal point at human scale (a person on a balcony); text as a sign in the scene.",
+      "motion": "Gentle continuous background motion: leaves rustle on a 2–4 s sine, turbines turn slowly, laundry waves, a tram glides; people walk with normal weight; transitions by dissolve or by passing foliage; ease-in-out 400–600 ms; calm, productive tempo.",
+      "ui": "Cream ground with dark green ink; controls as garden-sign shapes (8 px radius, 2 px dark border); states by a leaf-green fill; hover shows a hand-painted underline; no glow; icons of plants and tools in two tones; text at least 15 px."
+    },
+    "mood": [
+      "hopeful",
+      "tended",
+      "communal"
+    ],
+    "make": [
+      "Foliage: three.js instanced leaf planes with a wind sway injected via `onBeforeCompile` (rotate by `sin(time + instanceId) * 0.1`); warm `DirectionalLight #ffd9a0` + a green bounce `HemisphereLight` (ground #6e9a7c).",
+      "Stained materials: roughness 0.7 with a `feTurbulence`-derived stain map; brass `metalness 1, roughness 0.4`; strong AO in corners; ACES tone mapping, exposure 0.9, no bloom.",
+      "UI: `background: #f4e8c1; color: #1f3a2a; border: 2px solid`, `border-radius: 8px`, hover `background: #dfe7c9`; texture as an inline SVG noise at 6% opacity."
+    ],
+    "pairs": [
+      "art-nouveau",
+      "pastoral-fantasy",
+      "cottagecore"
+    ]
+  },
+  {
+    "id": "steampunk",
+    "name": "Steampunk",
+    "label_vi": "Steampunk · hơi nước thời Victoria",
+    "aliases": [
+      "victorian sci-fi",
+      "steam punk",
+      "retro victorian",
+      "hơi nước",
+      "brass and gears"
+    ],
+    "family": "world",
+    "media": [
+      "graphic",
+      "3d",
+      "game",
+      "motion",
+      "ui",
+      "video"
+    ],
+    "origin": "1970s–80s retro-Victorian science fiction reviving Verne and Wells; named by K. W. Jeter in 1987; The Difference Engine (1990) fixed the look.",
+    "idea": "The Victorian age with the steam computer that never was: brass and iron machines that are clockwork outside and revolutionary underneath, driven by a boiler, in a world of soot and manners.",
+    "signatures": [
+      "Steam, brass, iron and glass: boilers, pressure gauges, riveted pipes, flywheels and exposed clockwork",
+      "Victorian silhouettes (frock coats, corsets, top hats) adapted with gadgetry: goggles, mechanical arms, airship crew wear",
+      "Airships, analytical engines and brass automata as the technology level",
+      "Soot, coal smoke and gaslight; interiors in mahogany and green leather",
+      "Decoration is functional: every gear drives something, every pipe carries steam"
+    ],
+    "avoid": [
+      "Gears glued to any object: the cliché; a gear must mesh with another and be part of a drive train",
+      "A copper-only palette and 'steampunk font' overlays; real Victorian design is iron, mahogany, brass and soot with restrained ornament",
+      "Shiny new brass everywhere; this is the industrial age, so things are oiled, tarnished and used",
+      "Magic without mechanism; the fantasy must still be an engineering aesthetic"
+    ],
+    "axes": {
+      "shape": "Victorian engineering: cylinders, riveted plates, flywheels, crankshafts, parallel-motion linkages, boiler shells; 19th-century furniture and clothing cut; airships as elongated hulls with fins and gondolas; automata as caged brass skeletons; everything oversized and weighty; ornament in cast iron and engraved plates.",
+      "finish": "Brass and copper (aged, fingerprinted, tarnished), blackened iron, polished mahogany, leather, glass gauges with enamel dials; steam vents; coal soot; gaslight warm and flickering; lamp pools indoors; low saturation except brass.",
+      "palette": [
+        "#2A211B",
+        "#C9A24A",
+        "#E9DCC3",
+        "#7E2D1E",
+        "#4C6B5A"
+      ],
+      "type": "Victorian display faces: Clarendon-style italic slab or engraved Roman; machine plates in engraved small caps; labels like gauge dials; numerals in a serif or on enamel dials; handbills in wood type; geometric sans only as a modern intrusion.",
+      "layout": "Dense and interior, centred like a shop window or a cabinet of curiosities; 10% margin; the hero object lit from the side; text on engraved brass plates or paper handbills; symmetry broken by diagonal pipes.",
+      "motion": "Heavy and cyclical: flywheels at a constant 2–4 s per turn, pistons ease-in-out, linkages with mechanical precision (no bounce); steam puffs every 1–2 s; gauges wobble; camera dollies; industrious tempo; transitions by iris or a brass wipe.",
+      "ui": "Brass plates and enamel dials: a cream dial with black serif text; progress as a gauge needle; toggles as brass levers; text engraved (dark, embossed) on brass; high contrast; hover lights a small warm indicator lamp; no glass transparency."
+    },
+    "mood": [
+      "industrious",
+      "nostalgic",
+      "sooty"
+    ],
+    "make": [
+      "Brass: three.js `MeshStandardMaterial color #c9a24a, metalness 1, roughness 0.35` with a tarnish roughness map (noise); soot via AO; a warm gaslight point light flickering 2–4 Hz at ±10% intensity.",
+      "Riveted plate: CSS `radial-gradient` dots on a grid over a brushed-metal `repeating-linear-gradient`; gauges: SVG ticks with `stroke-dasharray` and a needle rotated by WAAPI 600 ms `cubic-bezier(.4,0,.2,1)`.",
+      "Steam: sprite planes with a `feTurbulence`-distorted alpha, additive, rising slowly; gear train on canvas: tooth paths rotating at ratios set by tooth count."
+    ],
+    "pairs": [
+      "victorian-ornamental",
+      "art-nouveau",
+      "historical-realism"
+    ]
+  },
+  {
+    "id": "dieselpunk",
+    "name": "Dieselpunk",
+    "label_vi": "Dieselpunk · thời đại diesel",
+    "aliases": [
+      "diesel punk",
+      "interwar futurism",
+      "dieselpunk style",
+      "thời chiến",
+      "1920s future"
+    ],
+    "family": "world",
+    "media": [
+      "graphic",
+      "3d",
+      "game",
+      "motion",
+      "ui",
+      "video",
+      "type"
+    ],
+    "origin": "Named in the early 2000s after steampunk: the diesel era of 1914–1945 seen through Art Deco, streamliners, aviation and wartime industry.",
+    "idea": "The machine age between the wars: diesel engines, aviation and mass industry meet Art Deco elegance and the shadows of dictatorship and depression.",
+    "signatures": [
+      "Art Deco streamline: teardrops, speed lines, sunbursts, chrome trim, black and gold",
+      "Diesel engines, aircraft, streamlined trains, ocean liners, tanks and early radio as the technology level",
+      "Interwar dress: trench coats, aviator caps, fedoras, uniforms, overalls, goggles",
+      "Smokestacks, oil, grease and rivets under a sooty sky; luxury against industry",
+      "Fascist, depression or resistance undertones; posters, propaganda and newsreel language"
+    ],
+    "avoid": [
+      "Steampunk brass and gears pasted on 1930s objects; dieselpunk is steel, aluminium, oil and Deco",
+      "The Hollywood '1920s party' (feathers, champagne) as the whole world; this is the machine age",
+      "A clean chrome showroom look; the era is sooty, greasy and weathered",
+      "Art Deco ornament as a filter on everything; Deco belongs to facades, lobbies and posters"
+    ],
+    "axes": {
+      "shape": "Streamlined: teardrop bodies, rounded noses, horizontal speed lines, flared fenders, large wheels; Art Deco geometry (chevrons, ziggurats, sunbursts) on architecture; interiors in chrome and black lacquer; machines big, riveted and heavy; aircraft gull-winged; trains shrouded.",
+      "finish": "Steel and aluminium, black lacquer, chrome, glass; oil stains, soot, rivets; satin rather than glossy; paint in olive drab, grey and black with a chrome strip; smoke and haze; hard contrasty light with long shadows; newsreel grain.",
+      "palette": [
+        "#1B1B1B",
+        "#C9C9C2",
+        "#B48A3C",
+        "#7A1F1F",
+        "#2F4B58"
+      ],
+      "type": "Art Deco display: geometric caps, condensed or extended, high contrast; mono or typewriter for telegrams; stencil on crates; posters with a sunburst; Deco numerals; italic serif only for a luxury brand.",
+      "layout": "Poster symmetry or a strong vertical; streamline diagonals; a big machine as hero at 60%; a small human figure for scale; a smoke plume filling a corner; text in a Deco frame; 10% margin.",
+      "motion": "Mechanical and heavy: pistons, propellers (radial blur), turbines spool up; camera like a newsreel (4 s holds, hard cuts); wipes and irises as transitions; ease-in-out; marching tempo (cuts at about 120 bpm).",
+      "ui": "Black lacquer panels with 2 px chrome rules and cream text; buttons as Deco shields or toggles; progress as a mechanical counter with rolling digits; hover reveals a chrome strip; one red signal; corner radius at most 4 px."
+    },
+    "mood": [
+      "industrial",
+      "elegant",
+      "stern"
+    ],
+    "make": [
+      "Streamline: three.js `LatheGeometry` teardrop + `MeshPhysicalMaterial` chrome (metalness 1, roughness 0.15, clearcoat 1); soot as a gradient texture at the bottom; fog `#5a5a52`.",
+      "Deco: CSS `repeating-linear-gradient(45deg, ...)` chevrons and `clip-path: polygon()` sunbursts; black lacquer `#1b1b1b` with a 2 px `#c9c9c2` rule; stencil numerals in a mono face.",
+      "Newsreel: canvas grain at 10%, `filter: sepia(.3) contrast(1.2)`, motion at 18 fps with `steps(18)`; vignette corners."
+    ],
+    "pairs": [
+      "art-deco",
+      "art-deco-type",
+      "atompunk"
+    ]
+  },
+  {
+    "id": "atompunk",
+    "name": "Atompunk",
+    "label_vi": "Atompunk · thời đại nguyên tử",
+    "aliases": [
+      "atomic age",
+      "raygun gothic",
+      "retro future 1950s",
+      "tương lai nguyên tử",
+      "atomic age design"
+    ],
+    "family": "world",
+    "media": [
+      "graphic",
+      "3d",
+      "game",
+      "motion",
+      "ui",
+      "video",
+      "type"
+    ],
+    "origin": "The American atomic age 1945–1965: googie architecture, Eames-era design, Jetsons optimism and the atom bomb under it; the Fallout games revived it from 1997.",
+    "idea": "The future as the 1950s imagined it: atomic power and robots in a chrome, tail-fin world where everything is optimistic on the surface and about to end in a flash.",
+    "signatures": [
+      "Boomerang, amoeba and starburst shapes; upswept roofs, cantilevers, glass walls; googie signage",
+      "Chrome, Formica, tail fins, bubble shapes, fibreglass; red, teal, cream and black",
+      "Rayguns, robots with dome heads and claw hands, flying cars with fins, TV sets with round screens",
+      "Americana: diners, motels, drive-ins, cocktails; suburban kitchens with push-button appliances",
+      "Atomic and space-age iconography: atoms, rings, rockets, saucers; the threat of the bomb underneath"
+    ],
+    "avoid": [
+      "Making it a cartoon or a 'retro ad' cliché: googie shapes with no engineering",
+      "A dirt-free showroom; the era's objects were used, sun-faded and repaired",
+      "Confusing it with cassette-futurism (1970s beige tech) or dieselpunk (rivets and Deco); atompunk is light, chromed and optimistic",
+      "Nuclear war as the whole story; the look is pre-war optimism with anxiety underneath"
+    ],
+    "axes": {
+      "shape": "Bubbles and fins: ellipsoid and paraboloid forms, swept wings, cantilevered flat roofs, angled plate glass; splayed legs; thin structural supports; kidney-shaped pools and boomerang counters; lettering with starbursts; large open volumes; everything as if drawn with a compass and a french curve.",
+      "finish": "Chrome, anodised aluminium, Formica, fibreglass, bakelite, tile; glossy but sun-worn; saturated 1950s colours; bright West-Coast daylight; hard shadows on cream; advertising airbrush; plastics slightly yellowed.",
+      "palette": [
+        "#F2E6C9",
+        "#1F2124",
+        "#E04E39",
+        "#2A9D9A",
+        "#E9B44C"
+      ],
+      "type": "Extended geometric sans, script signs, letters with boomerang tails; starburst and amoeba logos; wide numerals; italic slogans; mixed case; signage with arrows; mimeograph for documents.",
+      "layout": "Asymmetrical with a strong diagonal or an upswept curve; hero object at 55%; lots of sky; the ground plane in the lower 25%; text on a boomerang panel; 12% margin; ad-like simplicity.",
+      "motion": "Snappy optimism: ease-out with a small overshoot 250–350 ms; fins flick; chrome highlights sweep once; robots move in 2–3 discrete poses; camera like a 1950s commercial (4 s dolly); brisk, cheerful tempo.",
+      "ui": "Icons as atomic diagrams (nucleus and rings); cream ground, chrome-bevel buttons, teal accent; state colours red and teal; hover shows a starburst; text in a geometric sans at least 15 px."
+    },
+    "mood": [
+      "optimistic",
+      "chrome-bright",
+      "naive"
+    ],
+    "make": [
+      "Chrome: `MeshStandardMaterial metalness 1 roughness 0.2` with an outdoor env map; fins as `ExtrudeGeometry` of a curved profile; Formica with `roughness 0.4`.",
+      "Boomerang and starburst shapes as SVG paths (two arcs) or `clip-path: path()`; chrome bevel: `linear-gradient(180deg, #fff 0, #9a9a9a 45%, #4a4a4a 50%, #e0e0e0 100%)`.",
+      "Motion: WAAPI `cubic-bezier(.2,1.3,.4,1)` 300 ms; chrome sweep: a white gradient `translateX` once over 900 ms; robot poses stepping at 8 fps."
+    ],
+    "pairs": [
+      "googie",
+      "mid-century-illustration",
+      "dieselpunk"
+    ]
+  },
+  {
+    "id": "cassette-futurism",
+    "name": "Cassette futurism",
+    "label_vi": "Cassette futurism · viễn tưởng retro công nghệ",
+    "aliases": [
+      "cassette future",
+      "used future",
+      "retro futurism",
+      "70s sci-fi",
+      "hệ analogue"
+    ],
+    "family": "world",
+    "media": [
+      "graphic",
+      "3d",
+      "game",
+      "motion",
+      "ui",
+      "video"
+    ],
+    "origin": "The retro-futurism of c.1968–1979: 2001: A Space Odyssey (1968), original Star Wars (1977) and Alien (1979), with their CRTs, tape, buttons and 'used future'.",
+    "idea": "The future as the space age actually built it: rooms of tape drives, CRT monitors, chunky switches and beige, olive and orange plastics, with human hands at the controls.",
+    "signatures": [
+      "Period technology at futuristic scale: monochrome CRTs, reel-to-reel tapes, punch cards, chunky keyboards, toggle and rotary controls",
+      "Materials: beige and olive ABS plastic, brushed aluminium, dark grey panels, orange and avionic red accents",
+      "Spaces: big rooms, mainframes, corridors with cable trays, velour seats, ashtrays, 1970s industrial design at Star Wars scale",
+      "Lived in and used: worn edges, taped labels, coffee cups, manuals; no touch screens, no holograms",
+      "Analogue feedback: blinking LEDs, VU meters, dot-matrix and teletype readouts, mechanical sounds"
+    ],
+    "avoid": [
+      "Touch screens, holograms, wireless and blue LEDs: they belong to our present, not this retro-future",
+      "Sleek white minimalism: cassette futurism is chunky, beige, labelled and used",
+      "Making it dirty for 'used future' alone; the wear is from hands and maintenance, not grime",
+      "Mixing decades (1980s neon or 2010s glass) into the 1968–1979 palette"
+    ],
+    "axes": {
+      "shape": "Boxy enclosures with rounded corners, 19-inch racks, modular panels, chunky knobs and keys, 4:3 convex cathode-ray screens, tape reels behind smoked glass; connectors and cables everywhere; furniture like 1970s office design (tubular steel, vinyl, ashtray); everything at hand scale.",
+      "finish": "Plastic with visible mould lines, satin (not gloss), beige, olive and grey; brushed aluminium with fine grain; slightly convex smoked-glass screens; wear on keys and knobs only; typed Dymo or sticker labels; warm incandescent panel light plus cool fluorescent room light; no bloom except the CRT glow.",
+      "palette": [
+        "#D9CFB4",
+        "#3A3A36",
+        "#C7622A",
+        "#7C8C4F",
+        "#E04B3C"
+      ],
+      "type": "Utilitarian grotesque and mono for readouts; uppercase stencilled panel labels with numbers; teletype and dot-matrix on screens; Dymo label tape; no rounded display faces; mono numerals; small, printed, technical.",
+      "layout": "Instrument panel: a grid of modules, each labelled at the bottom-left; one hero screen; controls grouped by function with a 10 mm gap; labels on a shared baseline; lots of panel surface; nothing floating; wide rooms with a symmetrical rack wall.",
+      "motion": "Mechanical: knobs rotate with detents (`steps(8)`), VU needles ease with an 80 ms lag; the CRT updates at 25 Hz with scanline and flicker; tape reels turn constantly; LEDs blink in patterns; slow camera dolly; procedural, patient tempo.",
+      "ui": "For complete UIs use cassette-futurism-ui; in scene: beige panels with dark inset screens; physical keys, toggles and sliders; uppercase mono labels at least 13 px; one phosphor colour for readouts, one red for alarms; hover depresses the key 2 px; no transparency, no gradients beyond a faint top light."
+    },
+    "mood": [
+      "analogue",
+      "procedural",
+      "inhabited"
+    ],
+    "make": [
+      "CRT: three.js ShaderMaterial with scanlines (`sin(uv.y * 400)`), vignette, barrel distortion (`uv *= 1 + k * r2`) and phosphor bloom (UnrealBloomPass, threshold 0.6, radius 0.4); text drawn to a canvas texture in a mono font.",
+      "Panels: CSS `background: #d9cfb4` with a 1 px top highlight and bottom shade; keys depress with `transform: translateY(2px)` on :active and a smaller `box-shadow`; Dymo labels in uppercase mono.",
+      "Knobs: SVG `arc()` ticks, `transform: rotate()` in `steps(8)`; VU meter: needle rotation mapped from a value with a 60 ms lag."
+    ],
+    "pairs": [
+      "cassette-futurism-ui",
+      "cyberpunk",
+      "sci-fi"
+    ]
+  },
+  {
+    "id": "high-fantasy",
+    "name": "High fantasy",
+    "label_vi": "High fantasy · kỳ ảo sử thi",
+    "aliases": [
+      "epic fantasy",
+      "tolkien style",
+      "sword and sorcery",
+      "kỳ ảo",
+      "middle earth style"
+    ],
+    "family": "world",
+    "media": [
+      "graphic",
+      "3d",
+      "game",
+      "motion",
+      "ui",
+      "video"
+    ],
+    "origin": "Tolkien's Middle-earth (The Hobbit 1937, The Lord of the Rings 1954–55) codified the secondary world; D&D (1974) and 1980s fantasy art fixed its look.",
+    "idea": "A secondary world with its own deep history: every ruin, banner and sword belongs to a named people with a recorded past, and the light falls like late afternoon on an old landscape.",
+    "signatures": [
+      "Deep history visible: ruins older than the kingdoms, three or more eras layered in the architecture",
+      "Craft cultures: carved stone, wrought iron, tooled leather, tapestry; ornament specific to each people",
+      "Landscape as character: high mountains, deep forests, rivers, standing stones; weather and seasons",
+      "Magic rare, bright and costly: one light source that changes the whole colour of a scene",
+      "Heraldry, maps with named places, runes and scripts; artefacts with lineage"
+    ],
+    "avoid": [
+      "Generic 'medieval Europe with sparkles': the cliché; design each people from its climate and resources",
+      "Glowing blue crystals and purple runes on every surface; magic must be rare, motivated and plot-bearing",
+      "Impractical spiky armour and giant weapons from games: this is pre-industrial craftsmanship",
+      "Clean castle interiors with no soot, straw, mud or smell of use"
+    ],
+    "axes": {
+      "shape": "Heavy masonry with slight irregularity, timber framing, shingled roofs, octagonal towers; tools and weapons in correct proportion to their use (a longsword 1.1 m, a shield half body height); clothing in wool, linen, fur and leather cut to the climate; no straight line longer than a cart; everything handmade and asymmetric.",
+      "finish": "Materials by people: dense geometric ironwork for one, flowing leaf-like silver for another; buildings weathered, lichen in the joints, carvings half-worn; golden light, long shadows, volumetric shafts through forest and windows; layered atmospheric depth; moderate saturation; no bloom except the one magical light.",
+      "palette": [
+        "#E8DCC0",
+        "#2B2A24",
+        "#3F6B3A",
+        "#B08A3E",
+        "#8C2F2A",
+        "#5FB3D9"
+      ],
+      "type": "A calligraphic or uncial-inspired display for names, a sturdy text serif for body; runes only for inscriptions in the world; mixed case; text-serif numerals; map lettering in italic with small caps for regions; no geometric sans.",
+      "layout": "Landscape painting: the horizon low or high, a big sky, a small figure on a path; the eye led from foreground detail to a distant landmark; the title in a calm sky; 12% margin; banners and maps as frames.",
+      "motion": "Slow and weighty: banners on a 3–5 s wave, leaves stir, dust in shafts of light; creatures move with mass (ease-in-out, 400–600 ms); camera cranes and dollies like a film; slow dissolves; epic tempo, never snappy.",
+      "ui": "Parchment ground with dark ink serif at least 16 px; frames as carved wood or brass corners; buttons as banners or shield shapes; one gold accent for the active state; hover lights an edge like a torch; no glass panels, no neon; icons hand-drawn with a 1.5 px stroke."
+    },
+    "mood": [
+      "ancient",
+      "weighty",
+      "wondering"
+    ],
+    "make": [
+      "Shafts of light: three.js volumetric cone mesh with an additive fresnel shader (`alpha = pow(1 - dot(n, v), 3)`); dust sprites inside the cone; fog colour = sky colour; ACES, exposure 0.9.",
+      "Parchment UI: CSS `background: #e8dcc0` + an SVG `feTurbulence baseFrequency='0.05'` noise at 10% multiply; frames with `border: 3px double #8a6a2a`; ink text `#2b2a24`.",
+      "Banners: a plane with a vertex-shader wave `z = sin(x * 3 + t * 2) * 0.15 * x`; heraldry drawn to a canvas texture."
+    ],
+    "pairs": [
+      "pastoral-fantasy",
+      "baroque",
+      "art-nouveau"
+    ]
+  },
+  {
+    "id": "dark-fantasy",
+    "name": "Dark fantasy",
+    "label_vi": "Dark fantasy · kỳ ảo u ám",
+    "aliases": [
+      "grimdark",
+      "gothic fantasy",
+      "dark souls style",
+      "kỳ ảo tối",
+      "sword and sorcery"
+    ],
+    "family": "world",
+    "media": [
+      "graphic",
+      "3d",
+      "game",
+      "motion",
+      "ui",
+      "video"
+    ],
+    "origin": "Gothic fiction of the late 1700s and the dark romanticism of the 1800s, via Lovecraft and Moorcock's Elric (1961–), to 'grimdark' Warhammer (1987) and Dark Souls (2011).",
+    "idea": "A world where the triumph is long past: beauty survives only in ruins and ritual, the light is failing, and every ornament is a reminder of what was lost.",
+    "signatures": [
+      "Ruins of a higher civilisation: cathedrals, castles and statues half-swallowed by the land",
+      "Muted palette with one cold light source (moon, witch-fire, pale god rays); fire as the only warmth",
+      "Faded grandeur: tarnished gold, moth-eaten tapestries, oxidised bronze; armour with patina",
+      "Gothic ornament: pointed arches, gargoyles, reliquaries, candles, thorns and roots",
+      "Few people, many monuments; silence, fog and wind; a sense of ritual and curse"
+    ],
+    "avoid": [
+      "Blood and skulls as decoration: the cliché; dread comes from emptiness and history, not gore",
+      "Green 'evil' glow and red demon eyes; keep light sources motivated and few",
+      "Clean, well-lit 'medieval town' cheerfulness: this world is in decline",
+      "Cartoonishly huge weapons and spiked armour: the gear is real, old and repaired"
+    ],
+    "axes": {
+      "shape": "Architecture overgrown: Romanesque and Gothic masses with buttresses, pointed arches, broken spires; giant roots and thorns cracking masonry; statues of forgotten kings; weapons and armour historical, with 200 years of repairs (riveted patches, mismatched parts); organic corruption only at the edges.",
+      "finish": "Stone wet with moss in the joints, iron rusted to black, gold tarnished, wax and candle soot; cloth rotted; low-key light: one cold source (moon #9fb4c8) with warm fire pockets (orange #ff7a2a); dense fog, volumetric shafts, long shadows; no clean whites; 70% of the frame in shadow.",
+      "palette": [
+        "#0E1013",
+        "#3A3B3D",
+        "#A7A39A",
+        "#F07A2A",
+        "#6C86A8"
+      ],
+      "type": "Blackletter or uncial for names, a high-contrast serif for lore; engraved Roman capitals on stone; runes for the old faith; small caps; oldstyle numerals; type carved or burned, never glowing.",
+      "layout": "Symmetrical monumental framing: a cathedral facade, a gate, a throne; the figure tiny at the lower third; one light source off-axis; 40% of the frame in darkness; a long vertical composition; text on stone or aged vellum.",
+      "motion": "Slow and weighty: cloth and hair on a 4–6 s drift, fog rolls, candles flicker (random 80–120 ms); characters heavy, with slow wind-ups (600–1200 ms) and a hard hit; slow camera orbit; fades to black; funereal tempo with bursts.",
+      "ui": "Dark stone panels with tarnished gold rules; off-white serif text; bars and meters as metal with a candle glow; the one accent for danger; hover raises candle light 10%; no cyan; minimum 14 px; glyphs and icons hand-drawn with hard edges."
+    },
+    "mood": [
+      "somber",
+      "ancient",
+      "doomed"
+    ],
+    "make": [
+      "Low-key light: three.js one `DirectionalLight #9fb4c8` (intensity 1.2) + a warm point light flickering (`intensity += noise * 0.15`), ambient 0.05, fog `#0e1013`, ACES; AO on stone edges; roughness 0.9.",
+      "Fog: layered sprite planes with a `feTurbulence` cloud alpha; additive light shafts; `MeshPhysicalMaterial` tarnished gold (color #8a6a2a, metalness 1, roughness 0.5).",
+      "UI: `background: linear-gradient(#1c1c1e, #0e1013)` + a 1 px `#8a6a2a` rule; hover `text-shadow: 0 0 4px rgba(240,122,42,.3)`; ember particles on canvas at 12 per second."
+    ],
+    "pairs": [
+      "noir",
+      "baroque",
+      "blackletter"
+    ]
+  },
+  {
+    "id": "pastoral-fantasy",
+    "name": "Pastoral fantasy",
+    "label_vi": "Kỳ ảo thôn dã · pastoral fantasy",
+    "aliases": [
+      "cozy fantasy",
+      "pastoral",
+      "rural fantasy",
+      "kỳ ảo thôn dã",
+      "ghibli like"
+    ],
+    "family": "world",
+    "media": [
+      "graphic",
+      "3d",
+      "game",
+      "motion",
+      "ui",
+      "video"
+    ],
+    "origin": "The Shire in Tolkien (1937), pastoral poetry and painting since antiquity, and Studio Ghibli's rural films of the 1980s–90s (My Neighbour Totoro, 1988).",
+    "idea": "Magic small enough to live beside: a countryside where the extraordinary is domestic (a spirit in the stove, a talking cat), the work is seasonal and nothing threatens the harvest.",
+    "signatures": [
+      "Rural life drawn in detail: fields, hedges, wells, bread, laundry, beekeeping; work as ritual",
+      "Small local spirits and creatures in the home and landscape; no dark lord",
+      "Soft light of early morning or late afternoon; tall grasses moving; clouds",
+      "Hand-made everything: crockery, baskets, thatch, patched clothes; village scale",
+      "Distance, longing and a train or a road to elsewhere; one journey, mostly on foot"
+    ],
+    "avoid": [
+      "Epic battles and chosen ones: the cliché of 'fantasy'; this is low-stakes, everyday magic",
+      "Clean rounded 3D cuteness without material truth; wood, dirt and cloth must feel used",
+      "Sugar-sweet pastel with no shadow or weather; pastoral has rain, mud and winter",
+      "Medieval pageantry (castles, banners); this is the cottage, the field and the lane"
+    ],
+    "axes": {
+      "shape": "Rounded, low buildings with thatch and chimney smoke; tools in correct scale to hands; creatures soft and round with simple features; carts, bicycles and a small train; broad trees; winding paths; naturalistic proportions with gentle exaggeration (a rounder stove, a bigger cat); nothing spiky.",
+      "finish": "Materials used: weathered wood, tatami, linen, rice paper, clay, iron pots; grass dense with fine blades; dust and pollen; soft warm sun, hazy distance (aerial perspective), reflective water; hand-painted backgrounds with fine brush; muted but fresh colours; no gloss.",
+      "palette": [
+        "#EDE3C8",
+        "#3E3A2E",
+        "#8FAE5C",
+        "#D9825F",
+        "#7FA9C9"
+      ],
+      "type": "Friendly humanist sans or rounded serif; captions like a diary; hand-lettered shop signs; proportional numerals; no blackletter or display swords; titles simple in title case or lowercase.",
+      "layout": "A landscape with a low horizon and a large sky; the dwelling at a third; the road leading out of frame; foreground grass; 15% air; text in the sky area; round shapes, no hard verticals.",
+      "motion": "Grass on 2–4 s sine waves, clouds drifting across in 40 s, smoke rising; walking cycles with weight and pauses; characters hold still and blink; ease-in-out 300–500 ms; slow lateral pan; calm tempo at 12 fps for a hand-drawn feel.",
+      "ui": "Warm paper ground, dark brown text; buttons as wooden signs or cloth patches; hover raises a 2 px soft shadow; progress as a jar filling; icons of plants and food in flat colours with a thin dark outline; minimum 16 px; no glow."
+    },
+    "mood": [
+      "gentle",
+      "nostalgic",
+      "lived-in"
+    ],
+    "make": [
+      "Grass: three.js instanced blades with a vertex-shader sway (`pos.x += sin(t * 1.5 + wpos.z) * 0.08 * uv.y`); aerial perspective: fog in a warm sky colour; toon materials with 3 steps for characters.",
+      "Hand-painted sky: `feTurbulence baseFrequency='0.01'` → `feDisplacementMap` on cloud shapes; painted paper ground `#ede3c8` with a 5% noise; haze as a warm `screen` layer at 10%.",
+      "UI: `background: #ede3c8; color: #3e3a2e; border: 2px solid #3e3a2e; border-radius: 10px`; hover `translateY(-2px)` 200 ms by WAAPI."
+    ],
+    "pairs": [
+      "high-fantasy",
+      "cottagecore",
+      "cozy"
+    ]
+  },
+  {
+    "id": "post-apocalyptic",
+    "name": "Post-apocalyptic",
+    "label_vi": "Hậu tận thế · sau thảm hoạ",
+    "aliases": [
+      "apocalypse",
+      "wasteland",
+      "mad max style",
+      "hậu tận thế",
+      "after the end"
+    ],
+    "family": "world",
+    "media": [
+      "graphic",
+      "3d",
+      "game",
+      "motion",
+      "ui",
+      "video",
+      "photo"
+    ],
+    "origin": "Nuclear-age fiction of the 1950s–60s and the wasteland road of Mad Max 2 (1981): scavenged and improvised technology, survival at the end of supply chains.",
+    "idea": "A world after the supply chain: everything is scavenged, repurposed and running out; the landscape shows what ended, and people survive by repair, trade and movement.",
+    "signatures": [
+      "Improvised machines: welded plates, mismatched parts, exposed engines, spikes, rolls of wire and jerry cans",
+      "Remains of the old world as landmarks: rusted signs, bridges, tanks, dead cities half-buried",
+      "Dust, rust and sun-bleached paint; sand drifting against concrete; sparse vegetation",
+      "Scarcity economics: fuel, water and ammunition as currency; everything carried, nothing wasted",
+      "Clothing as armour of leather, tyres, scrap, goggles and rags; dust on everything"
+    ],
+    "avoid": [
+      "Random grunge: every broken object must tell how it broke and how it is still used",
+      "Cities with bright neon or working screens: there is no grid; power is local (generators, solar, biofuel)",
+      "The desert as a default; the apocalypse has many climates (swamp, snow, ash forest, flooded city)",
+      "Zombie clichés as the only danger; survival is the drama"
+    ],
+    "axes": {
+      "shape": "Vehicles low and wide with exposed wheels, roll cages, superchargers and plates welded at angles; tools made from other tools (a shovel with a car spring); buildings as shells with tarps and patched roofs; people carrying packs; everything with a visible history of repair.",
+      "finish": "Rust stages (orange to black), sun-bleached paint, chalky plastic, sand-blasted glass, cracked leather, dried oil; a dusty yellow or pale grey sky; hard flat light with no reflection; dust in the air; large readable textures; no clean surfaces, no gloss.",
+      "palette": [
+        "#B59A6A",
+        "#3A2E24",
+        "#7A3B2A",
+        "#8C8466",
+        "#D6C9A4"
+      ],
+      "type": "Stencilled military and typewriter, hand-painted signs, mismatched letters scavenged from other signs; caps; spray tags; stencilled numerals; no refined faces; practical labels (FUEL, WATER).",
+      "layout": "Wide and empty: 60% sky or ground; a machine or a ruin at a third; a tiny figure for scale; long horizons; text on a rusted plate; asymmetrical; a diagonal road or fence leading in.",
+      "motion": "Dry and mechanical: engines rumble (2–4 Hz shake), fabric snaps, dust plumes drift; windmills turn unevenly; handheld camera with slow drift; hard cuts; desolate tempo with bursts of speed; dust wipes.",
+      "ui": "Rusted plates and canvas; stencil caps; indicators as dials and warning lamps (one red); hover lights a lamp; no glass; no blue; text at least 14 px in a typewriter or stencil face; icons as cut plates."
+    },
+    "mood": [
+      "desolate",
+      "improvised",
+      "stubborn"
+    ],
+    "make": [
+      "Rust: three.js blend by a noise mask between paint and rust `#7a3b2a` (roughness 0.6 to 0.95); flat `HemisphereLight` sky `#d6c9a4` ground `#6a5a3a`; warm grey fog; no bloom.",
+      "Welded plates: `ExtrudeGeometry` with bevels at random angles; stencil decals as canvas textures in a stencil font; dust as `Points` with a `sin()` drift.",
+      "UI: `background: #3a2e24` + `repeating-linear-gradient` scratches at 6% + `border: 2px solid #8c8466`; `text-shadow: 1px 1px 0 #000`; hover `box-shadow: inset 0 0 0 2px #ff5a1a`."
+    ],
+    "pairs": [
+      "dieselpunk",
+      "brutalism",
+      "grunge"
+    ]
+  },
+  {
+    "id": "space-opera",
+    "name": "Space opera",
+    "label_vi": "Space opera · vũ trụ sử thi",
+    "aliases": [
+      "scifi epic",
+      "star wars style",
+      "galactic",
+      "vũ trụ",
+      "space fantasy"
+    ],
+    "family": "world",
+    "media": [
+      "graphic",
+      "3d",
+      "game",
+      "motion",
+      "ui",
+      "video"
+    ],
+    "origin": "Term coined in 1941 for the pulp magazines; the visual canon is Star Trek (1966), 2001 (1968), Star Wars (1977) and Dune (novel 1965).",
+    "idea": "A populated galaxy with history and politics: many civilisations, old empires and new frontiers, ships with names and crews, and a scale from cockpit to planet in one story.",
+    "signatures": [
+      "Several distinct civilisations, each with its own technology and dress; politics, trade and war between them",
+      "Ships as characters: named, lived in, with corridors, galleys and engine rooms; a small fighter in frame for scale",
+      "Planets as single vivid biomes (desert, ice, jungle) with a capital and a frontier; ringed gas giants and binary suns",
+      "Varied tone by design: myth, romance, fleet battles, bounty hunters, diplomacy",
+      "Technology that still has hand controls: sticks, throttles, holographic tables, comms chatter"
+    ],
+    "avoid": [
+      "Everything grey, chrome and sleek: the cliché of 'sci-fi'; civilisations differ in materials and silhouette",
+      "Empty space with one planet; a space opera is crowded with history and traffic",
+      "Megastructures without function; scale must be shown by something familiar (a cockpit, a moon)",
+      "Hard-science realism that kills the romance; here sound in space is fine"
+    ],
+    "axes": {
+      "shape": "Silhouettes per faction: republic (symmetry, domes, white), empire (triangles, dark, ribs), traders (asymmetry, pipes), aliens (organic, chitin); ships as arrows, birds, insects; planets with rings, moons and station constellations; interior scale contrast: a 1 m corridor opening into a 100 m hangar.",
+      "finish": "Metals with panel wear, scorch marks and squadron decals; alien materials: chitin, coral, bone, crystal; light: a star as hard key, planet-shine as fill, a nebula as background; deep blacks with one bloom source; atmosphere rims on planets; minimal space dust.",
+      "palette": [
+        "#0A0C18",
+        "#D8D9E0",
+        "#E0B34A",
+        "#B33A2E",
+        "#3F7FB8"
+      ],
+      "type": "Wide sans and chamfered display for ship names, condensed for stencils, mixed scripts per faction; large numerals on hulls; mission patches in a circular layout; caps; no grunge.",
+      "layout": "Planetary scale: a small ship against a large planet; a fleet as a diagonal; a planet in the lower third; negative space for stars; the title as a card at the lower left; three elements per frame at most.",
+      "motion": "Ships drift with inertia (ease-out 800–1200 ms), fighters bank with overshoot; planets rotate 1°/s; laser bolts instant; camera like a film (dolly, crane, snap zoom); cinematic tempo; wipes to black or a planet eclipse as transitions.",
+      "ui": "A HUD with chamfered panels, one accent per faction; telemetry labels; ship-name plates; hierarchy like mission patches; hover expands a bracket; states by colour swap (amber, red); minimum 13 px; no glass blur."
+    },
+    "mood": [
+      "vast",
+      "heroic",
+      "populated"
+    ],
+    "make": [
+      "Planet: three.js sphere with a noise-drawn canvas texture (biome bands), an atmosphere rim shader (`pow(1 - dot(n, v), 4)`, additive) and a `RingGeometry`; star as `DirectionalLight`, planet-shine as a `HemisphereLight` fill.",
+      "Ships: kitbash boxes + `ExtrudeGeometry` profiles; decals as canvas textures in a stencil font; wear as a noise mask on `roughnessMap`.",
+      "HUD: CSS `clip-path: polygon()` chamfered panels, 1 px borders, `text-shadow: 0 0 6px currentColor` only on active telemetry; bracket hover by an SVG corner set."
+    ],
+    "pairs": [
+      "sci-fi",
+      "cassette-futurism",
+      "hud-fui"
+    ]
+  },
+  {
+    "id": "folk-horror",
+    "name": "Folk horror",
+    "label_vi": "Folk horror · kinh dị dân gian",
+    "aliases": [
+      "pagan horror",
+      "rural horror",
+      "the wicker man style",
+      "kinh dị dân gian",
+      "folk horror"
+    ],
+    "family": "world",
+    "media": [
+      "graphic",
+      "3d",
+      "game",
+      "motion",
+      "video",
+      "photo"
+    ],
+    "origin": "British films The Wicker Man (1973), Witchfinder General (1968) and Blood on Satan's Claw (1971); the term was popularised in the 2010s.",
+    "idea": "The land keeps an older religion: an isolated community follows a calendar of sacrifices and customs the visitor does not understand, and the landscape itself is the altar.",
+    "signatures": [
+      "Rural landscape as ritual space: stone circles, wells, maypoles, cornfields, yew groves, paths with offerings",
+      "A community with its own calendar: May Day, harvest, solstice; processions, masks and folk costume",
+      "Crafts and symbols: corn dollies, wicker, rush lights, carved totems, knots; folk art, not Satanism",
+      "Daylight horror: bright sun, long golden light, overexposed fields; the threat is daylight and politeness",
+      "An outsider who misreads the customs; children and old people as the keepers"
+    ],
+    "avoid": [
+      "Hollywood Satanism (pentagrams, inverted crosses, black candles): the cliché; folk horror is pagan, agrarian and communal",
+      "Blood, jump scares and monsters shown; the dread is in the ordinary and the agreed",
+      "Dark fog on every shot; daylight is more frightening",
+      "Invented 'ancient' runes; use real folk-art motifs from the region the story is set in"
+    ],
+    "axes": {
+      "shape": "Pre-industrial forms: thatch and timber, dry-stone walls, standing stones, carved wood; handmade tools and costumes; a mask with a simple geometric face (hobby horse, animal skull); processional objects: poles, effigies, hoops; the circle as the governing shape; the symmetry of ritual; ancient field boundaries across the land.",
+      "finish": "Natural materials: straw, rushes, wool, hemp, bone, wood, iron; everything woven, tied and hand-cut; light: bright overcast or harsh summer sun, golden hour; long shadows; greens, ochres, bone white and one blood red; 16 mm grain; no gloss, no neon.",
+      "palette": [
+        "#E6DDC4",
+        "#2C2A22",
+        "#5C6B3C",
+        "#B48A3C",
+        "#A32E24"
+      ],
+      "type": "Rustic serif or handwritten lettering, hand-cut wooden letters; shop and pub signs; folklore text in a text serif; oldstyle numerals; modern sans only on the outsider's car and documents.",
+      "layout": "Centred and frontal for ritual scenes (procession, circle); a wide landscape with the community as a small group; close-ups of hands, knots and offerings; one vertical maypole; the title as a painted inn sign.",
+      "motion": "Processional: a steady 4/4 walking tempo, cloth and straw in a slow wind; static camera and slow push; faces held; jump cuts at ritual beats; clock and calendar as transitions; measured tempo, then one fast burst.",
+      "ui": "If interactive: a worn-paper ground with ink; controls as wooden tags or stamped labels; one red for warnings; hover underlines with a hand rule; minimum 15 px; no glow; icons as carved symbols in a 1.5 px line."
+    },
+    "mood": [
+      "uncanny",
+      "agrarian",
+      "ritualistic"
+    ],
+    "make": [
+      "16 mm look: canvas grain at 8%, `filter: saturate(0.9) contrast(1.1) sepia(0.2)`, 18 fps with `steps(18)`, a 1 px gate-weave sine `translate`; halation as soft bloom on highlights.",
+      "Landscape: three.js warm-cream `Fog`, a low `DirectionalLight #ffd6a0` with long shadows; straw and wool at roughness 1; trees as instanced planes; no glossy skybox.",
+      "Ritual circle: SVG geometry (circle, spokes) drawn on in 1200 ms linear; procession via `offset-path: path()` on a group of figures."
+    ],
+    "pairs": [
+      "pastoral-fantasy",
+      "dark-fantasy",
+      "historical-realism"
+    ]
+  },
+  {
+    "id": "western",
+    "name": "Western",
+    "label_vi": "Western · cao bồi Miền Tây",
+    "aliases": [
+      "wild west",
+      "cowboy",
+      "frontier",
+      "cao bồi",
+      "miền tây"
+    ],
+    "family": "world",
+    "media": [
+      "graphic",
+      "3d",
+      "game",
+      "motion",
+      "video",
+      "photo"
+    ],
+    "origin": "The American frontier of 1865–1890 mythologised by Western films from The Great Train Robbery (1903), through John Ford and the spaghetti westerns of the 1960s.",
+    "idea": "A thin line of law across a wide land: small settlements of wood and canvas under a big sky, cattle and railroads as the new economy, and every man armed because the sheriff is a day's ride away.",
+    "signatures": [
+      "Wide horizons, low buildings of unpainted timber and canvas; a single street with a water trough and hitching rails",
+      "Period gear: revolvers and lever-action rifles, saddles, boots, hats, dungarees, suspenders; everything practical and worn",
+      "New technology arriving: the railroad, telegraph, barbed wire, photography; conflicts over land and water",
+      "Indigenous nations, Mexican and Chinese communities as real presences, not scenery",
+      "Light: hard sun, dust, wind, long shadows at dawn and dusk; night by campfire and kerosene"
+    ],
+    "avoid": [
+      "Everyone in a black hat and a duel at noon: the cliché; most violence is slow, improvised and regrettable",
+      "Desert everywhere: the West ranges from plains and rivers to mountains and forest; the landscape should be specific",
+      "Clean costumes and a saloon full of piano and cards; add work, mud, cattle, repair and heat",
+      "Stereotyped 'Indians' and whooping; depict nations with their own dress, politics and period"
+    ],
+    "axes": {
+      "shape": "Buildings as plain boxes with false fronts and porches; boardwalks, a water tower, windmills, corrals; wagons with canvas hoops; saddles, tack and harness with buckles and straps; revolvers with correct mechanics; clothes loose and sun-faded; everything built by local carpenters.",
+      "finish": "Sun-bleached wood, dust on everything, sweat-stained felt, worn leather, oxidised metal, rope fibres; a haze of dust; hard direct sun, deep shadows, a warm bounce off the ground; a pale blue to white sky; night: campfire orange and deep blue.",
+      "palette": [
+        "#D9C39A",
+        "#3B2A1E",
+        "#8A5A2E",
+        "#5B6B4A",
+        "#B23A2A"
+      ],
+      "type": "Wood type and slab serifs for posters and 'WANTED' sheets; hand-painted signs; ornate Victorian lettering for the general store; telegraph mono; slab numerals; all caps; no modern sans.",
+      "layout": "A wide landscape with the horizon at the lower third; a rider small in the frame; the street in one-point perspective with the sun at the end; a close-up of hands and leather; a poster-like composition with a big title.",
+      "motion": "Weighty: horses at a 4-beat walk, wagon wheels with axle noise; cloth and dust in the wind; static camera or slow pan; hard cuts; a draw in 400 ms ease-in; laconic tempo with sudden bursts; heat shimmer.",
+      "ui": "Wanted-poster panels on aged paper with wood-type caps; buttons as stamped or carved wood with a 2 px inset; states by a red 'PAID' stamp or a punched hole; hover: a pen underline; text at least 15 px; icons in a roped 2 px line."
+    },
+    "mood": [
+      "laconic",
+      "sun-baked",
+      "frontier"
+    ],
+    "make": [
+      "Dust and heat: three.js warm `Fog #d9c39a`, a sprite dust layer with noise textures, heat shimmer as a `sin()` warp in a post shader; sun `DirectionalLight #fff0d0` with long shadows.",
+      "Aged paper: `background: #d9c39a` + `feTurbulence` noise at 8% multiply + a radial vignette; wood type via a slab serif with `letter-spacing: 0.05em` and a slight `rotate(-1deg)`.",
+      "Wanted poster: `border: 3px double #3b2a1e`, 'WANTED' in 48 px slab caps, the reward in a bold line; a stamp as a rotated `3px solid #b23a2a` ring at 60% opacity."
+    ],
+    "pairs": [
+      "historical-realism",
+      "slab-serif",
+      "post-apocalyptic"
+    ]
+  },
+  {
+    "id": "historical-realism",
+    "name": "Historical realism",
+    "label_vi": "Tả thực lịch sử · tái hiện giai đoạn",
+    "aliases": [
+      "period accurate",
+      "period drama",
+      "historical accuracy",
+      "tả thực lịch sử",
+      "living history"
+    ],
+    "family": "world",
+    "media": [
+      "graphic",
+      "3d",
+      "game",
+      "motion",
+      "video",
+      "photo",
+      "type"
+    ],
+    "origin": "Museum reconstruction and living history, and period-accurate film design such as Barry Lyndon (1975); games followed with Kingdom Come: Deliverance (2018).",
+    "idea": "A specific year and place built from evidence: clothing, tools, light sources and dirt of the period are correct, and nothing anachronistic is visible on camera.",
+    "signatures": [
+      "One documented date and place: every object, garment and word checked against the record",
+      "Pre-modern light only: fire, candles, oil lamps, the sun; darkness is real and pools of light small",
+      "Materials of the era: hand-made irregularity, local materials, repair and reuse; nothing standardised",
+      "Class shown in cloth and shoes: the poor in few clothes, the rich in many layers; everyone wears them",
+      "Domestic dirt: mud, smoke, soot, sweat; the past is not a clean costume drama"
+    ],
+    "avoid": [
+      "Fantasy costumes, symmetrical machine-made armour and 'medieval' tunics from a fancy-dress shop: the cliché",
+      "Clean streets, white teeth and modern hairstyles; use the period's hygiene",
+      "Mixing decades of fashion and technology; set the year and stay within it",
+      "Modern body language and dialogue in period scenes"
+    ],
+    "axes": {
+      "shape": "Follow surviving artefacts: the cut of garments, the joinery of furniture, tools with local variants; the asymmetry of handwork; low ceilings and small windows before glass became cheap; the proportions of documents and coins; the human body with the period's posture and shoes.",
+      "finish": "Local materials: oak, lime plaster, wool, linen, iron, horn, tallow; surfaces uneven, repaired, patinated by hands; colours from dyestuffs of the period (madder, woad, weld, ochre) faded by use; candle and daylight only, warm with heavy falloff; no electric light, no modern paint.",
+      "palette": [
+        "#D8C8A4",
+        "#2B241D",
+        "#6B3A2A",
+        "#3E4A5C",
+        "#8C7A3A"
+      ],
+      "type": "Period-appropriate: blackletter or secretary hand for manuscripts, Roman capitals for inscriptions, the first printed faces for printed matter; lettering by status; numerals in the period's form; geometric sans only on hidden UI.",
+      "layout": "Like a genre painting: the room seen from a human eye height; a table with objects at a third; the light source in frame; foreground framing objects; nothing theatrical; labels in a modern sans outside the image.",
+      "motion": "Natural and slow: candle flicker (random 80 ms), smoke, fabric with real weight; gestures of the period (bows, hat-lifting); a fixed camera or slow dolly; no speed ramps; the tempo of conversation.",
+      "ui": "Separate the interface from the scene: a modern sans on a dark translucent panel, or parchment only if it is diegetic; high contrast, minimum 15 px; one accent; icons as line drawings of period objects."
+    },
+    "mood": [
+      "evidence-based",
+      "textured",
+      "sober"
+    ],
+    "make": [
+      "Candlelight: three.js point lights with real falloff (`decay 2`), warm `#ffb46a`, a flicker noise; ambient under 0.05; exposure 1.2 for a low-light camera look; grain as 400 ISO in a post shader.",
+      "Handmade surfaces: `feTurbulence`-derived normal maps for plaster and wood, roughness 0.8–0.95; cloth with a woven `normalMap`; no clean edges (1 mm bevel).",
+      "Parchment UI: `background: #d8c8a4` with noise at 6%; ink `#2b241d`; labels in a humanist serif with lining figures."
+    ],
+    "pairs": [
+      "renaissance",
+      "baroque",
+      "western"
+    ]
+  },
+  {
+    "id": "vaporwave",
+    "name": "Vaporwave",
+    "label_vi": "Vaporwave · hoài niệm số",
+    "aliases": [
+      "vapourwave",
+      "vaporwave aesthetic",
+      "mallsoft",
+      "hoài niệm số",
+      "windows 95 art"
+    ],
+    "family": "world",
+    "media": [
+      "graphic",
+      "motion",
+      "ui",
+      "3d",
+      "video",
+      "type"
+    ],
+    "origin": "An internet music and visual aesthetic from the early 2010s (Macintosh Plus's Floral Shoppe, 2011): slowed 1980s pop, Windows 95 dialogs, Greek busts, dead malls.",
+    "idea": "Nostalgia for a consumer future that never happened: the smooth surfaces of 1980s–90s commerce, classical statues, early computing and tropical kitsch, slowed down and emptied of people.",
+    "signatures": [
+      "A palette of pink, teal, lavender and chrome gradients on flat or gridded planes",
+      "Classical sculpture (Greek busts, colonnades) mixed with dolphins, palms, orchids, grids and sunsets",
+      "Retro-computing: Windows 95 dialogs, pixel cursors, loading bars, system fonts, katakana commerce copy",
+      "Empty consumer spaces: malls, lobbies, elevators, pools, airports with no people; a slowed, humid stillness",
+      "Collage logic: things float without shadows on a gradient; scale is wrong; nothing explains itself"
+    ],
+    "avoid": [
+      "Cyberpunk neon and rain: the cliché when mixing with 'retro future'; vaporwave is bright, dry and slow",
+      "Random 'aesthetic' clutter with no period logic; keep to 1985–1995 commerce and computing",
+      "Fast motion and hard cuts; the tempo is sedated, looping, half-speed",
+      "Mistaking it for synthwave: no muscle cars, no grid mountains, no magenta sunsets"
+    ],
+    "axes": {
+      "shape": "Smooth consumer objects: bezel-less monitors, water bottles, sports cars, airbrushed figures; busts and columns as soft chrome 3D renders; geometric grids on the floor; spheres and triangles as defaults; everything a clean primitive or a scan, no handmade irregularity.",
+      "finish": "Chrome and pastel gradients, a glossy plastic sheen, a soft haze; everything lit evenly with no shadows (ambient); gradients from pink to teal; the look of a low-res 3D render from 1995 with a VHS blur; faint bloom; airbrushed.",
+      "palette": [
+        "#F6EEF9",
+        "#2D2B55",
+        "#FF71CE",
+        "#01CDFE",
+        "#B967FF"
+      ],
+      "type": "System UI and pixel fonts of Windows 3.1 and 95 (MS Sans Serif-like), Chicago/Charcoal-like on the Mac; katakana and Latin mixed; small all-caps brand text; tiny anti-aliased serif for menus; system numerals; a Windows 95 label drop shadow only.",
+      "layout": "Centred or symmetrical floating objects on a gradient or a grid plane; a Windows dialog as the composition frame; the horizon in the middle; objects overlapping without contact shadows; lots of air; one bust as the anchor.",
+      "motion": "Sedated and looping: slow 8–20 s rotations, half-speed pans, 10 fps glitches on a loop; VHS dissolves; a 1 Hz cursor blink; scroll like a conveyor; ambient tempo; no spring, no bounce.",
+      "ui": "For full interfaces use y2k-web or frutiger-aero; here a diegetic desktop: bevelled buttons (2 px, light top-left, dark bottom-right), grey #c0c0c0 chrome, a navy-to-purple title bar, system font, a pixel cursor; everything legible, nothing glassy."
+    },
+    "mood": [
+      "nostalgic",
+      "sedated",
+      "artificial"
+    ],
+    "make": [
+      "Windows chrome: `border: 2px solid; border-color: #fff #404040 #404040 #fff; background: #c0c0c0` and a `linear-gradient(90deg, #000080, #1084d0)` title bar; a Tahoma-like 11 px font; `-webkit-font-smoothing: none` for aliased text.",
+      "Chrome letters: `background: linear-gradient(180deg, #e0e0e0 0, #707070 40%, #f0f0f0 50%, #505050 100%)` with `background-clip: text`; pastel ground `linear-gradient(180deg, #ffc6ff, #9df3ff)`.",
+      "VHS: draw the frame to canvas with `filter: blur(0.6px) saturate(1.3)`, add 3 px scanlines and a 4 px chroma offset (shifted red and blue copies in `screen`)."
+    ],
+    "pairs": [
+      "y2k-web",
+      "frutiger-aero",
+      "art-deco"
+    ]
+  },
+  {
+    "id": "synthwave-outrun",
+    "name": "Synthwave / outrun",
+    "label_vi": "Synthwave · outrun thập niên 80",
+    "aliases": [
+      "outrun",
+      "retrowave",
+      "synth wave",
+      "80s neon",
+      "retro thập niên 80"
+    ],
+    "family": "world",
+    "media": [
+      "graphic",
+      "motion",
+      "ui",
+      "3d",
+      "video",
+      "type"
+    ],
+    "origin": "Synthwave music from the mid-2000s and the film Drive (2011); visuals from 1980s VHS covers, arcade titles, Miami Vice (1984–89) and the Sega game Out Run (1986).",
+    "idea": "The 1980s remembered as a night drive: a car, a horizon with a striped sun, chrome and neon, and a sense of speed and longing; the future as it looked from 1986.",
+    "signatures": [
+      "A horizon with a huge sun banded by horizontal stripes, over a reflective grid plain",
+      "Chrome or neon-outlined lettering with a gradient and a perspective tilt",
+      "Night palette: black or deep purple ground, magenta, cyan and orange; palm silhouettes; wireframe mountains",
+      "1980s product design: wedge sports cars, cassette decks, arcade cabinets, VHS tapes, leather jackets",
+      "Grain, scanlines and a slightly soft VHS focus on everything"
+    ],
+    "avoid": [
+      "Sunset grid + chrome text on everything: the cliché; the look is a whole period world, not one poster",
+      "Mixing in vaporwave's busts and Windows dialogs; keep the drive, the car and the night",
+      "Clean vector edges with no grain; the medium is a worn VHS tape",
+      "Bloom everywhere; only the neon and the sun bloom"
+    ],
+    "axes": {
+      "shape": "Wedge-shaped cars with pop-up lights and wide rear tyres, cassette decks with big buttons, arcade cabinets with a marquee, VHS boxes with airbrush art; lettering as a physical sign (extruded, chrome); palms and pyramids; one-point perspective with the vanishing point in the lower third.",
+      "finish": "Chrome with a magenta-to-cyan gradient, matte black ground, glossy car paint with a highlight sweep, neon tubes with a hard core and a soft halo; VHS grain, scanlines, soft focus and slight chroma bleed; a sun with a gradient and horizontal gaps; reflections on a wet black floor.",
+      "palette": [
+        "#16091F",
+        "#F4F4F4",
+        "#FF2D95",
+        "#00E5FF",
+        "#FF9E1F"
+      ],
+      "type": "Chrome and neon display: an extended 1980s sans or a long-tailed script, extruded and reflected, with a horizontal-stripe gradient; italics; all caps; wide numerals; VHS-label small caps and a mono 'HI-FI STEREO' line.",
+      "layout": "One-point perspective: the horizon in the lower third, the sun centred, the car at a third, the title at the top in one line, a small tagline; symmetry broken by the car; big negative sky; 8% margin; poster logic.",
+      "motion": "Driving: the grid scrolls toward the camera at constant speed; the car bobs 1 px; palms pass in 4 parallax layers; the sun pulses slowly; lettering builds by a chrome sweep 800 ms; 100–118 bpm with slow dissolves; VHS glitch at cuts.",
+      "ui": "Keep it to titles and backdrops (see y2k-web for chrome controls): text on black in a wide sans; controls as cassette-deck buttons (rectangles, one amber light); hover sweeps the chrome gradient; one cyan and one magenta; body text never in neon; minimum 14 px."
+    },
+    "mood": [
+      "speed",
+      "nostalgia",
+      "night"
+    ],
+    "make": [
+      "Sun: `radial-gradient(circle at 50% 100%, #ff9e1f, #ff2d95 60%)` masked by a `repeating-linear-gradient` whose stripe gaps grow downward; grid: perspective lines under `rotateX(60deg)`, `background-position-y` animated.",
+      "Chrome text: `background: linear-gradient(#fff, #999 48%, #333 52%, #fff)` with `background-clip: text; color: transparent` + `text-shadow` extrusion; neon: `text-shadow: 0 0 4px #ff2d95, 0 0 12px #ff2d95`.",
+      "three.js: black floor `roughness 0.15` reflecting neon strips (env map), grid by `GridHelper` or a shader; VHS post: barrel distortion, chroma offset, scanlines, noise at 8%."
+    ],
+    "pairs": [
+      "vaporwave",
+      "vhs-analog",
+      "cinestill-800t"
+    ]
+  },
+  {
+    "id": "cottagecore",
+    "name": "Cottagecore",
+    "label_vi": "Cottagecore · đồng quê êm ấm",
+    "aliases": [
+      "cottage core",
+      "farmcore",
+      "countryside aesthetic",
+      "đồng quê",
+      "rustic idyll"
+    ],
+    "family": "world",
+    "media": [
+      "graphic",
+      "3d",
+      "game",
+      "motion",
+      "ui",
+      "photo",
+      "video"
+    ],
+    "origin": "Internet aesthetic named on Tumblr around 2018, mainstreamed in 2020; ancestors: Beatrix Potter (1902), Anne of Green Gables (1908) and Ghibli's Kiki (1989).",
+    "idea": "A romantic ideal of rural self-sufficiency: a cottage, a garden, baking and crafts, with a slower calendar; the work is real, the mud is swept and the weather is kind.",
+    "signatures": [
+      "The cottage and its garden: thatch or slate, climbing roses, a vegetable patch, a beehive, hens",
+      "Domestic crafts on show: sourdough, jam, crochet, embroidery, pressed flowers; a worn wooden table",
+      "Soft natural light through lace curtains, dust motes, steam from a kettle; warm wood and linen",
+      "A seasonal calendar: harvest, preserving, candles, wildflowers; the year as the narrative",
+      "Muted, slightly faded colours, floral prints, gingham, brass and copper; no plastic"
+    ],
+    "avoid": [
+      "A staged flat lay with no work: the cliché; cottagecore is about making, mending and harvesting, not shopping",
+      "A beige filter on everything; there is green, mud, blood from the kill and rain outside",
+      "Modern plastic, screens and branding; keep to hand tools and open fire",
+      "Confusing it with fairies and castles (that is pastoral-fantasy); this is our world, idealised"
+    ],
+    "axes": {
+      "shape": "Small low rooms with deep window sills, crooked beams and a dresser of mismatched china; tools with worn wooden handles; rounded hand-made irregularities; bunches of herbs, hanging copper; the figure in an apron with rolled sleeves; everything sized to hands.",
+      "finish": "Wood with patina, rumpled linen, copper polished only where hands touch, crazed ceramics; beeswax and flour dust; window light, warm (golden hour) and cool (overcast) alternating, soft shadows; shallow depth of field; muted colours, saturated only in berries and flowers.",
+      "palette": [
+        "#EFE6D4",
+        "#4B3B2E",
+        "#8E9B6A",
+        "#C97A5A",
+        "#B7A36A"
+      ],
+      "type": "Round serif or a delicate script for labels; handwritten recipe cards; shop-like painted lettering; small caps; oldstyle numerals; no condensed sans or display caps.",
+      "layout": "An interior table at a third with a window behind; a still-life with one hero object (a loaf, a cup); 20% air; a foreground vignette of herbs; exteriors: the cottage small under a large tree; text in a calm area.",
+      "motion": "Slow: steam curls over 2–4 s, curtains breathe over 5 s, dust motes drift, a kettle steams; hands with weight; a slow camera push; no quick cuts; ease-in-out 600–800 ms; the tempo of a long afternoon; gentle holds.",
+      "ui": "Warm paper ground, dark brown serif text at 16 px; buttons as wooden or fabric patches with a 2 px stitched border (dashed); hover lifts a 2 px shadow; icons as line drawings of plants and kitchen things; no gradients except a warm top light."
+    },
+    "mood": [
+      "cozy",
+      "domestic",
+      "nostalgic"
+    ],
+    "make": [
+      "Window light: three.js `RectAreaLight` warm `#ffe6c0` + a soft sky `HemisphereLight`; dust motes as `Points` with a slow sine drift; wood with a noise `roughnessMap`; ACES, exposure 1.0.",
+      "Paper and linen: `background: #efe6d4` + `feTurbulence type='fractalNoise'` at 5%; stitched border `border: 2px dashed #4b3b2e; outline: 1px solid #4b3b2e; outline-offset: 3px`; serif text.",
+      "Steam: sprite with a `feTurbulence` alpha texture rising 60 px over 3 s linear, opacity 0.3→0; curtain sway via a vertex-shader `sin()`."
+    ],
+    "pairs": [
+      "pastoral-fantasy",
+      "cozy",
+      "arts-and-crafts"
+    ]
+  },
+  {
+    "id": "dark-academia",
+    "name": "Dark academia",
+    "label_vi": "Dark academia · học đường u hoài",
+    "aliases": [
+      "dark academic",
+      "academia aesthetic",
+      "oxford style",
+      "học đường cũ",
+      "campus gothic"
+    ],
+    "family": "world",
+    "media": [
+      "graphic",
+      "3d",
+      "game",
+      "motion",
+      "ui",
+      "photo",
+      "type"
+    ],
+    "origin": "Tumblr aesthetic from around 2015; ancestors: The Secret History (1992), Dead Poets Society (1989) and the Gothic campuses of old British and American universities.",
+    "idea": "Knowledge as obsession: old universities with wood-panelled libraries, Latin and Greek, tweed and ink, where study is a romantic and dangerous pursuit and the building is older than its ideals.",
+    "signatures": [
+      "Gothic and neoclassical campuses: quadrangles, cloisters, wood-panelled libraries, leaded windows, clock towers",
+      "Objects of study: leather-bound books, fountain pens, ink-stained fingers, annotated margins, candle stubs, maps",
+      "Tweed, wool, corduroy, Oxford shirts, long coats; gold-rimmed glasses; one elegant ring",
+      "Light: cold grey mornings outside, warm lamp pools on desks; dust; rain on leaded glass",
+      "A melancholy, competitive undertone; secrets, secret societies, an old crime; no phones in the frame"
+    ],
+    "avoid": [
+      "Just a brown filter and a blazer: the cliché; the style is about intense study and its cost",
+      "Decorative Latin mottos and random Greek busts with no meaning; every quote should be real and relevant",
+      "Modern gadgets, bright saturated colours, hoodies and lanyards",
+      "Clean new notebooks; the objects are worn, gifted, inherited and written in"
+    ],
+    "axes": {
+      "shape": "Heavy architecture: stone mullions, carved bosses, panelled doors with brass; mahogany and green leather furniture; books with gilded spines and deckled edges; the figure in a long coat with a satchel; everything with 150 years of repair; a grand, cold interior scale.",
+      "finish": "Oiled mahogany, worn leather, tarnished brass, foxed paper, soot-blackened granite and sandstone, velvet; low-key warm desk lamps against cold grey window light, dust in shafts; rain; muted browns, greens, greys and a little oxblood; film grain.",
+      "palette": [
+        "#D9C9A8",
+        "#1F1B17",
+        "#4A3728",
+        "#38483A",
+        "#8A2E2A"
+      ],
+      "type": "High-contrast serif (Didone or old-style) for titles, italic for quotations; small caps for Latin; handwritten annotations in brown ink; oldstyle numerals; typewriter for notes; geometric sans only for hidden UI.",
+      "layout": "Symmetrical and monumental: a quad or a library aisle in one-point perspective; a desk from above with objects at a third; stacked books; the figure small under an arch; text as an engraved inscription or a title page.",
+      "motion": "Measured: a slow dolly down an aisle, pages turn in 400 ms, dust settles, candle flicker at random; rain streaks; characters walk with purpose, coats swinging; ease-in-out 500–800 ms; dissolves; the tempo of a lecture with a secret.",
+      "ui": "Dark academia only for atmosphere and headings; body UI in a readable serif on a cream ground; buttons as book-plate rectangles with a 1 px rule; hover adds an ink underline; focus as a brass ring; minimum 15 px; no glass."
+    },
+    "mood": [
+      "scholarly",
+      "melancholy",
+      "clandestine"
+    ],
+    "make": [
+      "Low-key lamp: three.js point light warm `#ffc98a` (decay 2) near a desk, ambient 0.03, cold window `DirectionalLight #8fa0b8`; fog `#1a1c20`; ACES exposure 0.85; grain in post.",
+      "Paper and ink: `background: #d9c9a8` + `feTurbulence` noise at 6%; a Didone title in `#1f1b17`, italic quotes in a text serif; Latin in `font-variant: small-caps`.",
+      "Rain on glass: canvas streaks with `blur(1px)` and a slow `translateY`; candle flicker: WAAPI on `filter: brightness()` in random 80–140 ms steps."
+    ],
+    "pairs": [
+      "historical-realism",
+      "didone-display",
+      "noir"
+    ]
+  },
+  {
+    "id": "dreamcore",
+    "name": "Dreamcore / weirdcore",
+    "label_vi": "Dreamcore · mơ màng, lạc chỗ",
+    "aliases": [
+      "weirdcore",
+      "liminal spaces",
+      "backrooms style",
+      "dream core",
+      "lạc chỗ"
+    ],
+    "family": "world",
+    "media": [
+      "graphic",
+      "3d",
+      "game",
+      "motion",
+      "ui",
+      "video",
+      "photo"
+    ],
+    "origin": "Internet aesthetics from around 2020 (Tumblr, Reddit, TikTok): liminal-space photos, the Backrooms (2019), early-2000s digital cameras, clip art and surreal collages.",
+    "idea": "Places that feel remembered rather than real: familiar rooms and corridors emptied of people, lit by nothing in particular, rendered with the cameras and clip art of childhood; comfort and unease at once.",
+    "signatures": [
+      "Liminal spaces: empty halls, pools, staircases, playgrounds, hotel corridors, offices with no people",
+      "Early-2000s digital-camera look: low resolution, flash, overexposure, a 4:3 frame, a date stamp",
+      "Childhood iconography misplaced: clip-art suns, balloons, smileys, cartoon eyes, floating text; surreal scale",
+      "Recurring symbols: an eye, a door, a window, clouds, grass, a TV, a checkered floor; repeated without reason",
+      "A flat light with no source; saturated yet washed colours; everything slightly too clean or too empty"
+    ],
+    "avoid": [
+      "Random eyes and VHS filters as 'weirdcore': the cliché; the unease comes from recognisable space made vacant",
+      "Horror monsters and gore; dreamcore is uncanny, not a slasher",
+      "High production polish; the medium is a cheap camera, a bad render or a collage",
+      "Random juxtaposition with no memory anchor; use real places from childhood (a school, a pool, a grandparent's hall)"
+    ],
+    "axes": {
+      "shape": "Architecture as remembered: long corridors, low ceilings, doorways and stairs that go nowhere, pools with no exits, a slide in a field; primitives and simple geometry; proportions slightly wrong (a ceiling too low, a hall too long); objects as clip art and early 3D primitives (spheres, checker planes).",
+      "finish": "Flat, sourceless light with few shadows; colours saturated yet pastel in the mid tones; low-res textures (bilinear upscaled), dithering, a 640x480 look; flash overexposure and digital noise; a slight blur; no depth of field; no realistic material detail.",
+      "palette": [
+        "#DDE6EA",
+        "#2C2C30",
+        "#7CC6E8",
+        "#F2C94C",
+        "#F28CA6"
+      ],
+      "type": "System fonts and pixel text of 1995–2005 (Tahoma, MS Sans, Chicago-like), small and aliased; lowercase or SHOUTING CAPS with no logic; a date stamp '03/14/2003' in a corner; no display typography.",
+      "layout": "Centred and symmetrical (a corridor, a pool) or a lone object in a vast field; a 4:3 frame; the horizon in the middle; lots of empty space; text in the sky; objects float; nothing overlaps unless by collage.",
+      "motion": "Slow droning loops: a 20–60 s camera drift, 10–15 fps like a cheap camera; clouds loop; an eye blinks once; hard cuts or a 2-frame glitch as transitions; no easing; the tempo of a dream or a screensaver.",
+      "ui": "Recreate 1995–2005 software: grey bevels, a Tahoma-like 11 px font, a pixel cursor, a window with a title bar; one strange element (an eye, a cloud) as a cursor or icon; text legible (minimum 13 px) even if aliased; no modern shadows."
+    },
+    "mood": [
+      "uncanny",
+      "nostalgic",
+      "liminal"
+    ],
+    "make": [
+      "Low-res: render at 320x240 into a canvas and upscale with `image-rendering: pixelated`; flash: a white `radial-gradient` at 20% in `screen`; noise: `feTurbulence baseFrequency='0.9'` at 10%.",
+      "3D: three.js `MeshLambertMaterial` flat colours, no shadows, `AmbientLight 1.0`; checker floor via `CanvasTexture`; `renderer.setPixelRatio(0.5)`; fog in the sky colour.",
+      "Date stamp: 12 px mono in orange `#f2c94c` bottom-right; window chrome: 2 px CSS bevels on `#c0c0c0`; slow drift: WAAPI `translate` over 30 s linear."
+    ],
+    "pairs": [
+      "y2k-web",
+      "vaporwave",
+      "surrealism"
+    ]
+  }
+]

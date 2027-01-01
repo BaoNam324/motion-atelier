@@ -4,3 +4,4 @@ __pycache__/
 .env*
 .DS_Store
 new-studies/
+skills/motion-atelier/assets/styles/*.part*.json

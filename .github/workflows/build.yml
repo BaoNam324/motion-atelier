@@ -1,0 +1,59 @@
+# Generated files come from the catalog and the tools: rebuild them on GitHub, run the tests, commit the result.
+# A release may also arrive as base64 chunks on an import/* branch (see tools/expand_payload.py).
+name: Build and import
+on:
+  push:
+    branches: [main, "import/*"]
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Is the import payload complete?
+        if: startsWith(github.ref, 'refs/heads/import/')
+        id: gate
+        run: |
+          if [ -f payload/LAST ]; then echo "ready=yes" >> "$GITHUB_OUTPUT"; else echo "waiting for the last chunk"; fi
+      - name: Expand the import payload onto main
+        if: steps.gate.outputs.ready != 'no' && startsWith(github.ref, 'refs/heads/import/')
+        run: |
+          mkdir -p /tmp/payload
+          cp -r payload/. /tmp/payload/ && cp tools/expand_payload.py /tmp/expand_payload.py
+          git checkout -B main origin/main
+          python3 /tmp/expand_payload.py /tmp/payload
+      - name: Rebuild atlas, colour index and bundle
+        if: steps.gate.outputs.ready != 'no'
+        run: |
+          python3 tools/build_atlas.py
+          python3 tools/build_catalog_svg.py
+          python3 tools/bundle.py
+      - name: Tests
+        if: steps.gate.outputs.ready != 'no'
+        run: python3 tests/check.py
+      - name: Commit
+        if: steps.gate.outputs.ready != 'no'
+        run: |
+          git add -A
+          if git diff --cached --quiet; then echo "nothing to commit"; exit 0; fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Motion Atelier 2: 190 real styles, slop audit, studio and palette tools, atlas and MIT licence
+
+- Style catalog in nine families with origin, idea, signatures, avoid, seven axes, mood, pairs and code hints
+- slop_audit.py with 23 tells, palette.py, styles.py and studio.py v2 (explore, spark, learn, history, forget)
+- Generated style atlas, README colour index and single-file bundle
+- Ten reference guides, a rewritten SKILL.md, English README, tests and fixtures
+
+Co-Authored-By: Z CLI <noreply@z.ai>"
+          git push origin HEAD:main
+          if [ "${GITHUB_REF#refs/heads/import/}" != "${GITHUB_REF}" ]; then
+            git push origin --delete "${GITHUB_REF#refs/heads/}" || echo "import branch already gone"
+          fi

@@ -1,0 +1,1019 @@
+[
+  {
+    "id": "didone-display",
+    "name": "Didone display",
+    "label_vi": "Didone · Bodoni, Didot",
+    "aliases": [
+      "didone",
+      "bodoni",
+      "didot",
+      "modern face",
+      "chữ sang trọng",
+      "chữ bodoni"
+    ],
+    "family": "type",
+    "media": [
+      "type",
+      "graphic",
+      "ui",
+      "motion"
+    ],
+    "origin": "Didone ('modern') romans: Firmin Didot in Paris from 1784 and Giambattista Bodoni at Parma from the 1790s; stroke contrast and hairline serifs pushed to the limit.",
+    "idea": "Contrast pushed to the limit: thick verticals, hairline horizontals, unbracketed hairline serifs, a vertical axis and strict even spacing; the page looks engraved and formal.",
+    "signatures": [
+      "Extreme contrast between thick stems and hairline thins (up to 1:15)",
+      "Hairline, unbracketed, horizontal serifs as if ruled",
+      "Vertical stress and closed apertures; narrow, even-width letters",
+      "Ball terminals on a, c, f, r, j; a cold architectural regularity",
+      "Tight even spacing and large counters; needs size and white paper"
+    ],
+    "avoid": [
+      "Setting it at text size or on low-resolution screens: hairlines vanish below 24 px",
+      "White didone on black at large sizes: the hairlines disappear; use black on white or a heavier weight",
+      "Mixing with a second high-contrast display face; pair with a neutral text face"
+    ],
+    "axes": {
+      "shape": "Surrounding form language: flat and architectural. Rectangular crops, hairline rules (0.5–1 px), thin frames, large empty white areas, images in one column; no rounded illustration, no texture. In 3D, letters extruded with sharp edges and flat faces, polished like engraving, no bevel.",
+      "finish": "Ink on smooth coated paper, sharp and high contrast; solid black or one dark colour; no texture, no shadow; foil or embossing only on covers. On screen: crisp antialiasing, no text shadows.",
+      "palette": [
+        "#FFFFFF",
+        "#111111",
+        "#C8102E",
+        "#D4AF37"
+      ],
+      "type": "Letterform logic: vertical stress, hairline thins at 1/10–1/15 of the stem, unbracketed horizontal serifs, closed apertures, ball terminals; a narrow, even-width alphabet. Pairing rule: display only, 24 px and above, line height 0.9–1.0, tracking −2 to −4 percent at large sizes; body in a neutral low-contrast serif or a plain grotesque at 16–18 px, 1.5 line height; lining numerals.",
+      "layout": "Centred masthead or a full-bleed headline at 15–25 percent of the page height; hairline rules and small caps for captions; wide margins; images in rectangular crops; the focal point is the headline, everything else quiet.",
+      "motion": "If animated: lines rise from behind a mask in reading order (120–200 ms per line, ease-out), tracking tightens from +0.1em to 0 over 600–900 ms; no rotation, no bounce; tempo stately.",
+      "ui": "Only for headings, hero titles and prices in a fashion or luxury context, at 32 px and above, black on white or on a solid panel over an image; controls, labels and body text in a neutral sans or low-contrast serif; 4.5:1 minimum; never the italic at small sizes."
+    },
+    "mood": [
+      "elegant",
+      "formal",
+      "sharp"
+    ],
+    "make": [
+      "CSS: font-family: 'Bodoni Moda', 'Didot', serif; font-optical-sizing: auto; letter-spacing −0.02em at 64px and above; line-height 0.92 for display.",
+      "Mask reveal: overflow hidden on the line; inner span translateY(110%) → 0, 700ms cubic-bezier(.2,.7,.2,1), staggered 80ms.",
+      "SVG: hairline rules with stroke-width 0.75; a 12-column grid with 24px gutters for the captions."
+    ],
+    "pairs": [
+      "editorial",
+      "art-deco-type",
+      "spencerian-script"
+    ]
+  },
+  {
+    "id": "geometric-sans",
+    "name": "Geometric sans",
+    "label_vi": "Sans hình học · geometric",
+    "aliases": [
+      "futura",
+      "avant garde",
+      "sans hình học",
+      "circle-based type",
+      "bauhaus lettering",
+      "chữ Futura"
+    ],
+    "family": "type",
+    "media": [
+      "type",
+      "graphic",
+      "ui",
+      "motion",
+      "3d"
+    ],
+    "origin": "Geometric sans of the 1920s Bauhaus era: Futura (Paul Renner, 1927) in Germany and Herbert Bayer's Universal lettering (1925) at the Bauhaus.",
+    "idea": "The circle, the square and the triangle as the alphabet: every letter built with compass and ruler, with even strokes, a circular o and a single-storey a.",
+    "signatures": [
+      "Near-circular o, b, d, p, q; single-storey a; pointed or flat-topped A, M, W",
+      "Even stroke weight with little or no contrast; unbracketed or minimal serifs",
+      "Monoline geometric shapes; wide round letters; short ascenders",
+      "Even, loose spacing because round letters need air",
+      "Looks like a diagram: the letter is a construction, not a drawing"
+    ],
+    "avoid": [
+      "Tight tracking at text sizes: wide round letters pinch at the joins and make rivers",
+      "Long body copy: the even geometry makes word shapes too similar for fast reading",
+      "Pairing with a humanist sans of similar weight for body text: it reads as an accident; pair with a plain serif or a clearly different sans"
+    ],
+    "axes": {
+      "shape": "Surrounding form language: circles, triangles and squares, hairlines, sharp corners, flat colour fields, asymmetric placement; no organic or hand-drawn forms. In 3D, letters extruded with flat faces, no bevel, lit flat like a diagram.",
+      "finish": "Flat ink on matte paper or uncoated card; solid colour fields; no texture, no shadow, no gloss; on screen crisp edges with antialiasing on.",
+      "palette": [
+        "#F2E9D8",
+        "#1B1B1B",
+        "#E4322B",
+        "#F2B50C",
+        "#1F5FA8"
+      ],
+      "type": "Letterform logic: monoline strokes, circular bowls, single-storey a, unbracketed joins, even spacing; three weights suffice. Pairing rule: display, headings and short labels at 16 px and above, tracking 0; for long body text a cut with a larger x-height and looser spacing (measure 45–70 characters), or switch to a plain serif or a humanist sans of clearly different DNA; caps labels at +0.1em.",
+      "layout": "Asymmetric, flush left, ragged right on a square grid; headlines 60–120 px with 0.9–1.0 line height; one large flat colour block; the focal point at the largest heading; wide margins.",
+      "motion": "If animated: letters scale from a circle or slide along the grid with ease-out (cubic-bezier(.2,.7,.2,1)) in 300–500 ms; no rotation, no bounce; tempo steady.",
+      "ui": "Good for buttons, labels and headings at 14 px and above with tracking 0; for body text switch to a complementary serif or use the geometric at 18 px with 1.6 line height; selected state a solid square of the accent; 4.5:1."
+    },
+    "mood": [
+      "rational",
+      "modern",
+      "diagrammatic"
+    ],
+    "make": [
+      "CSS: font-family: 'Futura', 'Jost', 'Century Gothic', sans-serif; font-variant-numeric: tabular-nums; letter-spacing 0.12em for caps labels.",
+      "H1: font-size clamp(48px, 8vw, 120px), line-height 0.9; one word in the accent colour.",
+      "SVG: diagrams from the same circle, triangle and square as the letters; stroke-width 2, no fill."
+    ],
+    "pairs": [
+      "bauhaus",
+      "art-deco-type",
+      "swiss-style"
+    ]
+  },
+  {
+    "id": "grotesque-utilitarian",
+    "name": "Grotesque / utilitarian sans",
+    "label_vi": "Grotesque · sans chức năng",
+    "aliases": [
+      "grotesque",
+      "grotesk",
+      "akzidenz-grotesk",
+      "chữ không chân",
+      "sans công cụ",
+      "helvetica"
+    ],
+    "family": "type",
+    "media": [
+      "type",
+      "graphic",
+      "ui",
+      "motion"
+    ],
+    "origin": "The 19th-century German grotesque (Akzidenz-Grotesk, 1898) refined into Helvetica and Univers in 1957: the workhorse sans of post-war print and signage.",
+    "idea": "A tool, not a statement: a neutral, slightly narrow sans with closed apertures and even colour, designed to go unnoticed in any amount of text.",
+    "signatures": [
+      "Closed apertures on c, e, a, s; terminals cut straight and horizontal",
+      "R with a straight leg, G with a spur, double-storey a; a tall x-height",
+      "Even colour across the page; narrow proportions; wide capitals",
+      "Slightly tighter spacing than a humanist sans",
+      "Weights numbered (Univers 55, 65) rather than named"
+    ],
+    "avoid": [
+      "Over-tight tracking at text sizes, which closes counters and makes dark spots",
+      "Using it only because it is safe: the voice comes from use (big size jumps, tight leading), not from the font",
+      "Mixing two grotesques of the same flavour (Helvetica with Arial); the difference reads as a mistake"
+    ],
+    "axes": {
+      "shape": "Surrounding form language: rectangles, bars and rules, straight-on photography, no decorative form; proportions set by the grid. In 3D, plain boxes and signage plates, flat colours, matte.",
+      "finish": "Flat ink on coated or uncoated paper; no gloss effects; signage screen-printed on aluminium; photography black and white or neutral.",
+      "palette": [
+        "#F4F3EF",
+        "#111111",
+        "#E30613",
+        "#7A7A7A"
+      ],
+      "type": "Letterform logic: closed apertures, straight horizontal terminals, tall x-height, modest contrast, double-storey a, R with a straight leg; lining figures. Pairing rule: one grotesque carries display and text if only size and weight change: headline bold at 55–110 px with −2 percent tracking, body 9–11 pt regular with 1.4 leading; at most three weights; labels in caps at +0.08em; add a mono for data as an accent.",
+      "layout": "Swiss grid of 12 columns, flush left, ragged right; scale jumps of 1:8 or more; a red bar as the signal; the focal point at the headline top left or at a giant numeral; white space active.",
+      "motion": "If animated: lines slide in on the baseline (translateY 100 percent to 0) with ease-out in 250–400 ms, staggered 40–60 ms; numerals tick in steps; no bounce, no rotation; tempo efficient.",
+      "ui": "The default voice for interfaces since the 2010s: buttons and labels in caps at 0.02em tracking, body 16–18 px with 1.5 leading; focus ring 2 px in the signal colour; selected a solid bar; 4.5:1 minimum; never letter-space lowercase body text."
+    },
+    "mood": [
+      "neutral",
+      "efficient",
+      "unpretentious"
+    ],
+    "make": [
+      "CSS: font-family: 'Akzidenz-Grotesk', 'Helvetica Neue', Helvetica, Arial, sans-serif; h1 letter-spacing −0.02em; labels uppercase at 0.08em.",
+      "Type scale 12/14/16/24/48/96 px; weights only 400/500/700.",
+      "Tables: font-feature-settings 'tnum'; a giant numeral as the focal element at 200 px."
+    ],
+    "pairs": [
+      "swiss-style",
+      "ui-grotesque",
+      "constructivist-type"
+    ]
+  },
+  {
+    "id": "humanist-sans",
+    "name": "Humanist sans",
+    "label_vi": "Sans nhân bản · humanist",
+    "aliases": [
+      "frutiger",
+      "gill sans",
+      "sans nhân bản",
+      "chữ không chân nhân bản",
+      "johnston",
+      "optima"
+    ],
+    "family": "type",
+    "media": [
+      "type",
+      "graphic",
+      "ui",
+      "motion"
+    ],
+    "origin": "Humanist sans: Edward Johnston's Underground lettering (1916) and Gill Sans (1928) in Britain, then Frutiger (1976) for airport signage; proportions from Roman capitals.",
+    "idea": "The sans that remembers the pen: open apertures, slight stroke modulation and a calligraphic skeleton give warmth and legibility in long text.",
+    "signatures": [
+      "Open apertures on c, e, a, s; slant-cut terminals that follow the pen",
+      "Slight stroke contrast and an oblique axis, as if drawn with a broad pen",
+      "Proportions close to Roman capitals: wide C, M, O; a calligraphic tail on a, g and Q",
+      "Warm, even colour; generous spacing; wide letterforms",
+      "A true cursive italic, not a slanted roman"
+    ],
+    "avoid": [
+      "Tight tracking and heavy weights, which kill the openness and the warmth",
+      "Pairing with a geometric sans for body text: the two sans voices muddle",
+      "Setting at 11 px with tight leading: open forms need room"
+    ],
+    "axes": {
+      "shape": "Surrounding form language: soft rounded rectangles, hand-drawn lines, paper texture, warm natural materials, soft light; no hard geometry, no gloss. In 3D, matte surfaces with gentle radii.",
+      "finish": "Matte ink on uncoated warm white paper; no gloss; soft light photography; natural materials.",
+      "palette": [
+        "#F6F1E7",
+        "#22201D",
+        "#2E6B8A",
+        "#C96E3B",
+        "#6B7A5A"
+      ],
+      "type": "Letterform logic: open apertures, slant-cut terminals, moderate contrast, calligraphic skeleton, wide Roman-derived capitals, a true cursive italic. Pairing rule: the rare sans that works as body text: 16–18 px, line height 1.5, measure 55–75 characters, tracking 0; headings bold in the same family with a modest scale jump (1:6), or an old-style serif for display; old-style numerals in prose, lining in tables.",
+      "layout": "Single column with generous margins; titles not oversized; hierarchy by weight and space; the focal point at the lead paragraph or an italic pull quote; a calm page with few rules and no heavy bars.",
+      "motion": "If animated: soft ease-in-out (cubic-bezier(.45,0,.2,1)), 400–700 ms, crossfades and small slides; tempo calm and unhurried; no hard snaps.",
+      "ui": "Excellent for interfaces: body 16 px with 1.5 leading, buttons in the same face, sentence case; selected a filled button in the accent; avoid all-caps labels (the caps are wide and letterspace poorly); 4.5:1."
+    },
+    "mood": [
+      "warm",
+      "readable",
+      "human"
+    ],
+    "make": [
+      "CSS: font-family: 'Source Sans 3', 'Frutiger', 'Gill Sans', 'Optima', sans-serif; line-height 1.5; font-feature-settings 'onum' for prose, 'lnum' for data.",
+      "Headings: weight 600, step 1.25 (16/20/25/31); group by spacing rather than rules.",
+      "Links: text-decoration-thickness 1px, underline-offset 3px."
+    ],
+    "pairs": [
+      "renaissance",
+      "scandinavian-design",
+      "grotesque-utilitarian"
+    ]
+  },
+  {
+    "id": "ui-grotesque",
+    "name": "UI grotesque",
+    "label_vi": "Grotesque giao diện · Inter / SF",
+    "aliases": [
+      "inter",
+      "sf pro",
+      "roboto",
+      "font giao diện",
+      "phông hệ thống",
+      "segoe ui"
+    ],
+    "family": "type",
+    "media": [
+      "type",
+      "ui",
+      "graphic",
+      "motion"
+    ],
+    "origin": "Screen-first grotesques of the 2010s: Roboto (2011), Apple's SF Pro (2015) and Inter (2016), drawn for small sizes on low-DPI screens.",
+    "idea": "A sans tuned to survive the screen: large x-height, open apertures and a huge weight range, so that it can be the quiet default of every interface, from an 11 px label to a 48 px headline.",
+    "signatures": [
+      "Large x-height (about 0.52–0.55 of the cap height) and open apertures for small sizes",
+      "Even colour, near-monoline, very few quirks; double-storey a and g",
+      "Huge family: 9 weights with italics, optical sizes, tabular and slashed zero",
+      "Tight default spacing with optical adjustment at large sizes",
+      "Looks like the default: that is the point and the risk"
+    ],
+    "avoid": [
+      "Inter at 16 px on a 4/8 px grid with weight-600 headings as the whole design: this is the look of most AI-generated UI and it reads as generic",
+      "Faux-tight tracking on body text and weight 700 everywhere",
+      "Negative letter-spacing on lowercase at small sizes: it closes counters and hurts legibility"
+    ],
+    "axes": {
+      "shape": "Surrounding form language: the 4/8 px grid, rectangles with small radii (4–8 px), hairline dividers, flat icon shapes, no texture. To de-genericise: one strong size jump (14 to 64 px) and a deliberate alignment choice (a left rail, a single wide measure); in 3D, crisp flat UI mockups.",
+      "finish": "Flat, crisp rendering on light or dark; no text shadows; tracking about 0 at text sizes and −0.01 to −0.02em at display sizes; colour as the only decoration.",
+      "palette": [
+        "#FFFFFF",
+        "#0A0A0A",
+        "#2563EB",
+        "#6B7280",
+        "#D1D5DB"
+      ],
+      "type": "Letterform logic: large x-height (about half the cap height), open apertures, double-storey a and g, a huge weight range. Pairing rule: the default voice, so use it as one: body 14–16 px, 1.5 line height, tracking about 0; headings 600 at a clear step; labels 12–13 px. To avoid the generic look add one deliberate contrast (a mono for data, a serif for a hero) and never mix two UI grotesques.",
+      "layout": "8 px spacing grid, 12 columns at 1024 px and above, text column 65–75 characters, components 32/40/48 px tall; the focal point by size and weight, not decoration; one primary action per view. The composition of a well-made app, which means hierarchy has to be designed, not defaulted.",
+      "motion": "If animated: micro-interactions 150–250 ms with ease-out (cubic-bezier(.2,.8,.2,1)), page transitions 250–400 ms, overshoot under 2 percent; tempo brisk and quiet; nothing bounces unless the brand says so.",
+      "ui": "This is the voice of most interfaces and of nearly all AI-generated UI. To use it without looking generic: commit to a system (one family, 2–3 weights, a strict 4/8 grid), limit the accent to one colour, set a large headline-to-body ratio, and add one non-default voice for one purpose (mono for numbers, a serif for quotes). 4.5:1 minimum, 16 px body."
+    },
+    "mood": [
+      "neutral",
+      "clear",
+      "default"
+    ],
+    "make": [
+      "CSS: font-family: Inter, -apple-system, 'SF Pro Text', 'Segoe UI', Roboto, sans-serif; line-height 1.5; font-feature-settings 'tnum' for data; letter-spacing −0.02em at 48px and above.",
+      "Type scale on 4 px: 12/14/16/20/24/32/48/64; weights 400/500/600 only.",
+      "Contrast voice: a serif for pull quotes and a mono for IDs and money, both at the same 16 px size."
+    ],
+    "pairs": [
+      "grotesque-utilitarian",
+      "swiss-style",
+      "typewriter-mono"
+    ]
+  },
+  {
+    "id": "blackletter",
+    "name": "Blackletter",
+    "label_vi": "Chữ Gothic · blackletter",
+    "aliases": [
+      "gothic type",
+      "fraktur",
+      "textura",
+      "chữ gothic",
+      "old english",
+      "chữ trung cổ"
+    ],
+    "family": "type",
+    "media": [
+      "type",
+      "graphic",
+      "motion",
+      "game"
+    ],
+    "origin": "Blackletter from the Gothic book hand (textura) via Gutenberg's 42-line Bible (c. 1455) to Fraktur, used for German books into the 20th century.",
+    "idea": "The pen held at a steep angle: dense vertical strokes, diamond feet and angled shoulders build a dark, even texture in which the word, not the letter, is the unit.",
+    "signatures": [
+      "Steep pen angle (about 45 degrees); diamond-shaped feet and terminals",
+      "Dense verticals with tiny counters; a line looks like a picket fence",
+      "Minim letters: i, u, n, m differ only by stroke count and the i-dot",
+      "Elaborate capitals (T, F, C) with double curves and hairline flourishes",
+      "Even dark texture; spacing so tight the letters almost touch"
+    ],
+    "avoid": [
+      "Using it for text a modern reader must read fluently; blackletter is a display voice, not body text",
+      "The spiky, illegible 'metal band' logo cliché; historical blackletter is rhythmical and even",
+      "Setting words in all caps: the capitals are decorative and not made to be strung together"
+    ],
+    "axes": {
+      "shape": "Surrounding form language: heraldic frames, woodcut texture, sharp corners, parchment; centred blocks like an early printed page. In 3D, letters extruded and sharp as carved wood, with a slightly irregular edge.",
+      "finish": "Ink on parchment or laid paper, slightly uneven at the edges; no gloss; gold leaf only on illuminated capitals; in print a rich black with a light letterpress impression.",
+      "palette": [
+        "#F1E6CC",
+        "#1B1512",
+        "#8B1E24",
+        "#C9A227"
+      ],
+      "type": "Letterform logic: 30–45 degree pen angle, minims with diamond feet, tight even spacing, flourished capitals; textura darkest, Fraktur liveliest. Pairing rule: titles, drop caps and logos only; body in a robust text face of matching weight: a sturdy transitional or old-style serif at 16–18 px, or a plain grotesque; a clear scale gap (blackletter 48 px and above); never all caps.",
+      "layout": "Centred and symmetrical or one large title at the top; a dense text block below in the body face; drop cap 3–4 lines; a woodcut frame or double rules; the focal point is the blackletter title; wide margins like an early printed page.",
+      "motion": "If animated: a hard press-in (scale 1.05 → 1, 200 ms, ease-out) as if stamped; flourishes draw on over 600–900 ms; no bounce, no fade under 300 ms; tempo solemn.",
+      "ui": "Only as a heading or a logo; every label, button and body line in a readable text face; blackletter at 40 px and above on a plain ground at 7:1; never in forms or navigation; drop caps only in long-form pages."
+    },
+    "mood": [
+      "medieval",
+      "solemn",
+      "dense"
+    ],
+    "make": [
+      "CSS: font-family: 'UnifrakturMaguntia', 'Old English Text MT', 'Textura', serif; line-height 0.9 for titles; 48px and above.",
+      "Drop cap: p::first-letter { font-family: blackletter; font-size: 3.2em; float: left; line-height: 0.8; padding-right: 8px }.",
+      "SVG: flourish as a round-capped stroked path; title with a 0.5px gold (#C9A227) outline offset 1px."
+    ],
+    "pairs": [
+      "victorian-ornamental",
+      "renaissance",
+      "baroque"
+    ]
+  },
+  {
+    "id": "victorian-ornamental",
+    "name": "Victorian ornamental type",
+    "label_vi": "Chữ trang trí Victorian",
+    "aliases": [
+      "victorian type",
+      "ornamental lettering",
+      "tuscan letter",
+      "chữ xiếc",
+      "chữ victorian",
+      "fat face"
+    ],
+    "family": "type",
+    "media": [
+      "type",
+      "graphic",
+      "motion",
+      "game"
+    ],
+    "origin": "Ornamental display type of the 1830s–1890s: Tuscan letters with split serifs, fat-face descendants and shaded wood type for jobbing posters, shop signs and circuses.",
+    "idea": "Letters as ornament: every stroke is split, shaded, inlaid, outlined or festooned, and a poster shows as many different letterforms as it can, each shouting a little louder.",
+    "signatures": [
+      "Split or bifurcated serifs (Tuscan); pointed, concave and convex strokes",
+      "Multiple outlines, inline and shading, drop shadows, 3D blocks, tufted fills",
+      "Fat faces: very heavy letters with thin serifs and tiny counters",
+      "Several sizes and styles on one poster; a banner or ribbon for the main title",
+      "Wood-type imperfections: rounded corners, worn edges, misregistration"
+    ],
+    "avoid": [
+      "One Victorian face on a clean modern centred layout; the style is a collision of many letterforms in a tight space",
+      "Clean vector edges; Victorian type is wood and metal, slightly rough",
+      "Gradients and gloss; the shading is flat, hand-cut and follows the letter"
+    ],
+    "axes": {
+      "shape": "Surrounding form language: banners, ribbons, stars, pointing hands, ornamental rules and frames; a poster filled edge to edge; no empty modern page. In 3D, letters as carved wood type with rounded worn edges and flat painted faces.",
+      "finish": "Letterpress: thick ink, a slight impression, rough wood-type edges, ink squashed at the edges; cream paper; flat colour; 1 mm misregistration between overlay colours.",
+      "palette": [
+        "#F1E2C6",
+        "#2B211C",
+        "#B8322A",
+        "#1F4E8C",
+        "#D9A441"
+      ],
+      "type": "Letterform logic: slab-derived fat faces with tiny counters, Tuscan bifurcated serifs, inline, outline and shaded versions; a phrase mixes 2–4 faces of common heavy weight, tight and interlocking. Pairing rule: titles only, 3–5 words per face; support in a condensed grotesque or a Clarendon-like serif in caps at another scale; small body copy in a sturdy old-style serif at 14–16 px.",
+      "layout": "Centred and stacked like a circus poster: each line a different face, larger toward the middle; lines fill the width; borders of ornament; the focal point is the biggest word in the top third; no white space.",
+      "motion": "If animated: lines stamp in one by one (100–200 ms, hard stop); shadows and inlines appear a frame later like a second press pass; banners unroll in 400–600 ms; tempo brash. Soft fades are wrong.",
+      "ui": "Not for controls or body text; use as the title of a game, a poster or a landing hero; all functional text in a plain face at 4.5:1; ornamental lettering off busy backgrounds and never below 32 px."
+    },
+    "mood": [
+      "exuberant",
+      "circus-like",
+      "antique"
+    ],
+    "make": [
+      "CSS: layered text-shadow (1px 1px 0 #1f4e8c, 2px 2px 0 #2b211c) for the block shadow; -webkit-text-stroke 1px for the outline.",
+      "SVG: <text> duplicated 3 times with fill none and stroke 2px at offsets, then a filled copy on top; bifurcated serifs drawn as a path.",
+      "Canvas: draw the letter, then redraw offset (3,3) in dark for the drop shadow; globalAlpha 0.9 for ink squash."
+    ],
+    "pairs": [
+      "blackletter",
+      "slab-serif",
+      "art-brut"
+    ]
+  },
+  {
+    "id": "slab-serif",
+    "name": "Slab serif",
+    "label_vi": "Serif vuông · slab",
+    "aliases": [
+      "egyptian",
+      "clarendon",
+      "serif vuông",
+      "rockwell",
+      "typewriter serif",
+      "chữ Clarendon"
+    ],
+    "family": "type",
+    "media": [
+      "type",
+      "graphic",
+      "ui",
+      "motion"
+    ],
+    "origin": "Slab or 'Egyptian' type appeared in London foundries around 1815–1820; Clarendon (1845) gave print a bold for emphasis; typewriters made the slab everyday.",
+    "idea": "A serif with no pretence: heavy, square, unbracketed slabs on sturdy strokes give a voice that is loud in headlines and dependable in text, the type of the machine age and the printed notice.",
+    "signatures": [
+      "Square, unbracketed serifs of the same weight as the stem (monotone)",
+      "Little contrast; large x-height; generous counters",
+      "Sturdy, wide proportions; rounded or square terminals",
+      "A boxed look on the page: even, dark, columnar",
+      "One family spans text and display by weight (Clarendon's bold for emphasis)"
+    ],
+    "avoid": [
+      "Confusing it with a didone; slabs have no hairline contrast",
+      "Light slab at small sizes on screen; it thins out and loses its sturdiness",
+      "Pairing with another slab or a geometric sans of the same weight; use a contrasting light humanist sans or a mono"
+    ],
+    "axes": {
+      "shape": "Surrounding form language: boxes, rules, stamps, labels, packaging geometry with 2 px rules; notices and timetables; no curves for their own sake. In 3D, letters extruded with a square section, like cast metal type.",
+      "finish": "Ink on newsprint or cardboard; flat colour; no gloss; a slight letterpress edge; in UI, crisp and heavy, no shadows.",
+      "palette": [
+        "#F1E9D8",
+        "#1D1B18",
+        "#C8502B",
+        "#2F4B6E",
+        "#7A8C5A"
+      ],
+      "type": "Letterform logic: monotone strokes, square unbracketed serifs of the stem weight, tall x-height, open apertures, weights from light to ultra, the italic mostly a sloped roman. Pairing rule: headings, labels and short paragraphs at 18 px and above; for long body text a text-weight slab, or a humanist sans at 16–18 px; a mono for data; never mix with a didone display.",
+      "layout": "Boxes and rules around paragraphs; centred or left-aligned blocks like a notice; headings in a box with reversed type; the focal point is the boxed headline; a firm grid of 2–4 columns, dense but with air inside the boxes.",
+      "motion": "If animated: blocks stamp in (scale 1.02 → 1, 150 ms), reversals (box fills) in 150–200 ms; tempo sturdy; no bounce.",
+      "ui": "Good for buttons, badges, table headers and labels (bold slab caps at 12–13 px with 0.04em tracking) and headings; body in a slab only at 18 px with 1.55 leading; selected state a reversed box (dark fill, light text) at 7:1."
+    },
+    "mood": [
+      "sturdy",
+      "plain-spoken",
+      "industrial"
+    ],
+    "make": [
+      "CSS: font-family: 'Roboto Slab', 'Rockwell', 'Clarendon', serif; headings in a 2px solid box with padding 8px 16px; reversed variant with background #1D1B18 and color #F1E9D8.",
+      "Labels: weight 700, uppercase, letter-spacing 0.04em, 12px.",
+      "Tables: tabular numerals; header row in bold slab above a 2px rule."
+    ],
+    "pairs": [
+      "typewriter-mono",
+      "victorian-ornamental",
+      "brutalism"
+    ]
+  },
+  {
+    "id": "art-deco-type",
+    "name": "Art Deco lettering",
+    "label_vi": "Chữ Art Deco",
+    "aliases": [
+      "deco type",
+      "art deco lettering",
+      "broadway",
+      "chữ art deco",
+      "kiểu chữ deco",
+      "cassandre"
+    ],
+    "family": "type",
+    "media": [
+      "type",
+      "graphic",
+      "ui",
+      "motion"
+    ],
+    "origin": "Deco lettering of the 1920s–30s: A. M. Cassandre's poster types (Bifur, 1929; Peignot), the tall condensed capitals of skyscraper and cinema signage.",
+    "idea": "Letters built like the architecture: tall, narrow capitals with a high waist, geometric and stacked, with strokes that alternate thick and hairline as if inlaid.",
+    "signatures": [
+      "Tall condensed capitals with a high crossbar: the waist high, the lower loop short",
+      "Geometric, with circle-derived bowls and vertical stress; flat-topped and flat-sided",
+      "Stacked or nested capitals, set solid in a tall block or one letter above another",
+      "Alternating thick and thin in one stroke (Bifur) or a high-contrast inline",
+      "Outline and inline versions; white on black with thin rules"
+    ],
+    "avoid": [
+      "Deco lettering at body size or in lowercase; it is a display-caps voice",
+      "Curly Art Nouveau lines; Deco lettering is straight and geometric",
+      "Metallic gradients on the letters; the original is flat ink with a thin rule"
+    ],
+    "axes": {
+      "shape": "Surrounding form language: stepped frames, sunbursts, zigzags, symmetrical fans, thin rules, flat polished planes; tall narrow formats. In 3D, letters extruded thin and polished like metal inlay.",
+      "finish": "Flat ink, often cream or white on black; gold and silver as flat inks; thin 0.5–1 px rules; no gradients; sharp printing; in 3D, polished metal extrusions with a flat face.",
+      "palette": [
+        "#14120F",
+        "#EFE3C8",
+        "#C9A44A",
+        "#1E6B6B",
+        "#C94E42"
+      ],
+      "type": "Letterform logic: condensed geometric caps, high waist, flat terminals, bowls from circles, A with a high crossbar, M with vertical sides, alternating thick and hairline strokes (Bifur). Pairing rule: deco caps for titles, headers and monograms; body in a plain low-contrast sans or small-caps grotesque at 14–16 px, labels at +0.06em; numerals condensed in the same face; never lowercase in a deco face.",
+      "layout": "Centred and stacked in a tall block, letterspaced lines with a rule between; nested caps with the inner line smaller; symmetrical; focal point top centre; tall narrow formats (poster 3:1, cover 2:3).",
+      "motion": "If animated: rules extend from the centre (300–600 ms ease-out), letters fade in line by line from the top (100 ms stagger), a sunburst draws its rays; tempo poised; no bounce.",
+      "ui": "Titles and headers only; labels in a plain sans; buttons are tall rectangles with stepped corners; selected gold on black; deco caps at 24 px and above and 7:1; never for form labels or body."
+    },
+    "mood": [
+      "glamorous",
+      "vertical",
+      "geometric"
+    ],
+    "make": [
+      "CSS: font-family: 'Limelight', 'Poiret One', 'Bifur', sans-serif; text-transform: uppercase; letter-spacing 0.12em; line-height 0.9 for stacked caps.",
+      "Stacked word: display: inline-flex; flex-direction: column; each letter one line at line-height 0.85.",
+      "SVG: a high-waist letter from a rect stem and a circle bowl; inline via a 1px stroke in the background colour."
+    ],
+    "pairs": [
+      "art-deco",
+      "didone-display",
+      "geometric-sans"
+    ]
+  },
+  {
+    "id": "constructivist-type",
+    "name": "Constructivist type",
+    "label_vi": "Chữ kiến tạo · Xô viết",
+    "aliases": [
+      "soviet type",
+      "rodchenko lettering",
+      "chữ kiến tạo",
+      "russian avant-garde type",
+      "red wedge",
+      "chữ tuyên truyền Xô viết"
+    ],
+    "family": "type",
+    "media": [
+      "type",
+      "graphic",
+      "ui",
+      "motion"
+    ],
+    "origin": "Constructivist lettering of the Soviet 1920s: Rodchenko's heavy geometric lettering on posters, Lissitzky's tabular page designs for poetry (For the Voice, 1923).",
+    "idea": "Type as a physical block in a construction: heavy, condensed, set at angles and in sudden size jumps, with words treated as material jammed into the composition.",
+    "signatures": [
+      "Heavy condensed geometric sans, caps only; the first letter of a slogan 5–10x larger",
+      "Words on diagonals and verticals, jammed into bars and wedges, sharing space with photographs",
+      "Bars of red and black behind type; type knocked out of solid blocks",
+      "Tight spacing inside a word, large gaps between words; lines of very different length",
+      "Numerals and punctuation as graphic elements; arrows and rules"
+    ],
+    "avoid": [
+      "Faux Cyrillic (Latin letters with backward N and R); the voice is the construction, not an alphabet gimmick",
+      "Neat centred lines; constructivist type is pushed off-axis and collides with images",
+      "Sizes at random; keep 2–3 sizes with a big ratio between them"
+    ],
+    "axes": {
+      "shape": "Surrounding form language: red wedges, bars, diagonal rules, halftone photographs as rectangles at angles; everything pushed to an edge. In 3D, letters as solid blocks of painted wood or metal, no gloss.",
+      "finish": "Flat red and black ink on cheap cream paper; slight misregistration; halftone photographs; no gloss, no gradients.",
+      "palette": [
+        "#E9E0C9",
+        "#171412",
+        "#C9211D",
+        "#7A756C"
+      ],
+      "type": "Letterform logic: condensed, heavy, caps only, flat-sided O, high waist, squared joins; no lowercase in the main voice. Pairing rule: the heavy face for slogans of 1–6 words; body text in a plain lighter grotesque at 9–11 pt, flush left in a narrow column or knocked out of a block; keep the contrast extreme (70 pt against 9 pt); no italic, no serif.",
+      "layout": "Diagonal or vertical lines; type blocks at 30–45 degrees; the longest word sets the line length; the focal point where the wedge's tip meets the key word; no margins; one word can run the full height.",
+      "motion": "If animated: words slam in along their axis (150–250 ms, hard stop), bars wipe in from a corner, photographs snap from small to full; tempo percussive. Fades and soft easing are wrong.",
+      "ui": "Headlines, banners and big numbers only; controls in a plain grotesque, rectangular with hard corners; selected a solid red block; text on red or black at 7:1; never tilt anything a user has to read in sequence."
+    },
+    "mood": [
+      "agitative",
+      "massive",
+      "diagonal"
+    ],
+    "make": [
+      "CSS: font-family: 'Oswald', 'Bebas Neue', 'Anton', sans-serif; text-transform: uppercase; transform: rotate(-30deg) on the headline block; line-height 0.85.",
+      "Knockout: a div with background #C9211D and color #E9E0C9; clip-path: polygon() for a wedge.",
+      "SVG: text with textLength to force a word to the full width; an arrow from a line with marker-end."
+    ],
+    "pairs": [
+      "constructivism",
+      "kinetic-typography",
+      "grotesque-utilitarian"
+    ]
+  },
+  {
+    "id": "psychedelic-lettering",
+    "name": "Psychedelic lettering",
+    "label_vi": "Chữ psychedelic · 1960s",
+    "aliases": [
+      "psychedelic type",
+      "60s lettering",
+      "acid lettering",
+      "chữ psychedelic",
+      "chữ hippie",
+      "moscoso"
+    ],
+    "family": "type",
+    "media": [
+      "type",
+      "graphic",
+      "motion"
+    ],
+    "origin": "Psychedelic lettering of San Francisco, 1966–1972: Wes Wilson's melting letters, Victor Moscoso's vibrating colours, Rick Griffin's ornate hands, for rock dances.",
+    "idea": "Lettering that must be deciphered: the word melts into ornament and vibrates in complementary colours so that reading becomes a slow, trippy act.",
+    "signatures": [
+      "Letters inflated until they touch; warped into S-curves, ovals and figure-like shapes",
+      "Filled with a second colour or pattern, with a heavy outline and a thin interior line",
+      "Complementary colours of equal brightness outlined against each other so the edges vibrate",
+      "Curves from Art Nouveau and Victorian wood type bent further; no straight lines",
+      "The whole poster is lettering; no empty ground"
+    ],
+    "avoid": [
+      "Rainbow gradients as the 1960s cliché; the real posters are flat screenprint inks",
+      "Legibility first; the key words may be hard to read at first but must be solvable",
+      "A single 'psychedelic' font on a white page; the style lives in the dense hand-made all-over composition"
+    ],
+    "axes": {
+      "shape": "Surrounding form language: swirls, halos, flames, eyes, dotted halftones, a dense border; the format filled with no ground visible. In 3D, letters as soft inflated tubes with matte painted colour.",
+      "finish": "Opaque screenprint ink, 4–6 colours including fluorescent pink and orange; hard butt edges; slight ink overlap; on coloured or metallic stock; no airbrush, no gradients.",
+      "palette": [
+        "#F04E98",
+        "#FF7A1A",
+        "#FFE11A",
+        "#1A8A6B",
+        "#2438A5",
+        "#120A18"
+      ],
+      "type": "Letterform logic: inflated round bowls, warped baselines, letters that share strokes and fill the format, drawn by hand not typeset; one word can take 60–80 percent of the format. Pairing rule: hand-lettered display for titles of 1–6 words; body copy in a dense Art Nouveau revival or a Victorian-style serif, small and centred; never a modern sans; venue and date in a readable plain face at 12–14 pt.",
+      "layout": "Lettering fills the format edge to edge; the title coils around a central figure; small copy at the bottom in a block; the focal point where the densest colour vibration meets the largest letter; tall format 2:1 to 3:1.",
+      "motion": "If animated: letters wobble on a 1–2 s sine, breathe in scale over 3–6 s, colours swap between two complementary pairs every 3–4 s in seamless loops; tempo hypnotic; honour reduced-motion with a static frame.",
+      "ui": "Not for interface text: titles and poster-like heroes only; any control label or body copy in a plain sans or serif at 4.5:1 on a solid panel; never wobble text a user must read."
+    },
+    "mood": [
+      "trippy",
+      "hand-made",
+      "dense"
+    ],
+    "make": [
+      "SVG: text on a curved path, 3px dark stroke and two-colour fill; wobble via feTurbulence baseFrequency 0.01 + feDisplacementMap scale 20 animated.",
+      "Vibration: the same text twice in complementary colours, offset 2px, mix-blend-mode: multiply.",
+      "Canvas: fill a letter in pink, stroke in orange, then stroke in blue offset 3px for the vibrating outline."
+    ],
+    "pairs": [
+      "psychedelic",
+      "art-nouveau",
+      "victorian-ornamental"
+    ]
+  },
+  {
+    "id": "brush-sign-lettering",
+    "name": "Brush sign lettering",
+    "label_vi": "Chữ bút lông · biển hiệu",
+    "aliases": [
+      "brush lettering",
+      "signwriting",
+      "sign painting",
+      "chữ bút lông",
+      "hand painted sign",
+      "chữ vẽ tay"
+    ],
+    "family": "type",
+    "media": [
+      "type",
+      "graphic",
+      "ui",
+      "motion"
+    ],
+    "origin": "Traditional signwriting and show-card lettering from the late 1800s to the mid 1900s: one-stroke brush hands and script on shop fronts, lorries and fairground signs.",
+    "idea": "One stroke, one speed: letters written at a working pace with a flat or round brush, where the width follows the pressure and the rhythm of the hand is the whole style.",
+    "signatures": [
+      "Stroke width follows pressure: thick downstroke, thin upstroke, a swelling entry and a flicked exit",
+      "Flat brush leaves a chiselled edge; round brush a rounded end",
+      "Written at speed: letters joined, baseline bouncy, spacing tight",
+      "Confident and slightly irregular; no two letters identical",
+      "One-stroke sign sans: uniform width, square ends, no serif"
+    ],
+    "avoid": [
+      "Pointed-pen calligraphy with copperplate loops; signwriting is a working hand, broader and faster",
+      "Overly bouncy 'handmade' fonts; the rhythm must be confident, not wobbly",
+      "A brush texture over a geometric font; the strokes have to be drawn"
+    ],
+    "axes": {
+      "shape": "Surrounding form language: painted panels, banners, pinstripes, gold lines, the shop board; flat paint on wood or glass. In 3D, letters as painted strokes with a slight relief and a hard shadow block offset 2–3 mm.",
+      "finish": "House paint or enamel on wood or glass, matte or satin; slight brush texture; gold leaf with a bright shine; a painted shadow block offset 2–3 mm; no gradients.",
+      "palette": [
+        "#F3E9D2",
+        "#1C2A3A",
+        "#C8321E",
+        "#C9A227",
+        "#2F5D9E"
+      ],
+      "type": "Letterform logic: flat brush at 30–45 degrees for the one-stroke sans, pressure-driven width in the script, angled terminal cuts, tight joins, short ascenders and descenders so words stack. Pairing rule: the hand for titles, prices and messages of 2–8 words; body copy in a plain humanist sans or a Clarendon-like serif at 14–16 px; a clear size contrast between hand and body; never paragraphs in the hand.",
+      "layout": "Words fill the panel: letters spaced to justify the width as a signwriter does; lines stacked tight; centred or justified; a pinstripe border; the focal point the largest word; small lines tucked under it.",
+      "motion": "If animated: the stroke draws on (stroke-dashoffset) at a writing speed of 400–900 ms per word, ease-out with a flick at the end; the shadow block snaps in a frame later; tempo brisk and human. Mechanical slides and fades are wrong.",
+      "ui": "Headings, nav accents and price tags at 32 px and above on a plain ground; all body and controls in a plain sans at 4.5:1; never set paragraphs in the hand; line height 1.2 for the hand, checking descender collisions."
+    },
+    "mood": [
+      "working",
+      "cheerful",
+      "confident"
+    ],
+    "make": [
+      "SVG: letters as stroked paths, stroke-linecap butt, stroke-width 12; animate stroke-dashoffset with pathLength 1 over 0.6s ease-out.",
+      "Canvas: map pointer speed to lineWidth (4–18 px) with quadratic curves between sampled points.",
+      "CSS: a brush font (e.g. 'Caveat', 'Kalam') for titles at 40 px and above; hard shadow via text-shadow 3px 3px 0 #C8321E."
+    ],
+    "pairs": [
+      "spencerian-script",
+      "psychedelic-lettering",
+      "arts-and-crafts"
+    ]
+  },
+  {
+    "id": "spencerian-script",
+    "name": "Spencerian script",
+    "label_vi": "Chữ Spencerian · bản thảo",
+    "aliases": [
+      "spencerian",
+      "copperplate script",
+      "engraver's script",
+      "roundhand",
+      "chữ spencerian",
+      "chữ thư pháp"
+    ],
+    "family": "type",
+    "media": [
+      "type",
+      "graphic",
+      "motion"
+    ],
+    "origin": "American business hand taught from the mid 1800s (Platt Rogers Spencer) and English copperplate roundhand; Coca-Cola's 1886 logo is its most famous example.",
+    "idea": "An engraver's hand at its most formal: a light, continuous script with hairline upstrokes and shaded downstrokes, ruled on an even slope and finished with delicate flourishes.",
+    "signatures": [
+      "Hairline upstrokes against swelling shaded downstrokes from a pointed flexible nib",
+      "A slant of about 52–55 degrees to the right, consistent on every letter",
+      "Continuous joins; loops in l, h, b, f and in the ascenders of capitals",
+      "Small x-height, long ascenders and descenders, oval-based forms",
+      "Capitals as flourishes; an even, airy rhythm; generous word spacing"
+    ],
+    "avoid": [
+      "Brush-script imitations; Spencerian is a pointed-pen script, not a brush hand",
+      "Lowercase at text size on screen: hairlines vanish and loops collide below 24 px",
+      "All caps in a script: capitals are for the start of words and are not made to be strung together"
+    ],
+    "axes": {
+      "shape": "Surrounding form language: engraved rules, guilloche, fine double frames, a certificate layout; smooth laid paper; nothing heavy. In 3D, letters as thin polished wire or engraved relief.",
+      "finish": "Black or brown ink on smooth white or cream laid paper; an engraved printing quality; gold foil on certificates; no texture; smooth edges.",
+      "palette": [
+        "#FBF8F1",
+        "#1C1B19",
+        "#C9A227",
+        "#7B1E2E"
+      ],
+      "type": "Letterform logic: 52-degree slant, oval-based minims, looping joins, hairline-to-shade contrast about 1:4, looped ascenders, minimal foot serifs, restrained flourished capitals. Pairing rule: the script for names, titles of 1–5 words and monograms at 32 px and above; body in an old-style or didone serif at 16–18 px with a clear size gap; never all caps, never letter-spaced, never paragraphs.",
+      "layout": "Centred like a certificate or invitation: the title in script at the top, rules and flourishes under it, the body in a plain serif below; the focal point is the script title; wide margins; one column.",
+      "motion": "If animated: strokes draw on in writing order (stroke-dashoffset) at 150–300 ms per letter, ease-in-out, the flourish last (600–1000 ms); tempo graceful and continuous. Hard cuts and bounce are wrong.",
+      "ui": "Not for interface text: only a brand name or a hero title at 40 px and above on a plain ground at 7:1; every label and control in a plain serif or sans; no interactive element in the script."
+    },
+    "mood": [
+      "formal",
+      "graceful",
+      "engraved"
+    ],
+    "make": [
+      "SVG: stroked paths of variable width via two offset paths (hairline 0.6px, shade 2.4px); animate stroke-dashoffset per path in writing order.",
+      "CSS: font-family: 'Pinyon Script', 'Spencerian', 'Snell Roundhand', cursive; 48px and above; line-height 1.4; letter-spacing 0.",
+      "Rules: border-top 1px solid #C9A227 plus box-shadow 0 3px 0 -1px #C9A227 for a double rule."
+    ],
+    "pairs": [
+      "didone-display",
+      "brush-sign-lettering",
+      "victorian-ornamental"
+    ]
+  },
+  {
+    "id": "typewriter-mono",
+    "name": "Typewriter mono",
+    "label_vi": "Mono máy chữ · typewriter",
+    "aliases": [
+      "typewriter",
+      "monospace",
+      "courier",
+      "mono",
+      "chữ đánh máy",
+      "font đơn cách"
+    ],
+    "family": "type",
+    "media": [
+      "type",
+      "graphic",
+      "ui",
+      "motion"
+    ],
+    "origin": "Typewriter type from the Sholes and Glidden machine (1874) onward; Courier (c. 1955) and IBM's golf-ball faces; monospaced fonts are now the voice of code.",
+    "idea": "Every letter the same width, as a machine struck it: typewriter mono reads as a draft, a report or code, honest and unstyled, with its rhythm coming from the fixed grid of characters.",
+    "signatures": [
+      "A fixed advance width for every character (about 0.6 em); slab-like serifs on typewriter faces",
+      "Typewriter traits: wide letters with small counters, a high crossbar on t, a serifed I with crossbars",
+      "An even grey text block; ragged right with visible gaps; columns line up exactly",
+      "Underline for emphasis instead of italic; caps for headings",
+      "Numbers, tables and ASCII drawings align on the character grid"
+    ],
+    "avoid": [
+      "Proportional-ligature monos in code; the grid must be exact for tables and ASCII art",
+      "Mono for long body text in print: the fixed width makes slow reading",
+      "Fake typewriter noise (uneven baseline, smudges) at body sizes; keep the clean mono for text and the noise for display"
+    ],
+    "axes": {
+      "shape": "Surrounding form language: boxes drawn in ASCII (+, -, |), plain rectangles, 1 px rules, a manuscript page; nothing decorative. In 3D, keys and hammers, metal typebars, monospaced slugs.",
+      "finish": "Ribbon ink on paper, slightly uneven in density, baseline a little uneven; modern monos clean on screen; no gloss, no shadows; cream paper for typewriter, white or dark for code.",
+      "palette": [
+        "#F3EFE3",
+        "#1A1A1A",
+        "#2F5D9E",
+        "#B03A2E"
+      ],
+      "type": "Letterform logic: fixed advance for every glyph, monoline, slab-like serifs on typewriter faces and none on modern monos, tabular figures by nature. Pairing rule: a mono can carry the whole design on its own grid: body 14–16 px, line height 1.6, measure 60–80 characters, headings in caps at 2x underlined, no italic; to pair, a plain grotesque or humanist sans for prose; never two monos.",
+      "layout": "Left-aligned on a character grid; one column like a manuscript page; headings underlined; tables padded to whole characters; blocks separated by blank lines; the focal point at the first line; wide margins.",
+      "motion": "If animated: characters appear one by one (50–90 ms each, random ±20 ms), a block cursor blinks at 530 ms on/off; positions never tween. Tempo of typing; slides and fades are wrong.",
+      "ui": "The voice of code, terminals and data: 13–16 px with 1.5 line height for code, tabular numbers in tables and IDs; buttons and labels in mono read as technical; selected a reversed block; 4.5:1; ligatures in code only as a deliberate choice."
+    },
+    "mood": [
+      "mechanical",
+      "plain",
+      "documentary"
+    ],
+    "make": [
+      "CSS: font-family: 'Courier Prime', 'Courier New', 'IBM Plex Mono', monospace; font-variant-numeric: tabular-nums; white-space: pre for ASCII blocks.",
+      "Typing effect: reveal a substring every 60 ms (random 40–90 ms); cursor: inline-block 0.6em wide, animation blink 1.06s steps(1) infinite.",
+      "Tables: pad columns with padEnd(n) so alignment holds; a 1px dashed rule for the typewriter underline."
+    ],
+    "pairs": [
+      "terminal-monospace",
+      "slab-serif",
+      "constructivist-type"
+    ]
+  },
+  {
+    "id": "dot-matrix-type",
+    "name": "Dot matrix type",
+    "label_vi": "Chữ chấm · dot matrix",
+    "aliases": [
+      "dot matrix",
+      "led matrix",
+      "dot-matrix printer",
+      "chữ chấm",
+      "biển LED",
+      "flip-dot"
+    ],
+    "family": "type",
+    "media": [
+      "type",
+      "graphic",
+      "ui",
+      "motion"
+    ],
+    "origin": "Dot-matrix impact printers and LED/LCD displays of the 1970s–80s: 5×7 and 7×9 fonts on paper, airport boards, calculators and clocks.",
+    "idea": "The letter as a grid of dots: legibility built from a 5×7 lattice of round or square dots, with the gaps and the staircase edges visible, read instantly as a machine.",
+    "signatures": [
+      "A fixed lattice: 5×7, 7×9 or 8×8 cells per character; every stroke a row or column of dots",
+      "Round dots with gaps (LED, print) or square cells (LCD); dot size 60–80 percent of the cell",
+      "Staircase diagonals; corners rounded only by leaving dots out; no curve beyond a 3-dot arc",
+      "Monospaced; uppercase only in the smallest fonts; a small glyph set",
+      "One colour on a dark or white ground: phosphor red, amber, green, or black ink"
+    ],
+    "avoid": [
+      "Rounding the dots with blur or gradients; the dots are hard-edged and separate",
+      "A fine 16×16 lattice called dot matrix; the character is the coarse 5×7 grid",
+      "Mixing with thin modern fonts in one text block; dot matrix is for short machine messages"
+    ],
+    "axes": {
+      "shape": "Surrounding form language: dot-grid grounds, rows of dots as rules, mechanical bezels and dark panels; a board one message wide. In 3D, letters as grids of pins or LEDs on a dark plate, each dot a cylinder.",
+      "finish": "Hard-edged dots, no antialiasing, no glow at small size; on LED a slight bleed into the dark panel only at a distance; on paper slightly uneven ink dots; LCD cells show a faint ghost of the unlit segments.",
+      "palette": [
+        "#0B0B0B",
+        "#FF3B1F",
+        "#FFB000",
+        "#39FF14",
+        "#C9C4B4"
+      ],
+      "type": "Letterform logic: a 5×7 bitmap per glyph, monospaced advance of 6 cells, dot diameter 0.7 cell, hard edges; W and M 5 wide with a single middle dot; lowercase only in 7×9. Pairing rule: dot matrix for headlines, counters, prices and status lines of 1–30 characters at 24 px and above (dot 3 px or more); body copy in a plain mono or grotesque at 16 px; never paragraphs in the bitmap.",
+      "layout": "Boards and panels: text centred in a dot-bordered panel, rows of equal length, monospaced so columns align; one message per panel; the focal point at the centre of the board; dark ground around.",
+      "motion": "If animated: dots switch on one by one in a row or column sweep (20–40 ms per dot), whole characters flash on a 500 ms cycle, a split-flap flips in 150–250 ms; tempo mechanical and linear, no easing. Fades and tweens are wrong; never strobe above 3 Hz.",
+      "ui": "For counters, timers, scores, prices and status in dashboards and kiosk interfaces: 1–2 colours, 24 px minimum, tabular by nature; pair with a mono for labels; selected reverses the dots (lit ground); never for body text."
+    },
+    "mood": [
+      "mechanical",
+      "retro-digital",
+      "blunt"
+    ],
+    "make": [
+      "Canvas: 5×7 bitmaps per glyph as arrays; fillRect or arc with imageSmoothingEnabled false at integer dot sizes.",
+      "CSS: a dot-grid panel with background-image: radial-gradient(circle, #ffb000 35%, transparent 36%) and background-size 8px 8px; a coarse bitmap webfont.",
+      "Motion: a sweep that lights cells column by column with setInterval 30ms; characters snap on and off, no opacity tween."
+    ],
+    "pairs": [
+      "dot-matrix-ui",
+      "pixel",
+      "typewriter-mono"
+    ]
+  },
+  {
+    "id": "variable-type",
+    "name": "Variable type",
+    "label_vi": "Chữ biến thể · variable font",
+    "aliases": [
+      "variable font",
+      "variable typeface",
+      "font biến thể",
+      "chữ biến thể",
+      "variable typography",
+      "responsive type"
+    ],
+    "family": "type",
+    "media": [
+      "type",
+      "ui",
+      "motion",
+      "graphic"
+    ],
+    "origin": "OpenType variable fonts, standardised in 2016: a single file interpolating weight, width, slant and optical size along continuous axes; the type of responsive design.",
+    "idea": "One file, a continuous space: the letterform is a range, not a fixed cut, and design means moving along and across the axes in response to size, content, scroll or the user.",
+    "signatures": [
+      "Continuous axes: weight (wght), width (wdth), slant, optical size (opsz), sometimes custom ones",
+      "Letterforms change smoothly; the extremes differ visibly (thin 100 to black 900, compressed to expanded)",
+      "Optical sizes inside one family, with no visible jump between masters",
+      "Animation of axes produces weight breathing or width stretching, with no layout shift when the advance is controlled",
+      "Used for responsiveness: a headline compresses to fit a narrow column; text lightens as it grows"
+    ],
+    "avoid": [
+      "Setting weight 600 everywhere and calling it a design; a variable font used as a static font is wasted",
+      "Animating weight on body text: the advance width changes, causing reflow and hurting reading; animate headings only, with a width-compensating axis or a fixed box",
+      "All extremes at once (black, condensed, italic); pick one axis as the idea"
+    ],
+    "axes": {
+      "shape": "Surrounding form language: morphing geometric forms, smooth gradients of weight, the design-space diagram (an axis grid) as a graphic; one family, many instances. In 3D, letters whose geometry is driven by the same axes (a weight axis mapping to extrusion depth).",
+      "finish": "Clean screen rendering with antialiasing on; a slight thinning at large optical sizes; flat colour; no shadows or textures; contrast by weight rather than by colour.",
+      "palette": [
+        "#FFFFFF",
+        "#111111",
+        "#1F4F9F",
+        "#E2551B"
+      ],
+      "type": "Letterform logic: a design space with named axes (wght 100–900, wdth 50–150, opsz 8–144, slnt −15 to 0); intermediate instances are real cuts, not scaled; the extremes can be the signature. Pairing rule: one variable family for display and its text optical size (or a second family) for body; body wght 380–420 at 16–18 px, 1.5 line height; animate wght 300–800 on headings only; tabular numerals for data.",
+      "layout": "Responsive: the headline's width tracks the container via wdth or font-size-adjust; weight maps to the viewport (clamp) so hierarchy holds from phone to wall; a design-space diagram (an axis grid) as a graphic; the focal point by weight, not size alone.",
+      "motion": "If animated: axes tween in 300–600 ms with ease-out; scroll-driven weight (wght from 200 to 800 over one viewport); width breathing in 4–8 s loops; wdth or slant for smooth reading, wght on headings only; honour reduced-motion.",
+      "ui": "One family replaces six static files: wght 400 for body, 500 for labels, 650 for headings; the optical-size axis for small-text legibility; animate wght on hover for nav links only if the layout holds (reserve the width or compensate with wdth); contrast by weight; 4.5:1."
+    },
+    "mood": [
+      "fluid",
+      "responsive",
+      "contemporary"
+    ],
+    "make": [
+      "CSS: font-variation-settings: 'wght' 620, 'wdth' 110; transition: font-variation-settings 300ms ease-out; @supports (font-optical-sizing: auto) for opsz.",
+      "Scroll-driven: animation-timeline: scroll(); keyframes from 'wght' 200 to 'wght' 800 on the h1; fallback IntersectionObserver.",
+      "Headline fit: measure the text width in canvas, then binary-search the 'wdth' value (50–150) until it fills the container."
+    ],
+    "pairs": [
+      "kinetic-typography",
+      "ui-grotesque",
+      "kinetic-art"
+    ]
+  }
+]

@@ -1,0 +1,3845 @@
+{
+ "_comment": "Specimen recipe per style id for assets/atlas.html: [motif, params, type voice, title layout, ground palette index, motion duration ms, ease]. Built by tools/build_atlas.py; every catalog id must have an entry. These are code-drawn index cards, not artworks.",
+ "_default": [
+  "dots",
+  {
+   "spacing": 30,
+   "r": 0.004,
+   "jitter": 0.6,
+   "k": 2,
+   "a": 0.8
+  },
+  "sans",
+  "bottom",
+  0,
+  600,
+  "out"
+ ],
+ "realistic": [
+  "sphere",
+  {
+   "steps": 0,
+   "c0": 2,
+   "shadow": 1
+  },
+  "sans",
+  "bottom",
+  0,
+  900,
+  "out"
+ ],
+ "fantasy": [
+  "rings",
+  {
+   "cx": 0.5,
+   "cy": 0.44,
+   "n": 6,
+   "thick": 4,
+   "k": 2,
+   "a": 0.95,
+   "rs": 0.9
+  },
+  "serif",
+  "bottom",
+  0,
+  1400,
+  "inout"
+ ],
+ "comedy": [
+  "circles",
+  {
+   "n": 7,
+   "r": [
+    0.08,
+    0.2
+   ],
+   "k": 2,
+   "blend": true,
+   "a": 0.9
+  },
+  "bold",
+  "bottom",
+  3,
+  700,
+  "back"
+ ],
+ "cartoon": [
+  "sphere",
+  {
+   "steps": 2,
+   "c0": 2,
+   "outline": 5
+  },
+  "bold",
+  "bottom",
+  1,
+  600,
+  "back"
+ ],
+ "sci-fi": [
+  "frame",
+  {
+   "panels": [
+    [
+     0.06,
+     0.08,
+     0.88,
+     0.1,
+     1,
+     3
+    ],
+    [
+     0.06,
+     0.78,
+     0.3,
+     0.14,
+     1,
+     3
+    ],
+    [
+     0.64,
+     0.78,
+     0.3,
+     0.14,
+     1,
+     3
+    ],
+    [
+     0.06,
+     0.3,
+     0.2,
+     0.3,
+     1,
+     3
+    ],
+    [
+     0.74,
+     0.3,
+     0.2,
+     0.3,
+     1,
+     3
+    ]
+   ],
+   "dir": "left"
+  },
+  "mono",
+  "center",
+  0,
+  700,
+  "snap"
+ ],
+ "sport": [
+  "wedge",
+  {
+   "from": "tl",
+   "depth": 0.5
+  },
+  "narrow caps",
+  "left",
+  0,
+  450,
+  "snap"
+ ],
+ "craft": [
+  "rings",
+  {
+   "cx": 0.8,
+   "cy": 0.5,
+   "n": 6,
+   "thick": 7,
+   "k": 2,
+   "a": 0.95,
+   "rs": 0.85
+  },
+  "serif",
+  "left",
+  0,
+  1200,
+  "inout"
+ ],
+ "minimal": [
+  "blocks",
+  {
+   "cols": 4,
+   "gap": 0,
+   "cells": [
+    [
+     3,
+     0,
+     1,
+     2,
+     3
+    ]
+   ]
+  },
+  "sans",
+  "left",
+  2,
+  900,
+  "inout"
+ ],
+ "noir": [
+  "stripes",
+  {
+   "angle": 32,
+   "widths": [
+    120,
+    8,
+    150,
+    4
+   ],
+   "gap": 1
+  },
+  "book",
+  "left",
+  0,
+  1600,
+  "inout"
+ ],
+ "pixel": [
+  "pixels",
+  {
+   "size": 13,
+   "density": 0.5,
+   "k": 3,
+   "a": 0.95
+  },
+  "mono",
+  "bottom",
+  0,
+  800,
+  "steps"
+ ],
+ "low-poly": [
+  "triangles",
+  {
+   "n": 16,
+   "size": 0.34,
+   "k": 3,
+   "jrot": 0.5,
+   "rot": 0.3
+  },
+  "narrow",
+  "right",
+  0,
+  900,
+  "out"
+ ],
+ "cozy": [
+  "circles",
+  {
+   "n": 5,
+   "r": [
+    0.2,
+    0.38
+   ],
+   "k": 2,
+   "a": 0.35
+  },
+  "bold",
+  "bottom",
+  2,
+  1200,
+  "inout"
+ ],
+ "editorial": [
+  "blocks",
+  {
+   "cols": 4,
+   "gap": 0,
+   "cells": [
+    [
+     2.7,
+     0,
+     1.3,
+     0.5,
+     3
+    ],
+    [
+     0,
+     1.1,
+     2.2,
+     0.5,
+     0
+    ],
+    [
+     2.4,
+     0.7,
+     1.6,
+     0.9,
+     2
+    ],
+    [
+     1.6,
+     1.1,
+     0.6,
+     0.5,
+     3
+    ]
+   ]
+  },
+  "book",
+  "top",
+  1,
+  900,
+  "inout"
+ ],
+ "ink": [
+  "contour",
+  {
+   "rows": 9,
+   "amp": 14,
+   "freq": 2,
+   "lw": 2,
+   "k": 2,
+   "a": 0.9,
+   "noise": 6
+  },
+  "book",
+  "bottom",
+  2,
+  1400,
+  "inout"
+ ],
+ "pbr-photorealism": [
+  "sphere",
+  {
+   "steps": 0,
+   "c0": 1,
+   "shadow": 1
+  },
+  "sans",
+  "bottom",
+  2,
+  900,
+  "out"
+ ],
+ "painterly-concept-art": [
+  "wave",
+  {
+   "rows": 12,
+   "amp": 10,
+   "freq": 2.5,
+   "lw": 5,
+   "k": 3,
+   "a": 0.85,
+   "phase": 1
+  },
+  "book",
+  "left",
+  0,
+  1800,
+  "inout"
+ ],
+ "hand-painted-stylized": [
+  "wave",
+  {
+   "rows": 8,
+   "amp": 16,
+   "freq": 1.5,
+   "lw": 9,
+   "k": 2,
+   "a": 0.9
+  },
+  "bold",
+  "bottom",
+  1,
+  1500,
+  "inout"
+ ],
+ "cel-shading": [
+  "sphere",
+  {
+   "steps": 3,
+   "c0": 2,
+   "outline": 5
+  },
+  "bold",
+  "bottom",
+  1,
+  700,
+  "back"
+ ],
+ "comic-shader": [
+  "hatch",
+  {
+   "angle": 45,
+   "gap": 7,
+   "lw": 1.5,
+   "cross": true,
+   "a": 0.9
+  },
+  "narrow",
+  "bottom",
+  2,
+  1200,
+  "out"
+ ],
+ "ps1-retro-3d": [
+  "pixels",
+  {
+   "size": 11,
+   "density": 0.35,
+   "k": 3,
+   "a": 0.9
+  },
+  "mono",
+  "bottom",
+  0,
+  800,
+  "steps"
+ ],
+ "voxel": [
+  "cubes",
+  {
+   "cols": 5,
+   "k": 3,
+   "skip": 0.2
+  },
+  "bold",
+  "bottom",
+  0,
+  1200,
+  "back"
+ ],
+ "wireframe-3d": [
+  "wire",
+  {
+   "segs": 6
+  },
+  "mono",
+  "bottom",
+  0,
+  1600,
+  "inout"
+ ],
+ "clay-render": [
+  "circles",
+  {
+   "n": 6,
+   "r": [
+    0.15,
+    0.3
+   ],
+   "k": 2,
+   "a": 0.9
+  },
+  "sans",
+  "bottom",
+  0,
+  1200,
+  "back"
+ ],
+ "kitbash-hardsurface": [
+  "panels",
+  {
+   "cols": 9,
+   "rows": 6,
+   "k": 3,
+   "gap": 1,
+   "lights": 0.3
+  },
+  "mono",
+  "bottom",
+  0,
+  900,
+  "snap"
+ ],
+ "architectural-viz": [
+  "blocks",
+  {
+   "cols": 6,
+   "gap": 1,
+   "cells": [
+    [
+     0,
+     0.6,
+     2,
+     1.2,
+     2
+    ],
+    [
+     2,
+     0.2,
+     1.5,
+     1.6,
+     1
+    ],
+    [
+     3.6,
+     0.8,
+     1.4,
+     1,
+     3
+    ],
+    [
+     5,
+     0.4,
+     1,
+     1.4,
+     2
+    ]
+   ]
+  },
+  "sans",
+  "top",
+  0,
+  1400,
+  "out"
+ ],
+ "product-studio-render": [
+  "sphere",
+  {
+   "steps": 0,
+   "c0": 1,
+   "shadow": 1
+  },
+  "sans",
+  "bottom",
+  0,
+  1800,
+  "inout"
+ ],
+ "miniature-diorama": [
+  "skyline",
+  {
+   "w": [
+    0.08,
+    0.16
+   ],
+   "h": [
+    0.25,
+    0.6
+   ],
+   "k": 3
+  },
+  "sans",
+  "bottom",
+  0,
+  1400,
+  "out"
+ ],
+ "retro-anime-painted": [
+  "photo",
+  {
+   "sky": [
+    0,
+    1
+   ],
+   "horizon": 0.6,
+   "grain": 500,
+   "hill": 0.06,
+   "sun": [
+    0.7,
+    0.3,
+    0.07
+   ]
+  },
+  "serif",
+  "left",
+  0,
+  2200,
+  "inout"
+ ],
+ "pixel-3d-hd2d": [
+  "pixels",
+  {
+   "size": 10,
+   "density": 0.3,
+   "k": 3,
+   "a": 0.9
+  },
+  "mono",
+  "bottom",
+  0,
+  800,
+  "steps"
+ ],
+ "ink-outline-3d": [
+  "contour",
+  {
+   "rows": 7,
+   "amp": 12,
+   "freq": 2,
+   "lw": 3,
+   "k": 1,
+   "a": 1,
+   "noise": 3
+  },
+  "book",
+  "bottom",
+  0,
+  1600,
+  "inout"
+ ],
+ "kodachrome": [
+  "photo",
+  {
+   "sky": [
+    0,
+    1
+   ],
+   "horizon": 0.58,
+   "hill": 0.05,
+   "sun": [
+    0.7,
+    0.32,
+    0.06
+   ],
+   "grain": 500,
+   "vignette": 0.25
+  },
+  "serif",
+  "left",
+  0,
+  2400,
+  "inout"
+ ],
+ "portra-film": [
+  "photo",
+  {
+   "sky": [
+    0,
+    3
+   ],
+   "horizon": 0.55,
+   "hill": 0.04,
+   "grain": 350,
+   "vignette": 0.08
+  },
+  "sans",
+  "bottom",
+  0,
+  2400,
+  "inout"
+ ],
+ "cinestill-800t": [
+  "photo",
+  {
+   "sky": [
+    0,
+    4
+   ],
+   "horizon": 0.62,
+   "hill": 0.04,
+   "sun": [
+    0.62,
+    0.6,
+    0.08
+   ],
+   "grain": 700,
+   "vignette": 0.35
+  },
+  "bold",
+  "left",
+  0,
+  2400,
+  "inout"
+ ],
+ "ektachrome-slide": [
+  "photo",
+  {
+   "sky": [
+    4,
+    2
+   ],
+   "horizon": 0.6,
+   "hill": 0.05,
+   "sun": [
+    0.3,
+    0.35,
+    0.06
+   ],
+   "grain": 150,
+   "vignette": 0.05
+  },
+  "narrow caps",
+  "bottom",
+  0,
+  2400,
+  "inout"
+ ],
+ "tri-x-bw": [
+  "photo",
+  {
+   "sky": [
+    0,
+    2
+   ],
+   "horizon": 0.55,
+   "hill": 0.05,
+   "grain": 900,
+   "vignette": 0.3
+  },
+  "mono",
+  "left",
+  0,
+  2400,
+  "inout"
+ ],
+ "high-contrast-bw": [
+  "photo",
+  {
+   "sky": [
+    0,
+    3
+   ],
+   "horizon": 0.5,
+   "hill": 0.06,
+   "grain": 200,
+   "vignette": 0.1
+  },
+  "narrow caps",
+  "bottom",
+  0,
+  2400,
+  "inout"
+ ],
+ "lomography": [
+  "photo",
+  {
+   "sky": [
+    0,
+    2
+   ],
+   "horizon": 0.55,
+   "hill": 0.04,
+   "sun": [
+    0.3,
+    0.3,
+    0.07
+   ],
+   "grain": 600,
+   "vignette": 0.5
+  },
+  "bold",
+  "bottom",
+  0,
+  2400,
+  "inout"
+ ],
+ "polaroid-instant": [
+  "photo",
+  {
+   "sky": [
+    1,
+    2
+   ],
+   "horizon": 0.6,
+   "hill": 0.03,
+   "grain": 300,
+   "vignette": 0.15
+  },
+  "sans",
+  "bottom",
+  0,
+  2400,
+  "inout"
+ ],
+ "infrared-film": [
+  "photo",
+  {
+   "sky": [
+    3,
+    4
+   ],
+   "horizon": 0.5,
+   "hill": 0.12,
+   "ground": 2,
+   "grain": 250,
+   "vignette": 0.2
+  },
+  "serif",
+  "left",
+  0,
+  2400,
+  "inout"
+ ],
+ "tilt-shift": [
+  "photo",
+  {
+   "sky": [
+    0,
+    2
+   ],
+   "horizon": 0.45,
+   "hill": 0.03,
+   "grain": 100,
+   "vignette": 0.25
+  },
+  "sans",
+  "bottom",
+  0,
+  2400,
+  "inout"
+ ],
+ "double-exposure": [
+  "photo",
+  {
+   "sky": [
+    0,
+    2
+   ],
+   "horizon": 0.58,
+   "hill": 0.06,
+   "sun": [
+    0.5,
+    0.3,
+    0.1
+   ],
+   "grain": 300,
+   "vignette": 0.2
+  },
+  "serif",
+  "bottom",
+  0,
+  2400,
+  "inout"
+ ],
+ "light-painting": [
+  "spiral",
+  {
+   "turns": 3,
+   "lw": 5,
+   "a": 0.95
+  },
+  "mono",
+  "bottom",
+  0,
+  2600,
+  "inout"
+ ],
+ "hyperreal-hdr": [
+  "photo",
+  {
+   "sky": [
+    0,
+    2
+   ],
+   "horizon": 0.55,
+   "hill": 0.08,
+   "sun": [
+    0.5,
+    0.3,
+    0.09
+   ],
+   "grain": 0,
+   "vignette": 0
+  },
+  "bold",
+  "left",
+  0,
+  2400,
+  "inout"
+ ],
+ "golden-hour": [
+  "photo",
+  {
+   "sky": [
+    0,
+    2
+   ],
+   "horizon": 0.6,
+   "hill": 0.05,
+   "sun": [
+    0.3,
+    0.4,
+    0.07
+   ],
+   "grain": 200,
+   "vignette": 0.2
+  },
+  "book",
+  "left",
+  0,
+  2400,
+  "inout"
+ ],
+ "overcast-soft": [
+  "photo",
+  {
+   "sky": [
+    1,
+    2
+   ],
+   "horizon": 0.62,
+   "hill": 0.04,
+   "grain": 250,
+   "vignette": 0.05
+  },
+  "sans",
+  "bottom",
+  0,
+  2400,
+  "inout"
+ ],
+ "neon-night-rain": [
+  "glowdot",
+  {
+   "n": 14,
+   "r": 0.02,
+   "blur": 24,
+   "k": 4,
+   "a": 0.9
+  },
+  "mono",
+  "left",
+  0,
+  1800,
+  "inout"
+ ],
+ "teal-orange-grade": [
+  "photo",
+  {
+   "sky": [
+    4,
+    3
+   ],
+   "horizon": 0.55,
+   "hill": 0.05,
+   "ground": 0,
+   "sun": [
+    0.25,
+    0.36,
+    0.07
+   ],
+   "grain": 300,
+   "vignette": 0.3
+  },
+  "narrow",
+  "left",
+  0,
+  2400,
+  "inout"
+ ],
+ "bleach-bypass": [
+  "photo",
+  {
+   "sky": [
+    0,
+    2
+   ],
+   "horizon": 0.5,
+   "hill": 0.05,
+   "grain": 500,
+   "vignette": 0.15
+  },
+  "narrow caps",
+  "bottom",
+  0,
+  2400,
+  "inout"
+ ],
+ "cross-processed": [
+  "photo",
+  {
+   "sky": [
+    0,
+    2
+   ],
+   "horizon": 0.55,
+   "hill": 0.05,
+   "ground": 1,
+   "grain": 400,
+   "vignette": 0.3
+  },
+  "bold",
+  "bottom",
+  0,
+  2400,
+  "inout"
+ ],
+ "vhs-analog": [
+  "photo",
+  {
+   "sky": [
+    0,
+    2
+   ],
+   "horizon": 0.55,
+   "hill": 0.04,
+   "grain": 1200,
+   "vignette": 0.35,
+   "scan": 1
+  },
+  "mono",
+  "left",
+  0,
+  2400,
+  "inout"
+ ],
+ "flat-vector": [
+  "circles",
+  {
+   "n": 5,
+   "r": [
+    0.15,
+    0.28
+   ],
+   "k": 3,
+   "a": 1
+  },
+  "bold",
+  "bottom",
+  0,
+  900,
+  "back"
+ ],
+ "corporate-memphis": [
+  "blob",
+  {
+   "n": 4,
+   "r": 0.32,
+   "k": 3,
+   "at": [
+    [
+     0.25,
+     0.4
+    ],
+    [
+     0.5,
+     0.6
+    ],
+    [
+     0.75,
+     0.35
+    ],
+    [
+     0.6,
+     0.8
+    ]
+   ],
+   "a": 0.85
+  },
+  "bold",
+  "bottom",
+  0,
+  1000,
+  "back"
+ ],
+ "ligne-claire": [
+  "circles",
+  {
+   "n": 4,
+   "r": [
+    0.12,
+    0.22
+   ],
+   "k": 3,
+   "a": 1,
+   "stroke": 3
+  },
+  "bold",
+  "bottom",
+  0,
+  900,
+  "out"
+ ],
+ "comic-book": [
+  "dots",
+  {
+   "spacing": 12,
+   "r": 0.012,
+   "k": 1,
+   "a": 0.9
+  },
+  "narrow caps",
+  "center",
+  2,
+  700,
+  "snap"
+ ],
+ "manga": [
+  "dots",
+  {
+   "spacing": 9,
+   "r": 0.005,
+   "k": 1,
+   "a": 0.45
+  },
+  "bold",
+  "right",
+  0,
+  900,
+  "steps"
+ ],
+ "anime-cel": [
+  "photo",
+  {
+   "sky": [
+    2,
+    0
+   ],
+   "horizon": 0.6,
+   "hill": 0.07,
+   "ground": 4,
+   "sun": [
+    0.7,
+    0.3,
+    0.06
+   ],
+   "grain": 100,
+   "vignette": 0
+  },
+  "bold",
+  "bottom",
+  0,
+  1800,
+  "inout"
+ ],
+ "editorial-illustration": [
+  "triangles",
+  {
+   "n": 3,
+   "size": 0.5,
+   "k": 2,
+   "jrot": 0.2
+  },
+  "book",
+  "left",
+  0,
+  1200,
+  "inout"
+ ],
+ "pen-ink": [
+  "hatch",
+  {
+   "angle": 60,
+   "gap": 6,
+   "lw": 1,
+   "cross": true,
+   "a": 0.9
+  },
+  "serif",
+  "right",
+  0,
+  1600,
+  "inout"
+ ],
+ "engraving-crosshatch": [
+  "wave",
+  {
+   "rows": 26,
+   "amp": 3,
+   "freq": 3,
+   "lw": 1,
+   "k": 1,
+   "a": 0.9
+  },
+  "book",
+  "bottom",
+  0,
+  1800,
+  "inout"
+ ],
+ "linocut-woodcut": [
+  "circles",
+  {
+   "n": 3,
+   "r": [
+    0.2,
+    0.35
+   ],
+   "k": 2,
+   "a": 1
+  },
+  "narrow caps",
+  "left",
+  0,
+  1000,
+  "snap"
+ ],
+ "screenprint": [
+  "circles",
+  {
+   "n": 5,
+   "r": [
+    0.18,
+    0.3
+   ],
+   "k": 2,
+   "blend": true,
+   "a": 0.85
+  },
+  "bold",
+  "bottom",
+  0,
+  1200,
+  "out"
+ ],
+ "risograph": [
+  "circles",
+  {
+   "n": 5,
+   "r": [
+    0.15,
+    0.3
+   ],
+   "k": 2,
+   "blend": true,
+   "a": 0.9
+  },
+  "bold",
+  "bottom",
+  0,
+  1200,
+  "out"
+ ],
+ "halftone-print": [
+  "dots",
+  {
+   "spacing": 14,
+   "r": 0.01,
+   "k": 1,
+   "a": 0.9,
+   "fade": 0.8
+  },
+  "narrow caps",
+  "bottom",
+  0,
+  1000,
+  "out"
+ ],
+ "airbrush": [
+  "blob",
+  {
+   "n": 5,
+   "r": 0.36,
+   "k": 3,
+   "a": 0.75
+  },
+  "narrow",
+  "bottom",
+  0,
+  1800,
+  "inout"
+ ],
+ "paper-cutout": [
+  "paper",
+  {
+   "n": 7,
+   "r": [
+    0.08,
+    0.22
+   ],
+   "k": 3,
+   "a": 1,
+   "torn": 4
+  },
+  "bold",
+  "left",
+  0,
+  1400,
+  "back"
+ ],
+ "charcoal": [
+  "hatch",
+  {
+   "angle": 30,
+   "gap": 5,
+   "lw": 1.2,
+   "cross": true,
+   "a": 0.25
+  },
+  "serif",
+  "right",
+  0,
+  1600,
+  "inout"
+ ],
+ "pencil-sketch": [
+  "hatch",
+  {
+   "angle": 75,
+   "gap": 7,
+   "lw": 1,
+   "a": 0.5,
+   "cross": false
+  },
+  "serif",
+  "bottom",
+  0,
+  1600,
+  "inout"
+ ],
+ "soft-pastel": [
+  "circles",
+  {
+   "n": 6,
+   "r": [
+    0.2,
+    0.4
+   ],
+   "k": 3,
+   "a": 0.4,
+   "blend": true
+  },
+  "book",
+  "bottom",
+  0,
+  1600,
+  "inout"
+ ],
+ "marker-explainer": [
+  "contour",
+  {
+   "rows": 6,
+   "amp": 18,
+   "freq": 1.2,
+   "lw": 6,
+   "k": 1,
+   "a": 0.95,
+   "noise": 2
+  },
+  "bold",
+  "bottom",
+  0,
+  1400,
+  "inout"
+ ],
+ "gouache": [
+  "wave",
+  {
+   "rows": 9,
+   "amp": 12,
+   "freq": 1.6,
+   "lw": 11,
+   "k": 3,
+   "a": 0.95
+  },
+  "bold",
+  "left",
+  0,
+  1600,
+  "inout"
+ ],
+ "botanical-scientific": [
+  "ornament",
+  {
+   "n": 3,
+   "turns": 2,
+   "lw": 1.5,
+   "a": 0.9
+  },
+  "serif",
+  "right",
+  0,
+  2000,
+  "inout"
+ ],
+ "isometric-vector": [
+  "cubes",
+  {
+   "cols": 4,
+   "k": 3,
+   "skip": 0
+  },
+  "bold",
+  "bottom",
+  0,
+  1200,
+  "back"
+ ],
+ "graffiti-wildstyle": [
+  "rays",
+  {
+   "n": 18,
+   "ox": 0.5,
+   "oy": 0.5,
+   "lw": 6,
+   "k": 4
+  },
+  "narrow caps",
+  "bottom",
+  0,
+  700,
+  "snap"
+ ],
+ "stencil-street-art": [
+  "wedge",
+  {
+   "from": "br",
+   "depth": 0.6
+  },
+  "bold",
+  "left",
+  0,
+  600,
+  "snap"
+ ],
+ "lowbrow-pop-surrealism": [
+  "star4",
+  {
+   "n": 9,
+   "r": 0.03,
+   "k": 4
+  },
+  "bold",
+  "bottom",
+  0,
+  1800,
+  "inout"
+ ],
+ "picture-book": [
+  "circles",
+  {
+   "n": 5,
+   "r": [
+    0.14,
+    0.26
+   ],
+   "k": 3,
+   "a": 0.95,
+   "stroke": 3,
+   "strokeC": 1
+  },
+  "bold",
+  "bottom",
+  0,
+  1200,
+  "back"
+ ],
+ "cyberpunk": [
+  "glowdot",
+  {
+   "n": 16,
+   "r": 0.018,
+   "blur": 22,
+   "k": 2,
+   "ci": 3,
+   "a": 0.9
+  },
+  "mono",
+  "left",
+  0,
+  1800,
+  "inout"
+ ],
+ "solar-punk": [
+  "photo",
+  {
+   "sky": [
+    3,
+    0
+   ],
+   "horizon": 0.6,
+   "hill": 0.08,
+   "ground": 4,
+   "sun": [
+    0.3,
+    0.35,
+    0.08
+   ],
+   "grain": 150,
+   "vignette": 0
+  },
+  "sans",
+  "bottom",
+  0,
+  2400,
+  "inout"
+ ],
+ "steampunk": [
+  "rings",
+  {
+   "cx": 0.74,
+   "cy": 0.5,
+   "n": 5,
+   "thick": 10,
+   "k": 2,
+   "a": 0.95,
+   "rs": 0.9
+  },
+  "serif",
+  "left",
+  0,
+  1600,
+  "inout"
+ ],
+ "dieselpunk": [
+  "stripes",
+  {
+   "angle": 0,
+   "widths": [
+    80,
+    30,
+    80,
+    30
+   ],
+   "gap": 1
+  },
+  "narrow caps",
+  "left",
+  0,
+  700,
+  "snap"
+ ],
+ "atompunk": [
+  "star4",
+  {
+   "n": 6,
+   "r": 0.05,
+   "k": 2,
+   "ci": 2
+  },
+  "bold",
+  "bottom",
+  0,
+  1400,
+  "inout"
+ ],
+ "cassette-futurism": [
+  "panels",
+  {
+   "cols": 6,
+   "rows": 4,
+   "k": 2,
+   "gap": 1,
+   "lights": 0.6,
+   "light": 4
+  },
+  "mono",
+  "bottom",
+  0,
+  900,
+  "snap"
+ ],
+ "high-fantasy": [
+  "arcs",
+  {
+   "cx": 0.5,
+   "cy": 1.05,
+   "n": 5,
+   "r0": 30,
+   "step": 26,
+   "lw": 3,
+   "k": 2,
+   "a": 0.9,
+   "sw": 180,
+   "a0": 180
+  },
+  "serif",
+  "top",
+  0,
+  1600,
+  "inout"
+ ],
+ "dark-fantasy": [
+  "arcs",
+  {
+   "cx": 0.5,
+   "cy": 1.2,
+   "n": 4,
+   "r0": 60,
+   "step": 30,
+   "lw": 4,
+   "k": 1,
+   "ci": 2,
+   "a": 0.9,
+   "sw": 180,
+   "a0": 180
+  },
+  "book",
+  "bottom",
+  0,
+  1800,
+  "inout"
+ ],
+ "pastoral-fantasy": [
+  "photo",
+  {
+   "sky": [
+    4,
+    0
+   ],
+   "horizon": 0.62,
+   "hill": 0.06,
+   "ground": 2,
+   "sun": [
+    0.25,
+    0.3,
+    0.06
+   ],
+   "grain": 100,
+   "vignette": 0
+  },
+  "book",
+  "left",
+  0,
+  2400,
+  "inout"
+ ],
+ "post-apocalyptic": [
+  "skyline",
+  {
+   "w": [
+    0.1,
+    0.2
+   ],
+   "h": [
+    0.15,
+    0.5
+   ],
+   "k": 2
+  },
+  "narrow",
+  "bottom",
+  0,
+  1400,
+  "out"
+ ],
+ "space-opera": [
+  "glowdot",
+  {
+   "n": 40,
+   "r": 0.006,
+   "blur": 6,
+   "k": 2,
+   "ci": 1,
+   "a": 0.9
+  },
+  "narrow caps",
+  "left",
+  0,
+  2600,
+  "inout"
+ ],
+ "folk-horror": [
+  "wedge",
+  {
+   "from": "br",
+   "depth": 0.5
+  },
+  "book",
+  "left",
+  0,
+  1600,
+  "inout"
+ ],
+ "western": [
+  "photo",
+  {
+   "sky": [
+    3,
+    0
+   ],
+   "horizon": 0.64,
+   "hill": 0,
+   "sun": [
+    0.5,
+    0.5,
+    0.11
+   ],
+   "grain": 300,
+   "vignette": 0.25
+  },
+  "narrow caps",
+  "left",
+  0,
+  2400,
+  "inout"
+ ],
+ "historical-realism": [
+  "hatch",
+  {
+   "angle": 20,
+   "gap": 4,
+   "lw": 1,
+   "cross": true,
+   "a": 0.35
+  },
+  "serif",
+  "bottom",
+  0,
+  1600,
+  "inout"
+ ],
+ "vaporwave": [
+  "horizon",
+  {
+   "h": 0.62,
+   "lines": 7,
+   "sun": 0.12,
+   "far": 5,
+   "ci": 3,
+   "sunC": 2
+  },
+  "bold",
+  "top",
+  1,
+  2400,
+  "inout"
+ ],
+ "synthwave-outrun": [
+  "horizon",
+  {
+   "h": 0.6,
+   "lines": 8,
+   "sun": 0.14,
+   "far": 6,
+   "ci": 3,
+   "sunC": 2
+  },
+  "narrow caps",
+  "top",
+  0,
+  2400,
+  "inout"
+ ],
+ "cottagecore": [
+  "circles",
+  {
+   "n": 8,
+   "r": [
+    0.05,
+    0.12
+   ],
+   "k": 3,
+   "a": 0.9,
+   "stroke": 2,
+   "strokeC": 1
+  },
+  "bold",
+  "bottom",
+  0,
+  1400,
+  "back"
+ ],
+ "dark-academia": [
+  "grid",
+  {
+   "cols": 12,
+   "rows": 8,
+   "lw": 1,
+   "cell": [
+    9,
+    2
+   ],
+   "a": 0.4
+  },
+  "book",
+  "left",
+  0,
+  1200,
+  "inout"
+ ],
+ "dreamcore": [
+  "photo",
+  {
+   "sky": [
+    2,
+    4
+   ],
+   "horizon": 0.66,
+   "hill": 0.03,
+   "sun": [
+    0.72,
+    0.28,
+    0.07
+   ],
+   "grain": 800,
+   "vignette": 0.3
+  },
+  "serif",
+  "inside",
+  0,
+  2400,
+  "inout"
+ ],
+ "bauhaus": [
+  "circles",
+  {
+   "n": 3,
+   "r": [
+    0.2,
+    0.3
+   ],
+   "k": 3,
+   "ci": 2,
+   "a": 1,
+   "stroke": 5,
+   "strokeC": 1
+  },
+  "narrow caps",
+  "bottom",
+  0,
+  900,
+  "back"
+ ],
+ "de-stijl": [
+  "stijl",
+  {},
+  "narrow",
+  "bottom",
+  0,
+  1200,
+  "inout"
+ ],
+ "constructivism": [
+  "wedge",
+  {
+   "from": "tl",
+   "depth": 0.45,
+   "ci": 2
+  },
+  "narrow caps",
+  "diag",
+  0,
+  500,
+  "snap"
+ ],
+ "suprematism": [
+  "blocks",
+  {
+   "cols": 4,
+   "gap": 0,
+   "cells": [
+    [
+     0.8,
+     0.15,
+     1.6,
+     1.1,
+     1
+    ],
+    [
+     2.4,
+     0.9,
+     1.2,
+     0.6,
+     2
+    ],
+    [
+     0.4,
+     1.8,
+     0.6,
+     0.5,
+     4
+    ]
+   ]
+  },
+  "narrow",
+  "bottom",
+  0,
+  900,
+  "snap"
+ ],
+ "futurism": [
+  "rays",
+  {
+   "n": 24,
+   "ox": 1.05,
+   "oy": 0.5,
+   "lw": 3,
+   "k": 3,
+   "ci": 4,
+   "a": 0.9
+  },
+  "narrow caps",
+  "left",
+  0,
+  400,
+  "snap"
+ ],
+ "cubism": [
+  "triangles",
+  {
+   "n": 14,
+   "size": 0.4,
+   "k": 4,
+   "jrot": 0.4,
+   "rot": 0.2,
+   "a": 0.85,
+   "ci": 1
+  },
+  "book",
+  "left",
+  0,
+  1400,
+  "inout"
+ ],
+ "surrealism": [
+  "photo",
+  {
+   "sky": [
+    0,
+    4
+   ],
+   "horizon": 0.62,
+   "hill": 0.05,
+   "ground": 2,
+   "sun": [
+    0.72,
+    0.3,
+    0.1
+   ],
+   "grain": 120,
+   "vignette": 0.3
+  },
+  "book",
+  "left",
+  0,
+  2000,
+  "inout"
+ ],
+ "dada-collage": [
+  "paper",
+  {
+   "n": 9,
+   "r": [
+    0.08,
+    0.2
+   ],
+   "k": 3,
+   "a": 1,
+   "torn": 3,
+   "rot": 0.5
+  },
+  "mono",
+  "right",
+  0,
+  1600,
+  "steps"
+ ],
+ "pop-art": [
+  "dots",
+  {
+   "spacing": 11,
+   "r": 0.014,
+   "ci": 1,
+   "a": 0.9,
+   "jitter": 0,
+   "fade": 0.7
+  },
+  "bold",
+  "bottom",
+  2,
+  800,
+  "snap"
+ ],
+ "op-art": [
+  "rings",
+  {
+   "n": 14,
+   "thick": 5,
+   "k": 2,
+   "ci": 1,
+   "cx": 0.5,
+   "cy": 0.55,
+   "rs": 0.8,
+   "a": 1
+  },
+  "bold",
+  "top",
+  0,
+  1200,
+  "inout"
+ ],
+ "art-deco": [
+  "rays",
+  {
+   "n": 15,
+   "ox": 0.5,
+   "oy": 1.1,
+   "lw": 3,
+   "k": 2,
+   "ci": 1,
+   "a": 0.9
+  },
+  "narrow caps",
+  "top",
+  0,
+  1400,
+  "inout"
+ ],
+ "art-nouveau": [
+  "ornament",
+  {
+   "n": 3,
+   "turns": 2.5,
+   "lw": 2.5,
+   "ci": 3,
+   "a": 0.9
+  },
+  "serif",
+  "bottom",
+  0,
+  2200,
+  "inout"
+ ],
+ "arts-and-crafts": [
+  "grid",
+  {
+   "cols": 6,
+   "rows": 4,
+   "lw": 2,
+   "cell": [
+    2,
+    1
+   ],
+   "cellC": 3,
+   "a": 1
+  },
+  "serif",
+  "left",
+  0,
+  1000,
+  "inout"
+ ],
+ "swiss-style": [
+  "grid",
+  {
+   "cols": 6,
+   "rows": 4,
+   "lw": 1,
+   "cell": [
+    3,
+    1
+   ],
+   "cellC": 2,
+   "a": 1
+  },
+  "bold",
+  "left",
+  0,
+  900,
+  "inout"
+ ],
+ "mid-century-illustration": [
+  "circles",
+  {
+   "n": 6,
+   "r": [
+    0.1,
+    0.24
+   ],
+   "k": 3,
+   "ci": 2,
+   "a": 0.95
+  },
+  "bold",
+  "bottom",
+  0,
+  1200,
+  "back"
+ ],
+ "memphis": [
+  "triangles",
+  {
+   "n": 16,
+   "size": 0.11,
+   "k": 4,
+   "jrot": 1,
+   "rot": 0.4,
+   "a": 1,
+   "ci": 1
+  },
+  "bold caps",
+  "bottom",
+  0,
+  900,
+  "back"
+ ],
+ "grunge": [
+  "noise",
+  {
+   "n": 9000,
+   "s": 2,
+   "a": 0.5
+  },
+  "narrow caps",
+  "diag",
+  0,
+  900,
+  "steps"
+ ],
+ "psychedelic": [
+  "wave",
+  {
+   "rows": 14,
+   "amp": 14,
+   "freq": 3,
+   "lw": 4,
+   "k": 4,
+   "ci": 1,
+   "a": 0.95,
+   "phase": 1.3
+  },
+  "book",
+  "center",
+  5,
+  1400,
+  "inout"
+ ],
+ "maximalism": [
+  "triangles",
+  {
+   "n": 44,
+   "size": 0.13,
+   "k": 5,
+   "jrot": 0.6,
+   "a": 0.9,
+   "ci": 1
+  },
+  "bold caps",
+  "left",
+  0,
+  1600,
+  "inout"
+ ],
+ "brutalism": [
+  "blocks",
+  {
+   "cols": 5,
+   "gap": 2,
+   "cells": [
+    [
+     0,
+     0,
+     2,
+     1.2,
+     1
+    ],
+    [
+     2.2,
+     0.2,
+     1.6,
+     1,
+     2
+    ],
+    [
+     3.9,
+     0,
+     1.1,
+     1.3,
+     1
+    ],
+    [
+     0.4,
+     1.4,
+     2.6,
+     0.8,
+     2
+    ],
+    [
+     3.2,
+     1.6,
+     1.8,
+     0.6,
+     1
+    ]
+   ]
+  },
+  "bold caps",
+  "left",
+  0,
+  700,
+  "snap"
+ ],
+ "ukiyo-e": [
+  "wave",
+  {
+   "rows": 7,
+   "amp": 18,
+   "freq": 2.2,
+   "lw": 6,
+   "k": 3,
+   "ci": 2,
+   "a": 0.95,
+   "phase": 0.6
+  },
+  "serif",
+  "top",
+  0,
+  1600,
+  "inout"
+ ],
+ "islamic-geometry": [
+  "star4",
+  {
+   "n": 14,
+   "r": 0.09,
+   "k": 2,
+   "ci": 2,
+   "a": 0.95
+  },
+  "serif",
+  "bottom",
+  0,
+  1600,
+  "inout"
+ ],
+ "scandinavian-design": [
+  "blocks",
+  {
+   "cols": 4,
+   "gap": 3,
+   "cells": [
+    [
+     0.1,
+     0.5,
+     1.2,
+     1.2,
+     4
+    ],
+    [
+     1.6,
+     0.1,
+     1,
+     2,
+     2
+    ],
+    [
+     2.8,
+     0.3,
+     1,
+     1.6,
+     3
+    ],
+    [
+     0.2,
+     2.2,
+     3.6,
+     0.12,
+     1
+    ]
+   ]
+  },
+  "sans",
+  "bottom",
+  0,
+  1000,
+  "inout"
+ ],
+ "googie": [
+  "star4",
+  {
+   "n": 9,
+   "r": 0.11,
+   "k": 2,
+   "ci": 1,
+   "a": 1
+  },
+  "bold",
+  "bottom",
+  0,
+  800,
+  "back"
+ ],
+ "polish-poster": [
+  "circles",
+  {
+   "n": 2,
+   "r": [
+    0.3,
+    0.42
+   ],
+   "k": 1,
+   "ci": 2,
+   "a": 0.95,
+   "stroke": 6,
+   "strokeC": 1
+  },
+  "bold",
+  "diag",
+  0,
+  500,
+  "snap"
+ ],
+ "kinetic-art": [
+  "stripes",
+  {
+   "angle": 90,
+   "widths": [
+    26,
+    10,
+    26,
+    10
+   ],
+   "gap": 1,
+   "a": 1
+  },
+  "bold",
+  "bottom",
+  0,
+  900,
+  "lin"
+ ],
+ "baroque": [
+  "blob",
+  {
+   "n": 5,
+   "r": 0.42,
+   "k": 2,
+   "ci": 3,
+   "a": 0.55,
+   "at": [
+    [
+     0.3,
+     0.3
+    ],
+    [
+     0.7,
+     0.6
+    ],
+    [
+     0.5,
+     0.85
+    ],
+    [
+     0.8,
+     0.2
+    ],
+    [
+     0.2,
+     0.7
+    ]
+   ]
+  },
+  "book",
+  "left",
+  0,
+  2600,
+  "inout"
+ ],
+ "renaissance": [
+  "photo",
+  {
+   "sky": [
+    2,
+    0
+   ],
+   "horizon": 0.64,
+   "hill": 0.05,
+   "ground": 4,
+   "sun": [
+    0.3,
+    0.3,
+    0.07
+   ],
+   "grain": 160,
+   "vignette": 0.4
+  },
+  "serif",
+  "left",
+  0,
+  2200,
+  "inout"
+ ],
+ "impressionism": [
+  "dots",
+  {
+   "spacing": 9,
+   "r": 0.007,
+   "ci": 1,
+   "a": 0.7,
+   "jitter": 0.9,
+   "fade": 0
+  },
+  "serif",
+  "bottom",
+  0,
+  1800,
+  "inout"
+ ],
+ "expressionism": [
+  "triangles",
+  {
+   "n": 10,
+   "size": 0.42,
+   "k": 3,
+   "ci": 1,
+   "jrot": 0.3,
+   "a": 0.95
+  },
+  "bold",
+  "left",
+  0,
+  600,
+  "snap"
+ ],
+ "fauvism": [
+  "circles",
+  {
+   "n": 5,
+   "r": [
+    0.16,
+    0.3
+   ],
+   "k": 4,
+   "ci": 1,
+   "a": 0.95
+  },
+  "bold",
+  "bottom",
+  4,
+  700,
+  "back"
+ ],
+ "wabi-sabi": [
+  "blob",
+  {
+   "n": 4,
+   "r": 0.4,
+   "k": 2,
+   "ci": 2,
+   "a": 0.22,
+   "at": [
+    [
+     0.3,
+     0.4
+    ],
+    [
+     0.7,
+     0.6
+    ],
+    [
+     0.5,
+     0.8
+    ],
+    [
+     0.8,
+     0.25
+    ]
+   ]
+  },
+  "serif",
+  "bottom",
+  1,
+  2200,
+  "inout"
+ ],
+ "art-brut": [
+  "hatch",
+  {
+   "angle": -22,
+   "gap": 10,
+   "lw": 3,
+   "a": 0.9
+  },
+  "bold caps",
+  "diag",
+  0,
+  900,
+  "steps"
+ ],
+ "didone-display": [
+  "lines",
+  {
+   "n": 10,
+   "gap": 0.012,
+   "h": 0.014,
+   "top": 0.05,
+   "x": 0.08,
+   "ci": 1,
+   "accentRow": 3,
+   "accent": 2
+  },
+  "book",
+  "bottom",
+  0,
+  1000,
+  "inout"
+ ],
+ "geometric-sans": [
+  "lines",
+  {
+   "n": 10,
+   "gap": 0.012,
+   "h": 0.014,
+   "top": 0.05,
+   "x": 0.08,
+   "ci": 1,
+   "accentRow": 4,
+   "accent": 2
+  },
+  "sans caps ls",
+  "bottom",
+  0,
+  1000,
+  "inout"
+ ],
+ "grotesque-utilitarian": [
+  "lines",
+  {
+   "n": 11,
+   "gap": 0.01,
+   "h": 0.013,
+   "top": 0.05,
+   "x": 0.06,
+   "ci": 1,
+   "accentRow": 5,
+   "accent": 2
+  },
+  "bold",
+  "right",
+  0,
+  700,
+  "out"
+ ],
+ "humanist-sans": [
+  "lines",
+  {
+   "n": 10,
+   "gap": 0.014,
+   "h": 0.014,
+   "top": 0.05,
+   "x": 0.08,
+   "ci": 1,
+   "accentRow": 2,
+   "accent": 2
+  },
+  "sans",
+  "bottom",
+  0,
+  1000,
+  "inout"
+ ],
+ "ui-grotesque": [
+  "frame",
+  {
+   "panels": [
+    [
+     0.08,
+     0.08,
+     0.5,
+     0.14,
+     1,
+     2
+    ],
+    [
+     0.08,
+     0.28,
+     0.84,
+     0.08,
+     4,
+     2
+    ],
+    [
+     0.08,
+     0.42,
+     0.84,
+     0.08,
+     4,
+     2
+    ],
+    [
+     0.08,
+     0.56,
+     0.28,
+     0.1,
+     2,
+     2
+    ]
+   ],
+   "dir": "up"
+  },
+  "sys",
+  "bottom",
+  0,
+  500,
+  "out"
+ ],
+ "blackletter": [
+  "lines",
+  {
+   "n": 9,
+   "gap": 0.014,
+   "h": 0.015,
+   "top": 0.05,
+   "x": 0.08,
+   "ci": 1,
+   "accentRow": 2,
+   "accent": 2
+  },
+  "serif caps",
+  "bottom",
+  0,
+  1600,
+  "inout"
+ ],
+ "victorian-ornamental": [
+  "ornament",
+  {
+   "n": 3,
+   "turns": 2.5,
+   "lw": 1.5,
+   "ci": 3,
+   "a": 0.9
+  },
+  "book caps ls",
+  "center",
+  0,
+  1600,
+  "inout"
+ ],
+ "slab-serif": [
+  "stripes",
+  {
+   "angle": 0,
+   "widths": [
+    6,
+    14,
+    6,
+    14,
+    6,
+    14
+   ],
+   "gap": 1,
+   "a": 1
+  },
+  "serif",
+  "left",
+  0,
+  800,
+  "out"
+ ],
+ "art-deco-type": [
+  "rays",
+  {
+   "n": 16,
+   "ox": 0.5,
+   "oy": 1.1,
+   "lw": 2,
+   "k": 2,
+   "ci": 1,
+   "a": 0.9
+  },
+  "narrow caps ls",
+  "top",
+  0,
+  1400,
+  "inout"
+ ],
+ "constructivist-type": [
+  "wedge",
+  {
+   "from": "br",
+   "depth": 0.5,
+   "ci": 2
+  },
+  "narrow caps",
+  "diag",
+  0,
+  500,
+  "snap"
+ ],
+ "psychedelic-lettering": [
+  "wave",
+  {
+   "rows": 10,
+   "amp": 16,
+   "freq": 2.5,
+   "lw": 5,
+   "k": 4,
+   "ci": 1,
+   "a": 0.95,
+   "phase": 1.3
+  },
+  "bold",
+  "center",
+  5,
+  1400,
+  "inout"
+ ],
+ "brush-sign-lettering": [
+  "contour",
+  {
+   "rows": 5,
+   "amp": 22,
+   "freq": 1.2,
+   "lw": 9,
+   "k": 2,
+   "ci": 2,
+   "a": 0.95,
+   "noise": 3
+  },
+  "serif",
+  "bottom",
+  0,
+  1400,
+  "inout"
+ ],
+ "spencerian-script": [
+  "ornament",
+  {
+   "n": 2,
+   "turns": 3,
+   "lw": 1.2,
+   "ci": 1,
+   "a": 0.85
+  },
+  "serif",
+  "bottom",
+  0,
+  2000,
+  "inout"
+ ],
+ "typewriter-mono": [
+  "glyph",
+  {
+   "s": 18,
+   "chars": "aehikmnorstuw .",
+   "density": 0.5,
+   "k": 1,
+   "f": 0.9,
+   "mono": true,
+   "a": 0.9
+  },
+  "mono",
+  "bottom",
+  0,
+  1200,
+  "steps"
+ ],
+ "dot-matrix-type": [
+  "dots",
+  {
+   "spacing": 9,
+   "r": 0.006,
+   "ci": 3,
+   "a": 0.9,
+   "jitter": 0,
+   "fade": 0.6
+  },
+  "mono",
+  "bottom",
+  0,
+  800,
+  "steps"
+ ],
+ "variable-type": [
+  "lines",
+  {
+   "n": 9,
+   "gap": 0.014,
+   "h": 0.016,
+   "top": 0.05,
+   "x": 0.08,
+   "ci": 1,
+   "accentRow": 2,
+   "accent": 2
+  },
+  "sys",
+  "right",
+  0,
+  1200,
+  "inout"
+ ],
+ "full-animation": [
+  "sphere",
+  {
+   "steps": 0,
+   "c0": 0
+  },
+  "sans",
+  "bottom",
+  2,
+  900,
+  "back"
+ ],
+ "squash-stretch-cartoon": [
+  "circles",
+  {
+   "n": 3,
+   "r": [
+    0.2,
+    0.3
+   ],
+   "k": 2,
+   "ci": 1,
+   "a": 1
+  },
+  "bold",
+  "bottom",
+  3,
+  700,
+  "back"
+ ],
+ "anime-limited": [
+  "stripes",
+  {
+   "angle": 0,
+   "widths": [
+    4,
+    34,
+    3,
+    34
+   ],
+   "gap": 1,
+   "a": 0.9
+  },
+  "bold",
+  "right",
+  3,
+  400,
+  "snap"
+ ],
+ "cutout-motion": [
+  "paper",
+  {
+   "n": 7,
+   "r": [
+    0.1,
+    0.22
+   ],
+   "k": 3,
+   "a": 1,
+   "torn": 3,
+   "rot": 0.4
+  },
+  "bold",
+  "left",
+  0,
+  1200,
+  "back"
+ ],
+ "kinetic-typography": [
+  "type",
+  {
+   "word": "MOVE",
+   "size": 0.42,
+   "x": 0.06,
+   "y": 0.4,
+   "gap": 3,
+   "a": 0.95
+  },
+  "bold",
+  "bottom",
+  2,
+  900,
+  "snap"
+ ],
+ "title-sequence": [
+  "stripes",
+  {
+   "angle": 90,
+   "widths": [
+    3,
+    44,
+    3,
+    44
+   ],
+   "gap": 1,
+   "a": 1
+  },
+  "serif",
+  "center",
+  0,
+  2000,
+  "inout"
+ ],
+ "data-story-motion": [
+  "skyline",
+  {
+   "w": [
+    0.07,
+    0.09
+   ],
+   "h": [
+    0.15,
+    0.6
+   ],
+   "k": 1,
+   "ci": 1,
+   "windows": 0
+  },
+  "sans",
+  "top",
+  0,
+  900,
+  "out"
+ ],
+ "morph-liquid": [
+  "blob",
+  {
+   "n": 3,
+   "r": 0.4,
+   "k": 2,
+   "ci": 2,
+   "at": [
+    [
+     0.35,
+     0.4
+    ],
+    [
+     0.6,
+     0.55
+    ],
+    [
+     0.5,
+     0.75
+    ]
+   ],
+   "a": 0.95
+  },
+  "sans",
+  "bottom",
+  0,
+  1200,
+  "inout"
+ ],
+ "spring-microinteraction": [
+  "frame",
+  {
+   "panels": [
+    [
+     0.1,
+     0.08,
+     0.5,
+     0.3,
+     1,
+     2
+    ],
+    [
+     0.6,
+     0.08,
+     0.3,
+     0.3,
+     2
+    ],
+    [
+     0.1,
+     0.44,
+     0.8,
+     0.2,
+     4
+    ]
+   ],
+   "dir": "up"
+  },
+  "sys",
+  "bottom",
+  0,
+  600,
+  "back"
+ ],
+ "parallax-multilayer": [
+  "photo",
+  {
+   "sky": [
+    3,
+    2
+   ],
+   "horizon": 0.6,
+   "hill": 0.1,
+   "hillFreq": 2,
+   "ground": 1,
+   "sun": [
+    0.7,
+    0.3,
+    0.06
+   ],
+   "grain": 0,
+   "vignette": 0.2
+  },
+  "serif",
+  "left",
+  0,
+  2400,
+  "inout"
+ ],
+ "rotoscope": [
+  "hatch",
+  {
+   "angle": -35,
+   "gap": 5,
+   "lw": 1.5,
+   "cross": true,
+   "a": 0.6
+  },
+  "serif",
+  "right",
+  3,
+  1600,
+  "inout"
+ ],
+ "stop-motion-look": [
+  "cubes",
+  {
+   "cols": 4,
+   "k": 3,
+   "skip": 0
+  },
+  "bold",
+  "bottom",
+  3,
+  1000,
+  "back"
+ ],
+ "pixel-sprite-animation": [
+  "pixels",
+  {
+   "size": 14,
+   "density": 0.3,
+   "k": 3,
+   "a": 1
+  },
+  "mono",
+  "bottom",
+  0,
+  600,
+  "steps"
+ ],
+ "brutalist-motion": [
+  "blocks",
+  {
+   "cols": 4,
+   "gap": 0,
+   "cells": [
+    [
+     0,
+     0,
+     2,
+     1,
+     1
+    ],
+    [
+     2,
+     0,
+     2,
+     1,
+     2
+    ],
+    [
+     0,
+     1,
+     1,
+     1,
+     3
+    ],
+    [
+     1,
+     1,
+     3,
+     1,
+     1
+    ]
+   ]
+  },
+  "bold caps",
+  "bottom",
+  0,
+  200,
+  "steps"
+ ],
+ "swiss-grid-motion": [
+  "grid",
+  {
+   "cols": 8,
+   "rows": 5,
+   "lw": 1,
+   "cell": [
+    5,
+    2
+   ],
+   "cellC": 2,
+   "a": 1
+  },
+  "bold",
+  "left",
+  0,
+  900,
+  "inout"
+ ],
+ "glitch-transition": [
+  "stripes",
+  {
+   "angle": 0,
+   "widths": [
+    6,
+    4,
+    6,
+    4,
+    6,
+    4
+   ],
+   "gap": 1,
+   "a": 1
+  },
+  "mono",
+  "center",
+  0,
+  300,
+  "lin"
+ ],
+ "generative-flow": [
+  "contour",
+  {
+   "rows": 14,
+   "amp": 20,
+   "freq": 4,
+   "lw": 1.2,
+   "k": 2,
+   "ci": 2,
+   "a": 0.7,
+   "noise": 14
+  },
+  "mono",
+  "bottom",
+  0,
+  3000,
+  "lin"
+ ],
+ "draw-on-explainer": [
+  "contour",
+  {
+   "rows": 4,
+   "amp": 26,
+   "freq": 1.3,
+   "lw": 3,
+   "k": 1,
+   "ci": 1,
+   "a": 1,
+   "noise": 8
+  },
+  "bold",
+  "right",
+  0,
+  2000,
+  "inout"
+ ],
+ "origami-fold": [
+  "wedge",
+  {
+   "from": "tr",
+   "depth": 0.5,
+   "ci": 1
+  },
+  "sans",
+  "left",
+  0,
+  600,
+  "inout"
+ ],
+ "smear-frame-action": [
+  "stripes",
+  {
+   "angle": 90,
+   "widths": [
+    10,
+    30,
+    10,
+    30,
+    4,
+    30
+   ],
+   "gap": 1,
+   "a": 1
+  },
+  "bold caps",
+  "left",
+  1,
+  300,
+  "lin"
+ ],
+ "flat-design": [
+  "frame",
+  {
+   "panels": [
+    [
+     0.08,
+     0.1,
+     0.4,
+     0.14,
+     1,
+     2
+    ],
+    [
+     0.08,
+     0.3,
+     0.84,
+     0.09,
+     5,
+     5
+    ],
+    [
+     0.08,
+     0.43,
+     0.84,
+     0.09,
+     5,
+     5
+    ],
+    [
+     0.08,
+     0.58,
+     0.28,
+     0.12,
+     2,
+     3
+    ]
+   ],
+   "dir": "up"
+  },
+  "bold",
+  "bottom",
+  0,
+  500,
+  "out"
+ ],
+ "material-3-expressive": [
+  "panels",
+  {
+   "cols": 4,
+   "rows": 3,
+   "k": 5,
+   "gap": 2,
+   "a": 1
+  },
+  "sans",
+  "bottom",
+  0,
+  900,
+  "back"
+ ],
+ "apple-hig": [
+  "frame",
+  {
+   "panels": [
+    [
+     0.08,
+     0.08,
+     0.84,
+     0.12,
+     4,
+     1
+    ],
+    [
+     0.08,
+     0.24,
+     0.84,
+     0.12,
+     4,
+     1
+    ],
+    [
+     0.08,
+     0.4,
+     0.84,
+     0.12,
+     4,
+     1
+    ],
+    [
+     0.08,
+     0.56,
+     0.4,
+     0.14,
+     2,
+     3
+    ]
+   ],
+   "dir": "up"
+  },
+  "sans",
+  "bottom",
+  0,
+  450,
+  "out"
+ ],
+ "glassmorphism": [
+  "blob",
+  {
+   "n": 5,
+   "r": 0.45,
+   "k": 4,
+   "ci": 2,
+   "a": 0.9,
+   "at": [
+    [
+     0.25,
+     0.3
+    ],
+    [
+     0.75,
+     0.25
+    ],
+    [
+     0.5,
+     0.6
+    ],
+    [
+     0.2,
+     0.8
+    ],
+    [
+     0.8,
+     0.8
+    ]
+   ]
+  },
+  "sans",
+  "inside",
+  0,
+  1800,
+  "inout"
+ ],
+ "neumorphism": [
+  "soft",
+  {
+   "cols": 3,
+   "rows": 2,
+   "sz": 56,
+   "gap": 14,
+   "r": 14,
+   "accent": 2
+  },
+  "sans",
+  "bottom",
+  0,
+  500,
+  "out"
+ ],
+ "skeuomorphism": [
+  "sphere",
+  {
+   "steps": 4,
+   "c0": 1
+  },
+  "serif",
+  "bottom",
+  5,
+  1200,
+  "inout"
+ ],
+ "claymorphism": [
+  "circles",
+  {
+   "n": 5,
+   "r": [
+    0.18,
+    0.32
+   ],
+   "k": 4,
+   "ci": 2,
+   "a": 1,
+   "stroke": 6,
+   "strokeC": 1
+  },
+  "bold",
+  "bottom",
+  0,
+  700,
+  "back"
+ ],
+ "bento-grid": [
+  "blocks",
+  {
+   "cols": 4,
+   "gap": 4,
+   "cells": [
+    [
+     0,
+     0,
+     2,
+     0.6,
+     5
+    ],
+    [
+     2,
+     0,
+     1,
+     0.6,
+     3
+    ],
+    [
+     3,
+     0,
+     1,
+     0.6,
+     2
+    ],
+    [
+     0,
+     0.68,
+     1,
+     0.6,
+     4
+    ],
+    [
+     1,
+     0.68,
+     2,
+     0.6,
+     5
+    ],
+    [
+     3,
+     0.68,
+     1,
+     0.6,
+     3
+    ]
+   ]
+  },
+  "sans",
+  "bottom",
+  0,
+  800,
+  "out"
+ ],
+ "web-brutalism": [
+  "blocks",
+  {
+   "cols": 4,
+   "gap": 4,
+   "cells": [
+    [
+     0,
+     0,
+     2,
+     0.6,
+     3
+    ],
+    [
+     2,
+     0,
+     1,
+     0.6,
+     2
+    ],
+    [
+     3,
+     0,
+     1,
+     1.25,
+     4
+    ],
+    [
+     0,
+     0.68,
+     1,
+     0.6,
+     5
+    ],
+    [
+     1,
+     0.68,
+     2,
+     0.6,
+     1
+    ]
+   ]
+  },
+  "bold caps",
+  "right",
+  0,
+  300,
+  "steps"
+ ],
+ "anti-design-web": [
+  "glyph",
+  {
+   "s": 16,
+   "chars": "##>?<!_",
+   "density": 0.2,
+   "k": 4,
+   "f": 0.9,
+   "a": 0.9
+  },
+  "sys",
+  "center",
+  2,
+  500,
+  "steps"
+ ],
+ "y2k-web": [
+  "glowdot",
+  {
+   "n": 24,
+   "r": 0.03,
+   "k": 4,
+   "ci": 2,
+   "blur": 12,
+   "a": 0.8
+  },
+  "sans caps",
+  "center",
+  0,
+  1400,
+  "inout"
+ ],
+ "frutiger-aero": [
+  "photo",
+  {
+   "sky": [
+    5,
+    4
+   ],
+   "horizon": 0.66,
+   "hill": 0.08,
+   "hillFreq": 1.4,
+   "ground": 2,
+   "sun": [
+    0.25,
+    0.3,
+    0.08
+   ],
+   "grain": 0,
+   "vignette": 0
+  },
+  "sans",
+  "top",
+  0,
+  2000,
+  "inout"
+ ],
+ "cyberpunk-ui": [
+  "wire",
+  {
+   "segs": 40,
+   "a": 0.6
+  },
+  "mono caps",
+  "bottom",
+  0,
+  900,
+  "snap"
+ ],
+ "cassette-futurism-ui": [
+  "frame",
+  {
+   "panels": [
+    [
+     0.06,
+     0.08,
+     0.5,
+     0.34,
+     1,
+     3
+    ],
+    [
+     0.06,
+     0.5,
+     0.88,
+     0.4,
+     4,
+     2
+    ],
+    [
+     0.6,
+     0.08,
+     0.34,
+     0.34,
+     4,
+     5
+    ]
+   ],
+   "dir": "up"
+  },
+  "mono",
+  "bottom",
+  0,
+  600,
+  "steps"
+ ],
+ "terminal-monospace": [
+  "lines",
+  {
+   "n": 12,
+   "gap": 0.012,
+   "h": 0.012,
+   "top": 0.06,
+   "x": 0.08,
+   "ci": 2,
+   "accentRow": 3,
+   "accent": 1
+  },
+  "mono",
+  "bottom",
+  0,
+  900,
+  "steps"
+ ],
+ "retro-windows-ui": [
+  "frame",
+  {
+   "panels": [
+    [
+     0.1,
+     0.08,
+     0.8,
+     0.6,
+     1,
+     2
+    ],
+    [
+     0.1,
+     0.08,
+     0.8,
+     0.08,
+     2,
+     3
+    ],
+    [
+     0.1,
+     0.72,
+     0.3,
+     0.12,
+     1,
+     1
+    ]
+   ],
+   "dir": "none"
+  },
+  "sys",
+  "bottom",
+  0,
+  300,
+  "steps"
+ ],
+ "hand-drawn-ui": [
+  "contour",
+  {
+   "rows": 5,
+   "amp": 26,
+   "freq": 1.4,
+   "lw": 3,
+   "k": 2,
+   "ci": 2,
+   "a": 1,
+   "noise": 10
+  },
+  "book",
+  "bottom",
+  0,
+  1400,
+  "inout"
+ ],
+ "spatial-ui": [
+  "blob",
+  {
+   "n": 4,
+   "r": 0.4,
+   "k": 3,
+   "ci": 2,
+   "a": 0.45,
+   "at": [
+    [
+     0.3,
+     0.35
+    ],
+    [
+     0.7,
+     0.3
+    ],
+    [
+     0.5,
+     0.65
+    ],
+    [
+     0.25,
+     0.8
+    ]
+   ]
+  },
+  "sans",
+  "bottom",
+  0,
+  1600,
+  "inout"
+ ],
+ "automotive-hmi": [
+  "rings",
+  {
+   "n": 3,
+   "thick": 12,
+   "k": 2,
+   "ci": 1,
+   "cx": 0.5,
+   "cy": 0.5,
+   "rs": 0.9,
+   "a": 1
+  },
+  "sans caps",
+  "top",
+  0,
+  900,
+  "out"
+ ],
+ "hud-fui": [
+  "arcs",
+  {
+   "n": 10,
+   "r0": 24,
+   "step": 13,
+   "lw": 2,
+   "k": 2,
+   "ci": 1,
+   "cx": 0.5,
+   "cy": 0.5,
+   "a0": -90,
+   "sw": 250,
+   "a": 0.9
+  },
+  "mono",
+  "bottom",
+  0,
+  1200,
+  "lin"
+ ],
+ "signage-wayfinding": [
+  "frame",
+  {
+   "panels": [
+    [
+     0.08,
+     0.2,
+     0.5,
+     0.16,
+     1,
+     2
+    ],
+    [
+     0.08,
+     0.42,
+     0.5,
+     0.16,
+     1,
+     3
+    ],
+    [
+     0.08,
+     0.64,
+     0.5,
+     0.16,
+     1,
+     5
+    ]
+   ],
+   "dir": "left"
+  },
+  "bold",
+  "right",
+  0,
+  400,
+  "snap"
+ ],
+ "dot-matrix-ui": [
+  "glyph",
+  {
+   "s": 14,
+   "chars": "01",
+   "density": 0.18,
+   "k": 1,
+   "f": 0.85,
+   "mono": true,
+   "a": 0.95
+  },
+  "mono",
+  "bottom",
+  0,
+  600,
+  "steps"
+ ],
+ "dark-saas-minimal": [
+  "lines",
+  {
+   "n": 9,
+   "gap": 0.02,
+   "h": 0.012,
+   "top": 0.08,
+   "x": 0.08,
+   "ci": 2,
+   "accentRow": 2,
+   "accent": 3
+  },
+  "sans",
+  "bottom",
+  0,
+  700,
+  "out"
+ ],
+ "playful-kid-ui": [
+  "circles",
+  {
+   "n": 6,
+   "r": [
+    0.14,
+    0.26
+   ],
+   "k": 4,
+   "ci": 2,
+   "a": 1,
+   "stroke": 5,
+   "strokeC": 1
+  },
+  "bold",
+  "bottom",
+  0,
+  600,
+  "back"
+ ],
+ "e-ink-low-power": [
+  "lines",
+  {
+   "n": 8,
+   "gap": 0.022,
+   "h": 0.018,
+   "top": 0.08,
+   "x": 0.08,
+   "ci": 1,
+   "accentRow": 1,
+   "accent": 2
+  },
+  "serif",
+  "bottom",
+  0,
+  200,
+  "steps"
+ ],
+ "clinical-accessible": [
+  "frame",
+  {
+   "panels": [
+    [
+     0.08,
+     0.08,
+     0.84,
+     0.1,
+     4,
+     1
+    ],
+    [
+     0.08,
+     0.22,
+     0.6,
+     0.1,
+     4,
+     1
+    ],
+    [
+     0.08,
+     0.36,
+     0.2,
+     0.12,
+     2,
+     3
+    ],
+    [
+     0.08,
+     0.54,
+     0.84,
+     0.1,
+     4,
+     1
+    ],
+    [
+     0.08,
+     0.68,
+     0.84,
+     0.1,
+     4,
+     3
+    ]
+   ],
+   "dir": "up"
+  },
+  "sans",
+  "bottom",
+  0,
+  400,
+  "out"
+ ]
+}

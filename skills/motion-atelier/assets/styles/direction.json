@@ -1,0 +1,457 @@
+[
+  {
+    "id": "realistic",
+    "name": "Realism",
+    "label_vi": "Tả thực · thực tế",
+    "aliases": ["photoreal", "thực tế", "tả thực", "tương thực", "lifelike"],
+    "family": "direction",
+    "media": ["3d", "graphic", "ui", "motion", "game", "photo"],
+    "origin": "19th-century European Realist painting (Courbet) and, in games, the physically based rendering pipeline that became standard in the 2010s.",
+    "idea": "Believability comes from evidence: correct proportions, plausible weight, and wear only where hands and surfaces actually meet.",
+    "signatures": [
+      "Proportions, joins and fasteners behave like a working object",
+      "One material story per part: paint over metal, matte plastic, brushed edges",
+      "Wear at contact points and edges only, never uniform grunge",
+      "Light from a motivated source; reflections follow the environment"
+    ],
+    "avoid": [
+      "Even dirt and noise over every surface; real objects are worn unevenly",
+      "Glow added to sell realism; the scene lights the object, not the reverse",
+      "Invented details that no working device would have"
+    ],
+    "axes": {
+      "shape": "Chọn tỷ lệ theo ngữ cảnh, điểm tỳ và cách cầm. Đổi độ bo theo vật liệu. Chỉ mòn ở cạnh có tiếp xúc.",
+      "finish": "Kim loại sơn, nhựa nhám và một bề mặt xuyên sáng. Kiểm tra dưới nguồn sáng trung tính trước khi thêm ánh sáng cảnh.",
+      "palette": ["#15272D", "#43645D", "#FAE7C3", "#F88030"],
+      "ui": "Số đều cột, nhãn ngắn, biểu tượng có tỷ lệ như dụng cụ đo. Dùng nền đục ở vùng cần đọc nhanh.",
+      "motion": "Tăng tốc theo trọng lượng, dừng có quán tính nhẹ và để bóng tiếp xúc bám đúng vật.",
+      "type": "Neutral sans with open counters and tabular numerals, lettered like a measuring instrument; no display faces.",
+      "layout": "Calm and aligned, information first; nothing floats without a reason and each group has a clear reading order."
+    },
+    "mood": ["grounded", "precise", "trustworthy"],
+    "pairs": ["minimal", "craft"],
+    "example": "props/realistic.glb"
+  },
+  {
+    "id": "fantasy",
+    "name": "Fantasy",
+    "label_vi": "Giả tưởng · kỳ ảo",
+    "aliases": ["magic", "kỳ ảo", "giả tưởng", "epic", "enchanted"],
+    "family": "direction",
+    "media": ["3d", "graphic", "ui", "motion", "game"],
+    "origin": "European Romantic and Pre-Raphaelite painting of the 1800s, later shaped by fantasy book illustration and film concept art.",
+    "idea": "One supernatural rule decides every form: what the magic does dictates where the shapes, the light and the ornament go.",
+    "signatures": [
+      "A single visible magic rule repeated along one axis",
+      "Precious materials set against plain ones, light pooled at the source",
+      "Ornament that traces structure instead of being sprinkled on top",
+      "Calm negative space around the focal glow"
+    ],
+    "avoid": [
+      "Ornament everywhere with no quiet area for the eye",
+      "Glow as a substitute for design; switch it off and the shape must still work",
+      "Generic runes and crystals unrelated to what the object does"
+    ],
+    "axes": {
+      "shape": "Một quy luật siêu nhiên chi phối toàn vật. Lặp nhịp cung tròn, chóp tinh thể và khe rỗng theo cùng một trục.",
+      "finish": "Vàng cũ trên đá ngọc, tâm sáng lạnh. Nguồn phép thuật phải hắt màu lên bề mặt gần nhất.",
+      "palette": ["#151431", "#146D73", "#E9AA55", "#53EAF5"],
+      "ui": "Chữ có chân cho tên riêng, sans cho chỉ số. Dùng dấu ấn của thế giới để phân biệt trạng thái.",
+      "motion": "Đường sáng chạy từ nguồn tới kết quả, rồi tắt các điểm phụ. Người dùng được bỏ qua nghi thức dài.",
+      "type": "A display face with serifs or tails for proper names; a plain sans for numbers and stats.",
+      "layout": "Centered and ceremonial with a deliberate void around the source; hierarchy told by light, not by size alone."
+    },
+    "mood": ["magical", "precious", "ceremonial"],
+    "pairs": ["craft", "sci-fi"],
+    "example": "props/fantasy.glb"
+  },
+  {
+    "id": "comedy",
+    "name": "Comedy",
+    "label_vi": "Hài hước · vui nhộn",
+    "aliases": ["humor", "funny", "hài hước", "vui nhộn", "gag"],
+    "family": "direction",
+    "media": ["3d", "graphic", "ui", "motion", "game"],
+    "origin": "Sight gags of American animation in the 1930s–50s and later playful toy and product design.",
+    "idea": "Keep the function readable, then invert one expected proportion and place the punchline where nobody looks first.",
+    "signatures": [
+      "One deliberate proportion inverted, the rest honest",
+      "A deadpan detail that pays off on the second look",
+      "Two familiar materials in contrast, such as rubber against polished brass",
+      "Empty space around the gag so it reads instantly"
+    ],
+    "avoid": [
+      "Inverting several proportions at once, which turns the joke into noise",
+      "Eyes pasted onto an object with no reason to be alive",
+      "Jokes inside safety, money or error messages"
+    ],
+    "axes": {
+      "shape": "Giữ chức năng đủ rõ. Đảo một tỷ lệ có chủ ý, đặt chi tiết quan trọng nhất ở vị trí bất ngờ. Thử nét mặt tỉnh bơ.",
+      "finish": "Tương phản giữa hai chất liệu quen thuộc, ví dụ cao su và đồng đánh bóng. Cho khoảng trống quanh điểm gây cười.",
+      "palette": ["#35223F", "#FF8526", "#FFDC47", "#FFFAE8"],
+      "ui": "Tên dễ hiểu trước, một câu hài sau. Giữ nguyên nghĩa ở cảnh báo, tiền và lỗi.",
+      "motion": "Dừng một nhịp để người xem đoán, bật quá đích đúng một lần rồi ổn định. Cho phép ngắt.",
+      "type": "Rounded, slightly irregular letterforms with real weight; plain names first, jokes second.",
+      "layout": "Asymmetrical with the surprise offset from the focal point, so the eye finds it on the second pass."
+    },
+    "mood": ["playful", "witty", "warm"],
+    "pairs": ["cartoon", "cozy"],
+    "example": "props/comedy.glb"
+  },
+  {
+    "id": "cartoon",
+    "name": "Cartoon / toon",
+    "label_vi": "Hoạt hình · toon",
+    "aliases": ["toon", "cel", "hoạt hình", "animated cartoon", "stylized character"],
+    "family": "direction",
+    "media": ["3d", "graphic", "ui", "motion", "game"],
+    "origin": "American studio animation of the 1930s–50s; in games, cel-shaded rendering from the 2000s.",
+    "idea": "Read it in silhouette first: two or three large rounded masses carry the pose and every small part stays clear of its neighbour.",
+    "signatures": [
+      "Two or three large rounded masses per form",
+      "Two-step shadows and outlines that vary in weight",
+      "One large highlight with a consistent direction",
+      "Poses that read in pure black"
+    ],
+    "avoid": [
+      "Many small details that vanish in silhouette",
+      "Uniform line weight and uniform shadows",
+      "Static symmetrical poses; cartoons live in asymmetric action"
+    ],
+    "axes": {
+      "shape": "Hai hoặc ba khối bo lớn. Kiểm tra dáng hành động bằng bóng đen và nới khoảng cách giữa các bộ phận.",
+      "finish": "Mảng màu rõ, bóng hai cấp và đường viền có trọng lượng. Đặt đốm sáng lớn có cùng hướng.",
+      "palette": ["#211D34", "#10A7A3", "#FFE692", "#FA494A"],
+      "ui": "Chữ đậm có dấu tiếng Việt rõ, nút có chân đế, biểu tượng đọc được ở cỡ nhỏ. Tách trạng thái bằng hình.",
+      "motion": "Chuẩn bị, bật, nén rồi trở về dáng chính. Biến dạng lớp vẽ, giữ vùng chạm ổn định.",
+      "type": "Heavy rounded display type with clear Vietnamese diacritics; buttons with a visible base.",
+      "layout": "Open spacing between parts; nothing touches unless it should, and the pose sets the diagonal."
+    },
+    "mood": ["energetic", "friendly", "expressive"],
+    "pairs": ["comedy", "squash-stretch-cartoon"],
+    "example": "props/cartoon.glb"
+  },
+  {
+    "id": "sci-fi",
+    "name": "Science fiction",
+    "label_vi": "Khoa học viễn tưởng · sci-fi",
+    "aliases": ["scifi", "futuristic", "viễn tưởng", "tương lai", "technology"],
+    "family": "direction",
+    "media": ["3d", "graphic", "ui", "motion", "game"],
+    "origin": "Science-fiction pulp covers of the 1920s–50s and film production design such as 2001: A Space Odyssey (1968) and Alien (1979).",
+    "idea": "Pick one fictional technology and let every block show its state: what is powered, vented or stored is visible in the geometry.",
+    "signatures": [
+      "Repeating chamfers at one consistent angle with quiet panels between",
+      "Technical ceramic against dark metal and one limited light source",
+      "Labels and readouts that survive when the light is off",
+      "Forms that expose how the machine works"
+    ],
+    "avoid": [
+      "Greebles and panels with no function",
+      "Lights everywhere instead of one meaningful signal",
+      "Blue glow as the only sign of technology"
+    ],
+    "axes": {
+      "shape": "Chọn một công nghệ hư cấu và cho từng khối một vai trò thị giác. Dùng đường vát lặp theo một góc, chừa mảng yên.",
+      "finish": "Gốm kỹ thuật cạnh kim loại tối, một lõi phát sáng có giới hạn. Để bề mặt nhám ngắt giữa hai vùng bóng.",
+      "palette": ["#171334", "#53458B", "#A899F6", "#44E5E5"],
+      "ui": "Gom chỉ số theo khoảng cách đọc. Nhãn chức năng giữ tương phản ngay cả khi tắt ánh sáng.",
+      "motion": "Các mảng khóa đúng vị trí rồi mới phát tín hiệu. Tín hiệu có thể là số hoặc hình ngoài màu.",
+      "type": "Wide geometric sans or a condensed technical face; numeric readouts in tabular figures.",
+      "layout": "Grouped by reading distance, with a restrained panel and one loud signal."
+    },
+    "mood": ["technical", "forward-looking", "controlled"],
+    "pairs": ["minimal", "realistic"],
+    "example": "props/reef.glb"
+  },
+  {
+    "id": "sport",
+    "name": "Sports graphics",
+    "label_vi": "Thể thao · tốc độ",
+    "aliases": ["racing", "esports", "thể thao", "tốc độ", "đua"],
+    "family": "direction",
+    "media": ["graphic", "ui", "motion", "game"],
+    "origin": "Racing livery and stadium signage of the 1960s–70s, then broadcast sports graphics of the 1990s.",
+    "idea": "One diagonal, a compressed nose and a long tail: direction is communicated before anything moves.",
+    "signatures": [
+      "One dominant diagonal shared by every element",
+      "One large number as the hero, no labels on every edge",
+      "Gloss paint, rubber and checkered-flag motifs",
+      "High-contrast tabular numerals"
+    ],
+    "avoid": [
+      "Speed lines, flames and stripes without a direction of travel",
+      "Logos and labels crowded at every edge",
+      "Skewed text on every element"
+    ],
+    "axes": {
+      "shape": "Một trục nghiêng, đầu nén và đuôi kéo dài. Dùng khoảng âm vạch hướng di chuyển.",
+      "finish": "Sơn bóng, cao su và mảng cờ đua. Để một con số chiếm vị trí chính, tránh dán nhãn ở mọi mép.",
+      "palette": ["#202331", "#FF5A19", "#FF9A31", "#FFF6C5"],
+      "ui": "Số lớn đều cột, tương phản cao. Căn bảng kết quả theo chữ số cuối.",
+      "motion": "Dải chuyển động theo hướng đua, sau đó chốt số ở một vị trí cố định.",
+      "type": "Extended bold sans and wide tabular numerals aligned on the last digit.",
+      "layout": "Results aligned to the last digit; speed shown near the action."
+    },
+    "mood": ["fast", "bold", "competitive"],
+    "pairs": ["sci-fi", "constructivism"],
+    "example": "props/rally.glb"
+  },
+  {
+    "id": "craft",
+    "name": "Craft: ceramics and lacquer",
+    "label_vi": "Thủ công · gốm và sơn mài",
+    "aliases": ["ceramic", "lacquer", "handmade", "thủ công", "gốm", "sơn mài", "mộc"],
+    "family": "direction",
+    "media": ["3d", "graphic", "ui", "motion"],
+    "origin": "East Asian lacquerware and ceramics, including Vietnamese sơn mài, and the Arts and Crafts movement of the late 1800s.",
+    "idea": "Let the making show: a fold, an inlay or a carving divides the form, and one broad face tells the picture.",
+    "signatures": [
+      "Seams, inlays and folds as the main lines",
+      "Ivory glaze, warm metal trim, dense printed motifs",
+      "One large face reserved for the picture",
+      "Grain direction and symmetry checked on both faces"
+    ],
+    "avoid": [
+      "Machine-perfect symmetry with no trace of the hand",
+      "Ornament scattered evenly instead of one picture face",
+      "Plastic-looking gloss on clay"
+    ],
+    "axes": {
+      "shape": "Đưa nếp gấp, đường khảm hoặc chạm khắc thành đường phân chia khối. Dành một mặt lớn cho hình kể chuyện.",
+      "finish": "Men ngà, viền kim loại ấm, hình in mảng đặc. Kiểm tra hướng vân và hai mặt đối xứng.",
+      "palette": ["#123536", "#177473", "#F4E6C9", "#E44B35"],
+      "ui": "Tiêu đề thanh, chữ đọc đơn giản. Dùng một nét khắc lặp ở điểm chuyển phần.",
+      "motion": "Nét vẽ mở từ đầu bút tới mảng đầy, kết thúc bằng một điểm sáng ngắn.",
+      "type": "Slender humanist serif or a clean sans; one carved stroke repeated at section breaks.",
+      "layout": "Panelled like a vessel, with a calm border around the picture."
+    },
+    "mood": ["warm", "handmade", "refined"],
+    "pairs": ["cozy", "ink"],
+    "example": "props/crane.glb"
+  },
+  {
+    "id": "minimal",
+    "name": "Minimalism",
+    "label_vi": "Tối giản · hiện đại",
+    "aliases": ["minimalist", "clean", "tối giản", "gọn", "simple"],
+    "family": "direction",
+    "media": ["graphic", "ui", "motion", "3d", "type"],
+    "origin": "1960s American minimal art, Dieter Rams' work at Braun from 1955, and Swiss typography.",
+    "idea": "Keep one main shape and a negative space that has a reason; remove details until function suffers, then stop.",
+    "signatures": [
+      "One dominant shape and one deliberate void",
+      "Two close surface values separated by lightness",
+      "A strict alignment axis and a clear type-size hierarchy",
+      "Exactly one prominent action per area"
+    ],
+    "avoid": [
+      "Emptiness mistaken for purpose; every void must earn its place",
+      "Grey-on-grey text that fails contrast",
+      "Whitespace used to hide unfinished design"
+    ],
+    "axes": {
+      "shape": "Giữ một hình chính và một khoảng trống có lý do. Thử bỏ từng chi tiết và đánh giá lại chức năng.",
+      "finish": "Hai bậc nhám gần nhau, ánh sáng rộng. Phân tách bề mặt bằng giá trị sáng tối.",
+      "palette": ["#172131", "#E1E6EA", "#FAFAF7", "#165BC6"],
+      "ui": "Một trục căn, kích thước chữ phân vai, duy nhất một hành động nổi trội mỗi vùng.",
+      "motion": "Đổi trạng thái tại chỗ, chỉ dịch khi cần chỉ nguồn và đích.",
+      "type": "One humanist sans in three sizes with an unmistakable hierarchy.",
+      "layout": "A single alignment axis; state changes happen in place and movement only explains source and destination."
+    },
+    "mood": ["calm", "ordered", "clear"],
+    "pairs": ["swiss-style", "realistic"]
+  },
+  {
+    "id": "noir",
+    "name": "Film noir",
+    "label_vi": "Điện ảnh đen · noir",
+    "aliases": ["crime", "neo-noir", "đen", "điện ảnh", "shadow"],
+    "family": "direction",
+    "media": ["graphic", "ui", "motion", "3d", "game", "photo"],
+    "origin": "Hollywood crime films of the 1940s–50s such as The Maltese Falcon (1941) and Double Indemnity (1944), lit in the German Expressionist tradition.",
+    "idea": "Solid black masses with slivers of hard light, asymmetric, with one identifying mark kept outside the outline.",
+    "signatures": [
+      "Large solid blacks and slanted slashes of light",
+      "One warm accent in a compressed palette",
+      "Scratched metal edges with cold rims on charcoal",
+      "Titles in sharp contrast, labels like an index"
+    ],
+    "avoid": [
+      "Grey fog everywhere: noir is black and white with hard edges",
+      "Film grain and glow that eat the text",
+      "A lazy blue night wash instead of shaped light"
+    ],
+    "axes": {
+      "shape": "Khối đen liền, khe sáng xiên, bất đối xứng. Giữ một dấu nhận diện ngoài đường viền.",
+      "finish": "Kim loại xước tạo viền lạnh trên nền than. Nén màu phụ và chừa một điểm ấm.",
+      "palette": ["#101116", "#323640", "#D9D5C9", "#D17253"],
+      "ui": "Tiêu đề tương phản nét, nhãn như chỉ mục. Bảo vệ chữ khỏi hạt phim và bóng gắt.",
+      "motion": "Mở cảnh bằng vệt sáng quét một lần, dùng cắt cảnh ngắn khi có quyết định.",
+      "type": "Sharp high-contrast serif or condensed sans; index-like labels.",
+      "layout": "Asymmetrical, with the subject set against a solid mass and light as the only spotlight."
+    },
+    "mood": ["tense", "shadowy", "graceful"],
+    "pairs": ["minimal", "ink"]
+  },
+  {
+    "id": "pixel",
+    "name": "Pixel art",
+    "label_vi": "Pixel art · retro",
+    "aliases": ["8-bit", "16-bit", "retro game", "lùi", "sprite"],
+    "family": "direction",
+    "media": ["game", "graphic", "motion", "ui"],
+    "origin": "8-bit and 16-bit home computers and consoles of the 1980s and early 1990s.",
+    "idea": "Lock the native grid first; every cluster has a hard edge, the staircase rhythm is consistent and the scale ratio is exact.",
+    "signatures": [
+      "One fixed native resolution, scaled by whole numbers",
+      "Three values per material in clean pixel clusters",
+      "Edges kept separate from the background",
+      "Dithering used deliberately, not everywhere"
+    ],
+    "avoid": [
+      "Bilinear smoothing when scaling up",
+      "Too many colours and gradients that defeat the grid",
+      "Sub-pixel positions and anti-aliased text"
+    ],
+    "axes": {
+      "shape": "Chốt lưới gốc trước. Dùng cụm pixel có cạnh rõ, nhịp bậc thang nhất quán, kiểm tra tỷ lệ nguyên.",
+      "finish": "Ba mức sáng mỗi chất liệu. Tránh nội suy ảnh khi phóng, giữ đường biên tách khỏi nền.",
+      "palette": ["#25194B", "#7745AB", "#FF896B", "#FFF1AD"],
+      "ui": "Biểu tượng bám lưới, kiểm tra dấu tiếng Việt riêng. Chữ dài có thể dùng phông hệ thống sắc nét.",
+      "motion": "Chọn tư thế chính rồi phân thời gian từng khung. Dịch theo bội số pixel gốc.",
+      "type": "Pixel font on the same grid, or a crisp system font for long Vietnamese text; check every diacritic.",
+      "layout": "Aligned to the pixel grid with margins in whole pixels."
+    },
+    "mood": ["retro", "precise", "charming"],
+    "pairs": ["low-poly", "ps1-retro-3d"]
+  },
+  {
+    "id": "low-poly",
+    "name": "Low poly",
+    "label_vi": "Low poly · đa giác",
+    "aliases": ["lowpoly", "faceted", "flat shaded", "đa giác"],
+    "family": "direction",
+    "media": ["3d", "graphic", "game", "motion"],
+    "origin": "Real-time 3D of the 1990s on consoles and PC, revived by independent games in the 2010s.",
+    "idea": "Few planes where the surface is calm, and facets exactly where the silhouette bends or the eye lands.",
+    "signatures": [
+      "Flat-shaded facets coloured by their facing direction",
+      "Edges concentrated on the silhouette and fold lines",
+      "Calm areas without triangle noise",
+      "Hinges and pivots as the moving parts"
+    ],
+    "avoid": [
+      "Random triangulation in flat areas",
+      "Rounded, soft shapes that hide the facets",
+      "Smooth shading that erases the planes"
+    ],
+    "axes": {
+      "shape": "Dùng ít mặt ở vùng phẳng, tập trung cạnh quanh đường viền, điểm gập và mắt nhìn.",
+      "finish": "Gán màu theo mặt phẳng có cùng hướng sáng. Tránh nhiễu mặt tam giác ở vùng nghỉ.",
+      "palette": ["#203840", "#457F76", "#B4CE85", "#FFD478"],
+      "ui": "Trích một cạnh xiên làm gờ nhấn. Căn chữ và vùng chạm bằng hình chữ nhật ổn định.",
+      "motion": "Quay quanh bản lề lớn, dáng khóa dứt khoát. Để thay đổi mặt hứng sáng tạo nhịp.",
+      "type": "Geometric sans with one chamfered accent edge; rectangles for text and touch areas.",
+      "layout": "Rectangular, stable zones; facets toward the light create the rhythm."
+    },
+    "mood": ["crisp", "stylized", "playful"],
+    "pairs": ["pixel", "realistic"]
+  },
+  {
+    "id": "cozy",
+    "name": "Cozy",
+    "label_vi": "Ấm áp · đời thường",
+    "aliases": ["wholesome", "warm", "cottage", "ấm áp", "đời thường"],
+    "family": "direction",
+    "media": ["3d", "graphic", "ui", "motion", "game"],
+    "origin": "Studio Ghibli film backgrounds, the cozy game genre of the 2010s (Stardew Valley, 2016) and cottagecore.",
+    "idea": "Low, stable shapes, soft corners and a cluster of well-used objects: traces of daily life placed on purpose.",
+    "signatures": [
+      "Low, stable proportions with soft corners",
+      "Warm glaze, matte wood, woven cloth",
+      "Soft contact shadows and value-based separation",
+      "Objects that show they are used"
+    ],
+    "avoid": [
+      "Decor added to fill space",
+      "Glow and dust not tied to a light source",
+      "Continuous motion next to text"
+    ],
+    "axes": {
+      "shape": "Dáng thấp vững, góc mềm, cụm vật dụng cho thấy dấu vết sinh hoạt có chủ đích.",
+      "finish": "Men ấm, gỗ mờ, vải dệt. Tách mảng bằng màu sáng và bóng tiếp xúc mềm.",
+      "palette": ["#463939", "#A4B48A", "#FBEAC9", "#BB6140"],
+      "ui": "Chữ thân thiện, nút có tên cụ thể, nhịp đọc rộng. Chỉ thêm minh họa khi giúp nhận ra món đồ.",
+      "motion": "Thở nhẹ ở vật phụ, chuyển trạng thái ngắn. Không chuyển động liên tục sát chữ.",
+      "type": "Friendly rounded type with concrete button names and a generous line length.",
+      "layout": "Loose reading rhythm; illustration only when it helps recognition."
+    },
+    "mood": ["warm", "safe", "gentle"],
+    "pairs": ["craft", "comedy"]
+  },
+  {
+    "id": "editorial",
+    "name": "Editorial design",
+    "label_vi": "Biên tập · thời trang",
+    "aliases": ["magazine", "fashion", "biên tập", "tạp chí", "thời trang"],
+    "family": "direction",
+    "media": ["graphic", "type", "ui", "motion"],
+    "origin": "Magazine art direction from Alexey Brodovitch's Harper's Bazaar (1934–58) to today's fashion magazines.",
+    "idea": "Long proportions, wide margins and one severe crop; lock the alignment points to a column grid.",
+    "signatures": [
+      "Oversized display headline against small captions",
+      "A column grid with deliberate white space",
+      "Images cropped to the layout, not the reverse",
+      "A restrained palette with one material in focus"
+    ],
+    "avoid": [
+      "Centered titles on a centred page",
+      "Stock hero photo under a gradient overlay",
+      "Captions placed over busy parts of the image"
+    ],
+    "axes": {
+      "shape": "Tỷ lệ dài, khoảng trống rộng, một chi tiết cắt cúp mạnh. Khóa các điểm căn bằng lưới cột.",
+      "finish": "Vật liệu chính có bề mặt rõ, nền đơn sắc và ánh sáng có hướng.",
+      "palette": ["#211C1B", "#F0EADD", "#B6A99E", "#9A2926"],
+      "ui": "Tiêu đề lớn có nhịp chữ riêng, chú thích gọn và thân bài đủ độ rộng. Giữ thứ tự đọc trên điện thoại.",
+      "motion": "Mặt nạ hé mở theo hướng đọc. Giữ nguyên tọa độ văn bản khi ảnh tải xong.",
+      "type": "High-contrast display face with its own rhythm over a readable text face at a comfortable measure.",
+      "layout": "Column grid; mask reveals in the reading direction; text position fixed while images load."
+    },
+    "mood": ["elegant", "confident", "refined"],
+    "pairs": ["minimal", "ink"]
+  },
+  {
+    "id": "ink",
+    "name": "Ink and watercolour",
+    "label_vi": "Mực và màu nước · minh họa",
+    "aliases": ["watercolor", "wash", "mực", "màu nước", "thuỷ mặc"],
+    "family": "direction",
+    "media": ["graphic", "motion", "ui"],
+    "origin": "European pen-and-wash and watercolour traditions of the 1700s–1800s alongside Chinese and Japanese ink painting.",
+    "idea": "One long brush stroke leads the eye; a few dense masses and untouched paper finish the shape in the viewer's imagination.",
+    "signatures": [
+      "One long leading stroke per form",
+      "Limited bleed at the transitions",
+      "Dry edges pushed toward the focal point",
+      "White paper completing the silhouette"
+    ],
+    "avoid": [
+      "Uniform line weight with no dry or wet variation",
+      "Colouring every area; leave paper white",
+      "Digital glow or hard gradients on a watercolour ground"
+    ],
+    "axes": {
+      "shape": "Một nét cọ dài dẫn mắt, vài mảng đặc và khoảng giấy trắng để hoàn tất hình bằng tưởng tượng.",
+      "finish": "Giới hạn màu loang ở phần chuyển sắc. Dồn mép khô, sắc vào tiêu điểm.",
+      "palette": ["#1B333B", "#669598", "#FAEFDA", "#B9392A"],
+      "ui": "Để nhãn trên giấy phẳng. Đặt dấu son ở mục đã chọn kèm chữ hoặc đường gạch.",
+      "motion": "Vệt màu lan sau đường nét chính. Giới hạn vùng lan để vẫn đọc được chữ.",
+      "type": "Hand-drawn or humanist type on flat paper; a cinnabar mark for the selected item, with text or a rule.",
+      "layout": "Diagonal flow following the leading stroke, with generous empty paper."
+    },
+    "mood": ["artful", "loose", "literary"],
+    "pairs": ["craft", "editorial"]
+  }
+]

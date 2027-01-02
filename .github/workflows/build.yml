@@ -8,6 +8,24 @@ on:
 permissions:
   contents: write
 jobs:
+  # The skill promises Python 3.9+, so the suite runs on every version it promises.
+  # This job only reads: the build job below is the one that writes to main.
+  test:
+    strategy:
+      fail-fast: false
+      matrix:
+        python-version: ["3.9", "3.10", "3.11", "3.12"]
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python-version }}
+      - name: Tests
+        run: python3 tests/check.py
+      - name: The demo page must pass the skill's own audit
+        run: python3 skills/motion-atelier/scripts/slop_audit.py site --strict
+
   build:
     runs-on: ubuntu-latest
     steps:
@@ -43,16 +61,20 @@ jobs:
         run: |
           git add -A
           if git diff --cached --quiet; then echo "nothing to commit"; exit 0; fi
-          git config user.name "github-actions[bot]"
+          git config [invalid URL] "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git commit -m "Motion Atelier 2: 190 real styles, slop audit, studio and palette tools, atlas and MIT licence
+          git commit -m "$(cat <<'EOF'
+          Motion Atelier 1.0.0: demo site, English-first README, governance files and a working workflow
 
-- Style catalog in nine families with origin, idea, signatures, avoid, seven axes, mood, pairs and code hints
-- slop_audit.py with 23 tells, palette.py, styles.py and studio.py v2 (explore, spark, learn, history, forget)
-- Generated style atlas, README colour index and single-file bundle
-- Ten reference guides, a rewritten SKILL.md, English README, tests and fixtures
+          - site/: demo page with a before/after specimen, install matrix and offline commands, audited with --strict
+          - [invalid URL] is English, [invalid URL] carries Vietnamese, both cross-linked from line one
+          - CHANGELOG, CONTRIBUTING, CODE_OF_CONDUCT, SECURITY, issue forms and a pull request template
+          - test job runs the suite on Python 3.9 through 3.12 and audits site/ before the build job
+          - workflow YAML fixed: the multi-line commit message did not parse, so this workflow never ran
 
-Co-Authored-By: Z CLI <noreply@z.ai>"
+          Co-Authored-By: Z CLI <noreply@z.ai>
+          EOF
+          )"
           git push origin HEAD:main
           if [ "${GITHUB_REF#refs/heads/import/}" != "${GITHUB_REF}" ]; then
             git push origin --delete "${GITHUB_REF#refs/heads/}" || echo "import branch already gone"

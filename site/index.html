@@ -1,0 +1,1342 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Motion Atelier — 190 real styles, audited, offline</title>
+    <meta
+      name="description"
+      content="An agent skill for designing interfaces, motion, illustration, 3D and game art in 190 documented real styles, with an offline audit for the tells of generated design. Python 3.9+, no API key."
+    />
+    <meta property="og:title" content="Motion Atelier — design in a real style" />
+    <meta
+      property="og:description"
+      content="190 documented styles, a 23-tell audit that runs offline, and a studio method for briefs with no matching reference."
+    />
+    <meta property="og:image" content="https://baonam324.github.io/motion-atelier/docs/lanterns.jpg" />
+    <meta property="og:type" content="website" />
+    <link rel="icon" href="mark.svg" type="image/svg+xml" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700&family=Fraunces:ital,opsz,wght@0,9..144,300..900;1,9..144,300..900&family=IBM+Plex+Mono:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <style>
+      :root {
+        --paper: #f1ece2;
+        --paper-2: #f8f5ee;
+        --ink: #141310;
+        --ink-2: #5d574a;
+        --rule: #d7cfc0;
+        --spot: #b23a16;
+        --spot-deep: #8b2c0f;
+        --mono: "IBM Plex Mono", ui-monospace, Menlo, monospace;
+        --sans: "Archivo", "Helvetica Neue", sans-serif;
+        --disp: "Fraunces", Georgia, serif;
+      }
+      * {
+        box-sizing: border-box;
+      }
+      html {
+        -webkit-text-size-adjust: 100%;
+        scroll-behavior: smooth;
+      }
+      body {
+        margin: 0;
+        background: var(--paper);
+        color: var(--ink);
+        font-family: var(--sans);
+        font-size: 16px;
+        line-height: 1.55;
+        overflow-x: hidden;
+      }
+      ::selection {
+        background: var(--spot);
+        color: var(--paper-2);
+      }
+      a {
+        color: inherit;
+      }
+      :focus-visible {
+        outline: 2px solid var(--spot);
+        outline-offset: 3px;
+      }
+      code,
+      kbd {
+        font-family: var(--mono);
+        font-size: 0.92em;
+      }
+
+      /* ---------- printed column rules ---------- */
+      .sheet {
+        position: fixed;
+        inset: 0;
+        pointer-events: none;
+        z-index: 0;
+        background-image: repeating-linear-gradient(
+          90deg,
+          #0000 0 1px,
+          #1413100f 1px 88px
+        );
+      }
+      .page {
+        position: relative;
+        z-index: 1;
+        max-width: 1180px;
+        margin: 0 auto;
+        padding: 0 20px;
+      }
+
+      /* ---------- masthead ---------- */
+      header.bar {
+        position: sticky;
+        top: 0;
+        z-index: 40;
+        background: var(--paper);
+        border-bottom: 1px solid var(--ink);
+      }
+      .bar-in {
+        max-width: 1180px;
+        margin: 0 auto;
+        padding: 10px 20px;
+        display: flex;
+        align-items: center;
+        gap: 14px;
+      }
+      .mark {
+        width: 22px;
+        height: 22px;
+        display: block;
+        flex: none;
+      }
+      .wordmark {
+        font-family: var(--mono);
+        font-size: 11px;
+        letter-spacing: 0.2em;
+        text-transform: uppercase;
+        font-weight: 500;
+      }
+      .bar nav {
+        margin-left: auto;
+        display: flex;
+        align-items: center;
+        gap: 4px;
+        flex-wrap: wrap;
+      }
+      .bar nav a {
+        font-family: var(--mono);
+        font-size: 10.5px;
+        letter-spacing: 0.14em;
+        text-transform: uppercase;
+        text-decoration: none;
+        padding: 5px 8px;
+        border: 1px solid transparent;
+      }
+      .bar nav a:hover {
+        border-color: var(--ink);
+      }
+      .lang {
+        display: flex;
+        border: 1px solid var(--ink);
+        margin-left: 6px;
+      }
+      .lang button {
+        font-family: var(--mono);
+        font-size: 10.5px;
+        letter-spacing: 0.1em;
+        padding: 5px 9px;
+        background: transparent;
+        border: 0;
+        color: inherit;
+        cursor: pointer;
+      }
+      .lang button[aria-pressed="true"] {
+        background: var(--ink);
+        color: var(--paper-2);
+      }
+
+      /* ---------- index rows: the layout of this page ---------- */
+      .row {
+        display: grid;
+        grid-template-columns: 150px minmax(0, 1fr);
+        gap: 28px;
+        padding: 26px 0;
+        border-top: 1px solid var(--rule);
+      }
+      .idx {
+        font-family: var(--mono);
+        font-size: 10.5px;
+        letter-spacing: 0.16em;
+        text-transform: uppercase;
+        color: var(--ink-2);
+        text-align: right;
+        padding-top: 6px;
+      }
+      .idx b {
+        display: block;
+        color: var(--spot-deep);
+        font-weight: 500;
+      }
+      @media (max-width: 760px) {
+        .row {
+          grid-template-columns: 1fr;
+          gap: 8px;
+        }
+        .idx {
+          text-align: left;
+          padding-top: 0;
+        }
+      }
+
+      /* ---------- type ---------- */
+      h1 {
+        font-family: var(--disp);
+        font-weight: 400;
+        font-size: clamp(2.6rem, 7.4vw, 5.6rem);
+        line-height: 0.98;
+        letter-spacing: -0.015em;
+        margin: 0;
+        text-wrap: balance;
+      }
+      h1 em {
+        font-style: italic;
+        color: var(--spot);
+      }
+      h2 {
+        font-family: var(--disp);
+        font-weight: 400;
+        font-size: clamp(1.7rem, 3.4vw, 2.7rem);
+        line-height: 1.08;
+        margin: 0;
+        text-wrap: balance;
+      }
+      h3 {
+        font-family: var(--disp);
+        font-weight: 500;
+        font-size: clamp(1.15rem, 2vw, 1.5rem);
+        line-height: 1.2;
+        margin: 0;
+      }
+      p {
+        margin: 0;
+      }
+      .lede {
+        font-size: clamp(1rem, 1.3vw, 1.15rem);
+        max-width: 62ch;
+        color: var(--ink-2);
+      }
+      .small {
+        font-size: 14.5px;
+        color: var(--ink-2);
+        max-width: 68ch;
+      }
+      .mono-note {
+        font-family: var(--mono);
+        font-size: 10.5px;
+        letter-spacing: 0.14em;
+        text-transform: uppercase;
+        color: var(--ink-2);
+      }
+
+      /* ---------- hero ---------- */
+      .hero {
+        padding: 44px 0 8px;
+      }
+      .kicker {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 12px;
+        align-items: center;
+        font-family: var(--mono);
+        font-size: 10.5px;
+        letter-spacing: 0.16em;
+        text-transform: uppercase;
+        color: var(--ink-2);
+        margin-bottom: 22px;
+      }
+      .kicker .dot {
+        width: 9px;
+        height: 9px;
+        background: var(--spot);
+        display: inline-block;
+      }
+      .hero-grid {
+        display: grid;
+        grid-template-columns: minmax(0, 1fr);
+        gap: 26px;
+      }
+      .hero-actions {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 12px;
+        align-items: stretch;
+        margin-top: 6px;
+      }
+
+      /* ---------- command block ---------- */
+      .cmd {
+        display: flex;
+        align-items: center;
+        gap: 12px;
+        background: var(--ink);
+        color: var(--paper-2);
+        padding: 11px 12px 11px 14px;
+        font-family: var(--mono);
+        font-size: 13px;
+        overflow-x: auto;
+        max-width: 100%;
+      }
+      .cmd span {
+        white-space: nowrap;
+      }
+      .cmd .prompt {
+        color: #c9a227;
+        flex: none;
+      }
+      .copy {
+        margin-left: auto;
+        flex: none;
+        font-family: var(--mono);
+        font-size: 10px;
+        letter-spacing: 0.14em;
+        text-transform: uppercase;
+        background: transparent;
+        color: var(--paper-2);
+        border: 1px solid #6a6559;
+        padding: 5px 9px;
+        cursor: pointer;
+        transition: color 0.15s linear, border-color 0.15s linear;
+      }
+      .copy:hover {
+        border-color: var(--paper-2);
+      }
+      .copy[data-done="1"] {
+        color: #e8b45f;
+        border-color: #e8b45f;
+      }
+      .btn {
+        display: inline-block;
+        font-family: var(--mono);
+        font-size: 11px;
+        letter-spacing: 0.14em;
+        text-transform: uppercase;
+        text-decoration: none;
+        padding: 12px 16px;
+        border: 1px solid var(--ink);
+        background: var(--ink);
+        color: var(--paper-2);
+        cursor: pointer;
+        transition: background-color 0.15s linear, color 0.15s linear;
+      }
+      .btn:hover {
+        background: var(--spot);
+        border-color: var(--spot);
+      }
+      .btn.ghost {
+        background: transparent;
+        color: var(--ink);
+      }
+      .btn.ghost:hover {
+        background: var(--ink);
+        color: var(--paper-2);
+      }
+
+      /* ---------- catalogue band ---------- */
+      .band {
+        margin-top: 34px;
+        border-top: 1px solid var(--ink);
+        border-bottom: 1px solid var(--ink);
+        background: var(--paper-2);
+        overflow: hidden;
+      }
+      .band img {
+        display: block;
+        width: 100%;
+        height: 168px;
+        object-fit: cover;
+        object-position: center;
+      }
+      .band figcaption {
+        font-family: var(--mono);
+        font-size: 10px;
+        letter-spacing: 0.14em;
+        text-transform: uppercase;
+        color: var(--ink-2);
+        padding: 8px 20px;
+        border-top: 1px solid var(--rule);
+      }
+
+      /* ---------- specimen wipe ---------- */
+      .specimen {
+        position: relative;
+        border: 1px solid var(--ink);
+        background: var(--paper-2);
+        aspect-ratio: 4 / 5;
+        overflow: hidden;
+        touch-action: none;
+        user-select: none;
+      }
+      @media (min-width: 760px) {
+        .specimen {
+          aspect-ratio: 16 / 9;
+        }
+      }
+      .pane {
+        position: absolute;
+        inset: 0;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        padding: 18px;
+      }
+      .pane-after {
+        clip-path: inset(0 46% 0 0);
+        transition: clip-path 0.5s steps(9);
+      }
+      .tag {
+        position: absolute;
+        top: 8px;
+        z-index: 5;
+        font-family: var(--mono);
+        font-size: 9.5px;
+        letter-spacing: 0.14em;
+        text-transform: uppercase;
+        padding: 3px 6px;
+      }
+      .tag-before {
+        left: 8px;
+        background: #14131099;
+        color: #fff;
+      }
+      .tag-after {
+        right: 8px;
+        background: var(--paper-2);
+        color: var(--ink);
+        border: 1px solid var(--ink);
+      }
+      .handle {
+        position: absolute;
+        top: 0;
+        bottom: 0;
+        left: 54%;
+        width: 34px;
+        margin-left: -17px;
+        z-index: 10;
+        cursor: ew-resize;
+        background: transparent;
+        border: 0;
+        padding: 0;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+      }
+      .handle::before {
+        content: "";
+        position: absolute;
+        top: 0;
+        bottom: 0;
+        left: 50%;
+        width: 1px;
+        background: var(--ink);
+      }
+      .handle::after {
+        content: "";
+        width: 30px;
+        height: 30px;
+        background: var(--paper);
+        border: 1px solid var(--ink);
+        position: relative;
+      }
+      .spec-controls {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 8px;
+        margin-top: 12px;
+        align-items: center;
+      }
+      .spec-controls button {
+        font-family: var(--mono);
+        font-size: 10px;
+        letter-spacing: 0.14em;
+        text-transform: uppercase;
+        padding: 7px 11px;
+        border: 1px solid var(--rule);
+        background: transparent;
+        color: var(--ink);
+        cursor: pointer;
+        transition: border-color 0.15s linear, color 0.15s linear;
+      }
+      .spec-controls button:hover {
+        border-color: var(--ink);
+      }
+      .spec-controls button[aria-pressed="true"] {
+        background: var(--ink);
+        border-color: var(--ink);
+        color: var(--paper-2);
+      }
+
+      /* the specimen on the left: written the way a model writes it */
+      .ai-card {
+        width: 100%;
+        max-width: 380px;
+        border-radius: 20px;
+        padding: 20px;
+        color: #fff;
+        background: linear-gradient(135deg, #312e81 0%, #7c3aed 48%, #db2777 100%);
+        box-shadow: 0 18px 50px #00000059;
+        backdrop-filter: blur(12px);
+        font-family: Inter, system-ui, sans-serif;
+      }
+      .ai-card .emoji {
+        font-size: 20px;
+      }
+      .ai-card h4 {
+        margin: 8px 0 0;
+        font-size: 22px;
+        line-height: 1.2;
+        font-weight: 700;
+      }
+      .ai-card p {
+        margin: 6px 0 0;
+        font-size: 12.5px;
+        color: #ffffffbf;
+      }
+      .ai-actions {
+        display: flex;
+        gap: 8px;
+        margin-top: 14px;
+        flex-wrap: wrap;
+      }
+      .ai-actions span {
+        border-radius: 9999px;
+        padding: 8px 15px;
+        font-size: 11.5px;
+        font-weight: 600;
+      }
+      .ai-primary {
+        background: linear-gradient(90deg, #6366f1, #22d3ee);
+        color: #fff;
+        box-shadow: 0 8px 24px #6366f166;
+      }
+      .ai-ghost {
+        border: 1px solid #ffffff66;
+        color: #ffffffe6;
+      }
+      .ai-stats {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 7px;
+        margin-top: 14px;
+      }
+      .ai-stats i {
+        border-radius: 14px;
+        background: #ffffff26;
+        border: 1px solid #ffffff40;
+        padding: 9px 5px;
+        font-style: normal;
+        font-size: 10px;
+        text-align: center;
+        color: #ffffffd9;
+      }
+
+      /* the specimen on the right: the same brief, built from the subject */
+      .craft-card {
+        width: 100%;
+        max-width: 380px;
+        background: var(--paper-2);
+        border: 1px solid var(--ink);
+        padding: 18px;
+        box-shadow: 7px 7px 0 #14131021;
+      }
+      .craft-head {
+        display: flex;
+        align-items: center;
+        gap: 6px;
+        font-family: var(--mono);
+        font-size: 9.5px;
+        letter-spacing: 0.16em;
+        text-transform: uppercase;
+        color: var(--ink-2);
+        border-bottom: 1px solid var(--rule);
+        padding-bottom: 8px;
+      }
+      .craft-head s {
+        width: 9px;
+        height: 9px;
+        background: var(--spot);
+        text-decoration: none;
+        display: inline-block;
+      }
+      .craft-head s + s {
+        background: var(--ink);
+      }
+      .craft-card h4 {
+        font-family: var(--disp);
+        font-weight: 400;
+        font-size: 27px;
+        line-height: 1.06;
+        margin: 14px 0 0;
+      }
+      .craft-card p {
+        margin: 8px 0 0;
+        font-size: 12.5px;
+        color: var(--ink-2);
+      }
+      .craft-actions {
+        display: flex;
+        gap: 8px;
+        margin-top: 14px;
+        flex-wrap: wrap;
+      }
+      .craft-actions span {
+        padding: 8px 14px;
+        font-size: 11px;
+        letter-spacing: 0.1em;
+        text-transform: uppercase;
+        font-family: var(--mono);
+      }
+      .craft-actions .solid {
+        background: var(--ink);
+        color: var(--paper-2);
+      }
+      .craft-actions .line {
+        border: 1px solid var(--ink);
+        color: var(--ink);
+      }
+      .craft-stats {
+        display: flex;
+        gap: 7px;
+        margin-top: 14px;
+      }
+      .craft-stats div {
+        flex: 1;
+        min-width: 0;
+      }
+      .craft-stats div:first-child {
+        flex: 1.7;
+      }
+      .craft-stats div {
+        border: 1px solid var(--rule);
+        background: var(--paper);
+        padding: 8px 5px;
+        text-align: center;
+      }
+      .craft-stats b {
+        display: block;
+        font-family: var(--disp);
+        font-weight: 400;
+        font-size: 19px;
+        line-height: 1;
+      }
+      .craft-stats em {
+        display: block;
+        font-style: normal;
+        font-family: var(--mono);
+        font-size: 8.5px;
+        letter-spacing: 0.08em;
+        text-transform: uppercase;
+        color: var(--ink-2);
+        margin-top: 4px;
+      }
+
+      /* ---------- contents list ---------- */
+      .contents .row:last-child {
+        border-bottom: 1px solid var(--rule);
+      }
+      .rank {
+        font-family: var(--disp);
+        font-size: clamp(1.6rem, 3.6vw, 2.4rem);
+        line-height: 1.05;
+        margin: 0;
+      }
+      .stat {
+        font-family: var(--mono);
+        font-size: 12px;
+        color: var(--spot-deep);
+        letter-spacing: 0.08em;
+        display: block;
+        margin-bottom: 6px;
+      }
+
+      /* ---------- table ---------- */
+      table {
+        width: 100%;
+        border-collapse: collapse;
+        font-size: 14px;
+      }
+      caption {
+        text-align: left;
+        font-family: var(--mono);
+        font-size: 10.5px;
+        letter-spacing: 0.16em;
+        text-transform: uppercase;
+        color: var(--ink-2);
+        padding-bottom: 10px;
+      }
+      th,
+      td {
+        text-align: left;
+        vertical-align: top;
+        padding: 12px 14px 12px 0;
+        border-top: 1px solid var(--rule);
+      }
+      th {
+        font-family: var(--mono);
+        font-size: 10px;
+        letter-spacing: 0.14em;
+        text-transform: uppercase;
+        color: var(--ink-2);
+        font-weight: 500;
+      }
+      td code {
+        background: #1413100f;
+        padding: 2px 5px;
+        font-size: 12.5px;
+        word-break: break-word;
+      }
+      @media (max-width: 760px) {
+        table,
+        tbody,
+        tr,
+        th,
+        td {
+          display: block;
+          width: 100%;
+        }
+        thead {
+          display: none;
+        }
+        tr {
+          border-top: 1px solid var(--ink);
+          padding-top: 10px;
+        }
+        td {
+          border: 0;
+          padding: 4px 0;
+        }
+      }
+
+      /* ---------- offline block ---------- */
+      pre {
+        margin: 0;
+        background: var(--ink);
+        color: #e6e0d2;
+        padding: 16px;
+        overflow-x: auto;
+        font-family: var(--mono);
+        font-size: 12.5px;
+        line-height: 1.7;
+      }
+      pre .c {
+        color: #8d8676;
+      }
+      pre .v {
+        color: #e8b45f;
+      }
+
+      /* ---------- figures ---------- */
+      figure.shots {
+        margin: 0;
+        display: grid;
+        gap: 14px;
+      }
+      @media (min-width: 700px) {
+        figure.shots {
+          grid-template-columns: 1fr 1fr;
+        }
+      }
+      figure.shots img {
+        width: 100%;
+        aspect-ratio: 3 / 2;
+        object-fit: cover;
+        border: 1px solid var(--rule);
+        display: block;
+      }
+      figcaption {
+        font-family: var(--mono);
+        font-size: 10px;
+        letter-spacing: 0.12em;
+        text-transform: uppercase;
+        color: var(--ink-2);
+        margin-top: 7px;
+      }
+
+      /* ---------- footer ---------- */
+      footer {
+        border-top: 2px solid var(--ink);
+        margin-top: 46px;
+        background: var(--paper-2);
+      }
+      .foot {
+        max-width: 1180px;
+        margin: 0 auto;
+        padding: 30px 20px 46px;
+        display: grid;
+        gap: 26px;
+      }
+      @media (min-width: 760px) {
+        .foot {
+          grid-template-columns: minmax(0, 1fr) minmax(0, 340px);
+        }
+      }
+      .foot ul {
+        list-style: none;
+        margin: 8px 0 0;
+        padding: 0;
+        font-family: var(--mono);
+        font-size: 12px;
+        line-height: 2;
+      }
+      .foot a {
+        text-decoration: none;
+        border-bottom: 1px solid var(--rule);
+      }
+      .foot a:hover {
+        border-color: var(--spot);
+        color: var(--spot-deep);
+      }
+
+      /* ---------- motion: one family, stepped like film through a gate ---------- */
+      @keyframes gate {
+        from {
+          opacity: 0;
+          clip-path: inset(0 0 100% 0);
+        }
+        to {
+          opacity: 1;
+          clip-path: inset(0 0 0 0);
+        }
+      }
+      .rise {
+        animation: gate 0.5s steps(6) both;
+      }
+      .d1 {
+        animation-delay: 0.1s;
+      }
+      .d2 {
+        animation-delay: 0.2s;
+      }
+      .d3 {
+        animation-delay: 0.3s;
+      }
+
+      @media (prefers-reduced-motion: reduce) {
+        html {
+          scroll-behavior: auto;
+        }
+        .rise {
+          animation: none;
+        }
+        .pane-after {
+          transition: none;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <!-- slop-ok: ai-purple-gradient, gradient-hero, default-font, dark-neon, glow-shadow, emoji-as-icon, hype-copy, glass-card, three-cards
+         The left half of the specimen below is deliberately built from the tells it names;
+         it is the "before" of a before/after. Everything else on this page is held to the
+         same audit the skill runs:  python3 skills/motion-atelier/scripts/slop_audit.py site --strict -->
+    <div class="sheet" aria-hidden="true"></div>
+
+    <header class="bar">
+      <div class="bar-in">
+        <svg class="mark" viewBox="0 0 32 32" role="img" aria-label="Motion Atelier">
+          <rect x="1.25" y="1.25" width="29.5" height="29.5" rx="2.5" fill="none" stroke="currentColor" stroke-width="2.2" />
+          <path d="M6.5 6.5h7.2v7.2H6.5z" fill="currentColor" />
+          <path d="M18.3 6.5h7.2v7.2h-7.2z" fill="currentColor" opacity="0.32" />
+          <path d="M6.5 18.3h7.2v7.2H6.5z" fill="currentColor" opacity="0.32" />
+          <path d="M18.3 18.3h7.2v7.2h-7.2z" fill="currentColor" />
+        </svg>
+        <span class="wordmark">Motion&nbsp;Atelier</span>
+        <nav>
+          <a href="../skills/motion-atelier/assets/atlas.html" data-en="Atlas" data-vi="Atlas">Atlas</a>
+          <a href="../skills/motion-atelier/assets/gallery.html" data-en="Gallery" data-vi="Thư viện">Gallery</a>
+          <a href="../skills/motion-atelier/SKILL.md" data-en="Skill" data-vi="Skill">Skill</a>
+          <a href="https://github.com/BaoNam324/motion-atelier" data-en="GitHub" data-vi="GitHub">GitHub</a>
+          <span class="lang" role="group" aria-label="Language">
+            <button type="button" data-lang="en" aria-pressed="true">EN</button>
+            <button type="button" data-lang="vi" aria-pressed="false">VI</button>
+          </span>
+        </nav>
+      </div>
+    </header>
+
+    <main class="page">
+      <!-- ============ hero ============ -->
+      <section class="hero">
+        <div class="kicker rise">
+          <span class="dot" aria-hidden="true"></span>
+          <span data-en="Agent skill · MIT · Python 3.9+ · no API key" data-vi="Agent skill · MIT · Python 3.9+ · không cần khóa API"
+            >Agent skill · MIT · Python 3.9+ · no API key</span
+          >
+          <span aria-hidden="true">/</span>
+          <span data-en="one folder, loads in any agent" data-vi="một thư mục, tải được mọi agent"
+            >one folder, loads in any agent</span
+          >
+        </div>
+
+        <div class="hero-grid">
+          <h1 class="rise d1">
+            <span data-en="Design in a real style," data-vi="Thiết kế theo một phong cách">Design in a real style,</span>
+            <em data-en="not in the average." data-vi="chứ không theo trung bình.">not in the average.</em>
+          </h1>
+
+          <p class="lede rise d2" data-en="Motion Atelier is one folder your agent loads: 190 styles with documented origins and signatures, an offline audit that names the tells of generated design, and a studio's method for the brief where nothing matches. Built by working designers, run without a network." data-vi="Motion Atelier là một thư mục agent tải vào: 190 phong cách có hồ sơ nguồn gốc và dấu hiệu nhận biết, một cổng audit ngoại tuyến chỉ ra đúng các dấu hiệu của giao diện sinh tự động, và một quy trình xưởng phim cho đề bài không có mẫu nào phù hợp. Làm bởi người thiết kế thật, chạy không cần mạng.">
+            Motion Atelier is one folder your agent loads: 190 styles with
+            documented origins and signatures, an offline audit that names the
+            tells of generated design, and a studio's method for the brief where
+            nothing matches. Built by working designers, run without a network.
+          </p>
+
+          <div class="hero-actions rise d3">
+            <div class="cmd" style="flex: 1 1 340px">
+              <span class="prompt" aria-hidden="true">$</span>
+              <span>npx skills add BaoNam324/motion-atelier</span>
+              <button class="copy" type="button" data-copy="npx skills add BaoNam324/motion-atelier">Copy</button>
+            </div>
+            <a class="btn ghost" href="#inside" data-en="What is inside" data-vi="Có gì bên trong">What is inside</a>
+            <a class="btn" href="../skills/motion-atelier/assets/atlas.html" data-en="Open the 190-style atlas" data-vi="Mở atlas 190 phong cách"
+              >Open the 190-style atlas</a
+            >
+          </div>
+        </div>
+
+        <figure class="band">
+          <img src="../docs/catalog.svg" alt="Palette index of all 190 styles, grouped into nine families" loading="lazy" />
+          <figcaption data-en="docs/catalog.svg — generated from the style catalogue by tools/build_catalog_svg.py" data-vi="docs/catalog.svg — sinh từ kho phong cách bằng tools/build_catalog_svg.py">
+            docs/catalog.svg — generated from the style catalogue by
+            tools/build_catalog_svg.py
+          </figcaption>
+        </figure>
+      </section>
+
+      <!-- ============ specimen ============ -->
+      <section class="row" aria-labelledby="spec-title">
+        <div class="idx">
+          <b data-en="Specimen" data-vi="Mẫu">Specimen</b>
+          <span data-en="same brief, two materials" data-vi="cùng brief, hai chất liệu">same brief, two materials</span>
+        </div>
+        <div>
+          <h2 id="spec-title" data-en="Same brief, two materials" data-vi="Cùng một brief, hai chất liệu">
+            Same brief, two materials
+          </h2>
+          <p class="small" style="margin-top: 12px" data-en="A landing card for a lantern-making village, written twice. Left: the default the model reaches for when nobody watches. Right: the same content with the palette taken from the paper, the type from the shop sign and the rhythm from the frame rate. Drag the handle." data-vi="Một thẻ trang chủ cho làng nghề đèn lồng, viết hai lần. Bên trái: mặc định mà mô hình với tới khi không ai canh. Bên phải: đúng nội dung đó, nhưng màu lấy từ giấy, chữ lấy từ bảng hiệu làng nghề, nhịp lấy từ số khung hình. Kéo tay nắm.">
+            A landing card for a lantern-making village, written twice. Left: the
+            default the model reaches for when nobody watches. Right: the same
+            content with the palette taken from the paper, the type from the shop
+            sign and the rhythm from the frame rate. Drag the handle.
+          </p>
+
+          <div class="specimen" id="specimen" style="margin-top: 18px">
+            <span class="tag tag-before" data-en="Default output" data-vi="Bản mặc định">Default output</span>
+            <span class="tag tag-after" data-en="After the audit" data-vi="Sau audit">After the audit</span>
+
+            <div class="pane pane-before" aria-hidden="true">
+              <div class="ai-card">
+                <div class="emoji">🚀 ✨</div>
+                <h4>Unlock your potential</h4>
+                <p>All-in-one platform to light up your village with AI-powered, next-generation lantern experiences.</p>
+                <div class="ai-actions">
+                  <span class="ai-primary">Get Started</span>
+                  <span class="ai-ghost">Learn more</span>
+                </div>
+                <div class="ai-stats">
+                  <i>⚡ Fast</i><i>🔒 Secure</i><i>📈 Scale</i>
+                </div>
+              </div>
+            </div>
+
+            <div class="pane pane-after" id="paneAfter">
+              <div class="craft-card">
+                <div class="craft-head">
+                  <s aria-hidden="true"></s><s aria-hidden="true"></s>
+                  <span data-en="lantern workshop · village record" data-vi="xưởng đèn · hồ sơ làng">lantern workshop · village record</span>
+                </div>
+                <h4 data-en="Paper, bamboo and a lamp that takes an hour to fold" data-vi="Giấy, nến và một giờ để gấp xong chiếc đèn">
+                  Paper, bamboo and a lamp that takes an hour to fold
+                </h4>
+                <p data-en="Forty-one households on one street. Orders are taken at the door, dyed in the courtyard, and carried to the river at dusk." data-vi="Bốn mươi mốt hộ trên một con phố. Nhận đơn ở cửa, nhuộm ở sân, và mang ra sông lúc chạng vạng.">
+                  Forty-one households on one street. Orders are taken at the
+                  door, dyed in the courtyard, and carried to the river at dusk.
+                </p>
+                <div class="craft-actions">
+                  <span class="solid" data-en="See the street" data-vi="Xem con phố">See the street</span>
+                  <span class="line" data-en="Read the record" data-vi="Đọc hồ sơ">Read the record</span>
+                </div>
+                <div class="craft-stats">
+                  <div>
+                    <b>41</b>
+                    <em data-en="households" data-vi="hộ làm">households</em>
+                  </div>
+                  <div>
+                    <b>9</b>
+                    <em data-en="dye colours" data-vi="màu nhuộm">dye colours</em>
+                  </div>
+                  <div>
+                    <b>1</b>
+                    <em data-en="street" data-vi="con phố">street</em>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <button
+              class="handle"
+              id="handle"
+              type="button"
+              role="slider"
+              aria-label="Wipe between the default output and the audited version"
+              aria-valuemin="0"
+              aria-valuemax="100"
+              aria-valuenow="54"
+            ></button>
+          </div>
+
+          <div class="spec-controls">
+            <button type="button" data-pos="0" aria-pressed="false" data-en="Default output" data-vi="Bản mặc định">Default output</button>
+            <button type="button" data-pos="100" aria-pressed="false" data-en="After the audit" data-vi="Sau audit">After the audit</button>
+            <button type="button" data-pos="54" aria-pressed="true" data-en="Middle" data-vi="Giữa">Middle</button>
+            <span class="mono-note" data-en="9 tells on the left, all named by slop_audit.py" data-vi="9 tell bên trái, do slop_audit.py chỉ ra">
+              9 tells on the left, all named by slop_audit.py
+            </span>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============ contents ============ -->
+      <section class="row contents" id="inside" aria-labelledby="inside-title">
+        <div class="idx">
+          <b data-en="Contents" data-vi="Nội dung">Contents</b>
+          <span data-en="what the folder holds" data-vi="thư mục chứa gì">what the folder holds</span>
+        </div>
+        <div>
+          <h2 id="inside-title" data-en="What the folder holds" data-vi="Thư mục chứa gì">What the folder holds</h2>
+
+          <div style="margin-top: 16px">
+            <div class="row" style="border-top: 0; padding-top: 14px">
+              <div class="idx"><b>01</b></div>
+              <div>
+                <span class="stat">assets/styles/*.json · nine families</span>
+                <p class="rank" data-en="190 styles with a record each" data-vi="190 phong cách, mỗi cái một hồ sơ">190 styles with a record each</p>
+                <p class="small" style="margin-top: 8px" data-en="Origin, idea, signatures, what breaks them — including how AI usually draws them wrong — seven axes from shape to interface, and code hints. Search with or without diacritics." data-vi="Nguồn gốc, ý tưởng, dấu hiệu nhận biết, những điều phá vỡ nó — kể cả cách AI thường vẽ sai — bảy trục từ dáng đến giao diện, và gợi ý code. Tìm kiếm có hoặc không dấu.">
+                  Origin, idea, signatures, what breaks them — including how AI
+                  usually draws them wrong — seven axes from shape to interface,
+                  and code hints. Search with or without diacritics.
+                </p>
+              </div>
+            </div>
+
+            <div class="row">
+              <div class="idx"><b>02</b></div>
+              <div>
+                <span class="stat">assets/gallery.html · UI26 + MX</span>
+                <p class="rank" data-en="21,440 interface and motion configurations" data-vi="21.440 cấu hình giao diện và chuyển động">
+                  21,440 interface and motion configurations
+                </p>
+                <p class="small" style="margin-top: 8px" data-en="UI26 keeps 20,000 configurations in 42 interface groups. MX adds 36 designs with 10 palettes and 4 timings each. Open the file, no server needed." data-vi="UI26 giữ 20.000 cấu hình thuộc 42 nhóm giao diện. MX thêm 36 thiết kế với 10 bảng màu và 4 nhịp chuyển động mỗi thiết kế. Mở file, không cần server.">
+                  UI26 keeps 20,000 configurations in 42 interface groups. MX adds
+                  36 designs with 10 palettes and 4 timings each. Open the file,
+                  no server needed.
+                </p>
+              </div>
+            </div>
+
+            <div class="row">
+              <div class="idx"><b>03</b></div>
+              <div>
+                <span class="stat">scripts/slop_audit.py · 23 tells</span>
+                <p class="rank" data-en="An audit that fails the build" data-vi="Một cổng audit làm CI đỏ được">An audit that fails the build</p>
+                <p class="small" style="margin-top: 8px" data-en="Scans HTML, CSS, JS, SVG and Markdown. Each finding carries the reason and the replacement, and a high-severity tell exits with status 1. Exceptions are declared, not hidden." data-vi="Quét HTML, CSS, JS, SVG và Markdown. Mỗi lần bắt có kèm lý do và cách thay, tell mức cao cho exit 1. Ngoại lệ phải được tuyên bố, không được giấu.">
+                  Scans HTML, CSS, JS, SVG and Markdown. Each finding carries the
+                  reason and the replacement, and a high-severity tell exits with
+                  status 1. Exceptions are declared, not hidden.
+                </p>
+              </div>
+            </div>
+
+            <div class="row">
+              <div class="idx"><b>04</b></div>
+              <div>
+                <span class="stat">references/ · ten guides</span>
+                <p class="rank" data-en="Craft notes, not prompt tricks" data-vi="Sổ tay nghề, không phải mẹo prompt">Craft notes, not prompt tricks</p>
+                <p class="small" style="margin-top: 8px" data-en="Composition, colour and type (including Vietnamese typography), motion craft with timing tables, 3D modelling, game art, anti-slop, the creative method, interface languages, the style catalog and opt-in taste profiles." data-vi="Composition, màu và chữ (kể cả typography tiếng Việt), kỹ thuật chuyển động kèm bảng timing, dựng hình 3D, art game, anti-slop, quy trình sáng tạo, ngôn ngữ giao diện, kho phong cách và hồ sơ sở thích.">
+                  Composition, colour and type (including Vietnamese typography),
+                  motion craft with timing tables, 3D modelling, game art,
+                  anti-slop, the creative method, interface languages, the style
+                  catalog and opt-in taste profiles.
+                </p>
+              </div>
+            </div>
+
+            <div class="row">
+              <div class="idx"><b>05</b></div>
+              <div>
+                <span class="stat">assets/props/ · seven GLB studies</span>
+                <p class="rank" data-en="One prop, seven art directions" data-vi="Một đạo cụ, bảy hướng mỹ thuật">One prop, seven art directions</p>
+                <p class="small" style="margin-top: 8px" data-en="Lanterns rendered realistic, fantasy, comedy and cartoon; a fictional sidearm skinned three ways. prop_study.py rebuilds every model in Blender 4.3 with its light and camera." data-vi="Đèn lồng dựng theo tả thực, giả tưởng, hài hước và hoạt hình; một khẩu súng viễn tưởng được skin ba cách. prop_study.py dựng lại từng mô hình trên Blender 4.3 kèm ánh sáng và máy ảnh.">
+                  Lanterns rendered realistic, fantasy, comedy and cartoon; a
+                  fictional sidearm skinned three ways. prop_study.py rebuilds
+                  every model in Blender 4.3 with its light and camera.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <figure class="shots" style="margin-top: 22px">
+            <div>
+              <img src="../docs/lanterns.jpg" alt="Four lantern studies: outdoor, crystal, sleepy duck and mushroom" loading="lazy" />
+              <figcaption data-en="One brief, four directions — bundled GLB studies" data-vi="Một đề bài, bốn hướng — các mẫu GLB kèm theo">
+                One brief, four directions — bundled GLB studies
+              </figcaption>
+            </div>
+            <div>
+              <img src="../docs/skins.jpg" alt="A fictional sidearm shown with three decorative skins" loading="lazy" />
+              <figcaption data-en="One block, three skins — Bạch Hạc, Vực Quang, Đường Đua" data-vi="Một khối chính, ba skin — Bạch Hạc, Vực Quang, Đường Đua">
+                One block, three skins — Bạch Hạc, Vực Quang, Đường Đua
+              </figcaption>
+            </div>
+          </figure>
+        </div>
+      </section>
+
+      <!-- ============ install ============ -->
+      <section class="row" id="install" aria-labelledby="install-title">
+        <div class="idx">
+          <b data-en="Install" data-vi="Cài đặt">Install</b>
+          <span data-en="pick your agent" data-vi="chọn agent của bạn">pick your agent</span>
+        </div>
+        <div>
+          <h2 id="install-title" data-en="Pick your agent" data-vi="Chọn agent của bạn">Pick your agent</h2>
+          <table style="margin-top: 16px">
+            <caption data-en="Every path keeps assets, references, agents and scripts beside SKILL.md" data-vi="Mọi cách cài đều giữ assets, references, agents và scripts cạnh SKILL.md">
+              Every path keeps assets, references, agents and scripts beside
+              SKILL.md
+            </caption>
+            <thead>
+              <tr>
+                <th data-en="You use" data-vi="Bạn dùng">You use</th>
+                <th data-en="Install" data-vi="Cách cài">Install</th>
+                <th data-en="Call" data-vi="Gọi">Call</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td data-en="Any other agent — Codex, Cursor, Gemini CLI, Copilot, OpenCode, Windsurf, Zed, Cline, Amp, Roo, Kiro, Warp" data-vi="Bất kỳ agent nào khác — Codex, Cursor, Gemini CLI, Copilot, OpenCode, Windsurf, Zed, Cline, Amp, Roo, Kiro, Warp">
+                  Any other agent — Codex, Cursor, Gemini CLI, Copilot, OpenCode,
+                  Windsurf, Zed, Cline, Amp, Roo, Kiro, Warp
+                </td>
+                <td><code>npx skills add BaoNam324/motion-atelier</code></td>
+                <td data-en="the skill name, or $motion-atelier on Codex" data-vi="tên skill, hoặc $motion-atelier trên Codex">
+                  the skill name, or $motion-atelier on Codex
+                </td>
+              </tr>
+              <tr>
+                <td>Claude Code</td>
+                <td>
+                  <code>/plugin marketplace add BaoNam324/motion-atelier</code>
+                  <br />
+                  <code>/plugin install motion-atelier@motion-atelier</code>
+                </td>
+                <td><code>/motion-atelier</code></td>
+              </tr>
+              <tr>
+                <td>Codex</td>
+                <td>
+                  <code>skills/motion-atelier → ~/.agents/skills/</code>
+                </td>
+                <td><code>$motion-atelier</code></td>
+              </tr>
+              <tr>
+                <td data-en="Chat AI without a file system — ChatGPT, Claude.ai, Gemini, Grok" data-vi="Chat AI không có hệ thống tệp — ChatGPT, Claude.ai, Gemini, Grok">
+                  Chat AI without a file system — ChatGPT, Claude.ai, Gemini, Grok
+                </td>
+                <td><code>dist/motion-atelier.md</code></td>
+                <td data-en="attach it to the project, or paste it into custom instructions" data-vi="đính kèm vào dự án, hoặc dán vào hướng dẫn tuỳ chỉnh">
+                  attach it to the project, or paste it into custom instructions
+                </td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <!-- ============ offline ============ -->
+      <section class="row" id="offline" aria-labelledby="offline-title">
+        <div class="idx">
+          <b data-en="Offline" data-vi="Ngoại tuyến">Offline</b>
+          <span data-en="python 3.9+, stdlib only" data-vi="python 3.9+, chỉ stdlib">python 3.9+, stdlib only</span>
+        </div>
+        <div>
+          <h2 id="offline-title" data-en="No key, no network" data-vi="Không khóa, không mạng">No key, no network</h2>
+          <p class="small" style="margin-top: 12px" data-en="Run these from skills/motion-atelier. Every command prints JSON, and search understands Vietnamese with or without diacritics." data-vi="Chạy từ thư mục skills/motion-atelier. Mỗi lệnh in ra JSON, và tìm kiếm hiểu tiếng Việt có hoặc không dấu.">
+            Run these from skills/motion-atelier. Every command prints JSON, and
+            search understands Vietnamese with or without diacritics.
+          </p>
+          <pre style="margin-top: 16px"><code><span class="c"># the catalog, three records at a time</span>
+python3 scripts/studio.py styles --limit 3
+
+<span class="c"># one style in full: signatures, avoid list, seven axes</span>
+python3 scripts/studio.py style bauhaus
+
+<span class="c"># no matching style is a normal case: three directions anyway</span>
+python3 scripts/studio.py explore <span class="v">"la bàn dưới biển"</span> --seed 4
+
+<span class="c"># hold your own page to the same gate</span>
+python3 scripts/slop_audit.py path/to/your/page.html</code></pre>
+          <p class="mono-note" style="margin-top: 14px" data-en="verification · python3 tests/check.py — twelve checks, offline" data-vi="nghiệm thu · python3 tests/check.py — mười hai kiểm tra, chạy ngoại tuyến">
+            verification · python3 tests/check.py — twelve checks, offline
+          </p>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <div class="foot">
+        <div>
+          <p class="rank" style="font-size: clamp(1.3rem, 2.6vw, 1.9rem)" data-en="Every style here was made by somebody. The audit exists so yours is too." data-vi="Mọi phong cách ở đây đều do ai đó làm ra. Cổng audit có mặt để sản phẩm của bạn cũng vậy.">
+            Every style here was made by somebody. The audit exists so yours is
+            too.
+          </p>
+          <p class="mono-note" style="margin-top: 14px">
+            MIT · NOTICE.md for third-party assets · offline by design
+          </p>
+        </div>
+        <div>
+          <div class="mono-note" data-en="Go straight to" data-vi="Đi thẳng tới">Go straight to</div>
+          <ul>
+            <li><a href="../skills/motion-atelier/SKILL.md">skills/motion-atelier/SKILL.md</a></li>
+            <li><a href="../skills/motion-atelier/assets/atlas.html">assets/atlas.html — 190 styles</a></li>
+            <li><a href="../skills/motion-atelier/assets/gallery.html">assets/gallery.html — 21,440 configurations</a></li>
+            <li><a href="../dist/motion-atelier.md">dist/motion-atelier.md — for chat AI</a></li>
+            <li><a href="../README.md">README</a> · <a href="../README.vi.md">README tiếng Việt</a></li>
+          </ul>
+        </div>
+      </div>
+    </footer>
+
+    <script>
+      (function () {
+        /* ---- language ---- */
+        var nodes = document.querySelectorAll("[data-en]");
+        function setLang(lang) {
+          document.documentElement.lang = lang;
+          for (var i = 0; i < nodes.length; i++) {
+            var el = nodes[i];
+            var value = el.getAttribute("data-" + lang);
+            if (value) el.textContent = value;
+          }
+          var buttons = document.querySelectorAll(".lang button");
+          for (var j = 0; j < buttons.length; j++) {
+            buttons[j].setAttribute(
+              "aria-pressed",
+              String(buttons[j].getAttribute("data-lang") === lang)
+            );
+          }
+          try {
+            localStorage.setItem("ma-lang", lang);
+          } catch (e) {}
+        }
+        var buttons = document.querySelectorAll(".lang button");
+        for (var k = 0; k < buttons.length; k++) {
+          buttons[k].addEventListener("click", function () {
+            setLang(this.getAttribute("data-lang"));
+          });
+        }
+        var saved = null;
+        try {
+          saved = localStorage.getItem("ma-lang");
+        } catch (e) {}
+        if (saved === "vi") setLang("vi");
+
+        /* ---- copy ---- */
+        var copies = document.querySelectorAll(".copy");
+        for (var c = 0; c < copies.length; c++) {
+          copies[c].addEventListener("click", function () {
+            var text = this.getAttribute("data-copy");
+            var done = this;
+            function ok() {
+              done.setAttribute("data-done", "1");
+              done.textContent = "Copied";
+              window.setTimeout(function () {
+                done.removeAttribute("data-done");
+                done.textContent = "Copy";
+              }, 1600);
+            }
+            if (navigator.clipboard && navigator.clipboard.writeText) {
+              navigator.clipboard.writeText(text).then(ok, ok);
+            } else {
+              var ta = document.createElement("textarea");
+              ta.value = text;
+              document.body.appendChild(ta);
+              ta.select();
+              try {
+                document.execCommand("copy");
+              } catch (e) {}
+              document.body.removeChild(ta);
+              ok();
+            }
+          });
+        }
+
+        /* ---- the wipe ---- */
+        var specimen = document.getElementById("specimen");
+        var pane = document.getElementById("paneAfter");
+        var handle = document.getElementById("handle");
+        var controls = document.querySelectorAll(".spec-controls button");
+        if (specimen && pane && handle) {
+          var pos = 54;
+          var dragging = false;
+          function apply(next) {
+            pos = Math.max(0, Math.min(100, next));
+            pane.style.clipPath = "inset(0 " + (100 - pos) + "% 0 0)";
+            handle.style.left = pos + "%";
+            handle.setAttribute("aria-valuenow", String(Math.round(pos)));
+            for (var i = 0; i < controls.length; i++) {
+              controls[i].setAttribute(
+                "aria-pressed",
+                String(Number(controls[i].getAttribute("data-pos")) === Math.round(pos))
+              );
+            }
+          }
+          function fromPointer(clientX) {
+            var box = specimen.getBoundingClientRect();
+            apply(((clientX - box.left) / box.width) * 100);
+          }
+          handle.addEventListener("pointerdown", function (event) {
+            dragging = true;
+            handle.setPointerCapture(event.pointerId);
+            fromPointer(event.clientX);
+          });
+          handle.addEventListener("pointermove", function (event) {
+            if (dragging) fromPointer(event.clientX);
+          });
+          handle.addEventListener("pointerup", function () {
+            dragging = false;
+          });
+          handle.addEventListener("pointercancel", function () {
+            dragging = false;
+          });
+          handle.addEventListener("keydown", function (event) {
+            if (event.key === "ArrowLeft") {
+              apply(pos - 6);
+              event.preventDefault();
+            }
+            if (event.key === "ArrowRight") {
+              apply(pos + 6);
+              event.preventDefault();
+            }
+          });
+          for (var n = 0; n < controls.length; n++) {
+            controls[n].addEventListener("click", function () {
+              apply(Number(this.getAttribute("data-pos")));
+            });
+          }
+          apply(54);
+        }
+      })();
+    </script>
+  </body>
+</html>

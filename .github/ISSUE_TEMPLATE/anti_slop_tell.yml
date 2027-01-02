@@ -1,0 +1,56 @@
+name: Anti-slop tell report
+description: The audit missed a tell, or fired on something that was fine
+title: "[tell] "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Two directions: a tell the audit should catch but does not, or a tell
+        that fires on work that was deliberately made that way. Both are useful.
+  - type: dropdown
+    id: direction
+    attributes:
+      label: Which one is this
+      options:
+        - A tell the audit missed
+        - A tell that fired wrongly
+        - A tell fired, but the reason or the replacement was not helpful
+    validations:
+      required: true
+  - type: textarea
+    id: sample
+    attributes:
+      label: The code that shows it
+      description: The smallest snippet that reproduces it — a line of CSS, a heading, a grid.
+      placeholder: "background: linear-gradient(135deg, #312e81, #db2777);"
+    validations:
+      required: true
+  - type: input
+    id: audit
+    attributes:
+      label: What slop_audit.py returned
+      placeholder: '{"counts": {}, "by_severity": {"high": 0}}'
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: Why it is a tell — or why it is not
+      description: "One or two sentences. The catalog standard is — what it says about the work, and what to do instead."
+    validations:
+      required: true
+  - type: input
+    id: pattern
+    attributes:
+      label: Suggested pattern
+      description: Optional. A regular expression the script could match.
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Before submitting
+      options:
+        - label: I ran python3 skills/motion-atelier/scripts/slop_audit.py on the sample myself
+          required: true
+        - label: If this is legitimate in my project, I will declare it with slop-ok rather than change the script
+          required: false

@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" width="32" height="32" role="img" aria-labelledby="t">
+  <title id="t">Motion Atelier</title>
+  <rect x="1.25" y="1.25" width="29.5" height="29.5" rx="2.5" fill="none" stroke="#141310" stroke-width="2.2" />
+  <path d="M6.5 6.5h7.2v7.2H6.5z" fill="#141310" />
+  <path d="M18.3 6.5h7.2v7.2h-7.2z" fill="#141310" opacity="0.32" />
+  <path d="M6.5 18.3h7.2v7.2H6.5z" fill="#141310" opacity="0.32" />
+  <path d="M18.3 18.3h7.2v7.2h-7.2z" fill="#141310" />
+</svg>

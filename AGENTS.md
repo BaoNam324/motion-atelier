@@ -3,7 +3,7 @@
 Motion Atelier is a design skill in the Agent Skills format, not an application. It teaches an AI agent to design interfaces, motion, game art and 3D work in a real style or an invented one, and to keep the result from looking generated.
 
 - Skill: [`skills/motion-atelier/SKILL.md`](skills/motion-atelier/SKILL.md). Install with `npx skills add BaoNam324/motion-atelier` (Claude Code, Codex, Cursor, Gemini CLI, Copilot and 50+ other agents) or as a Claude Code plugin (`/plugin marketplace add BaoNam324/motion-atelier`).
-- Install notes for each tool: [README.md](README.md#cài-đặt) (Tiếng Việt) or [README.en.md](README.en.md#install).
+- Install notes for each tool: [README.md](README.md#install) (English) or [README.vi.md](README.vi.md#cài-đặt) (Tiếng Việt).
 
 ## Route a request to the skill
 

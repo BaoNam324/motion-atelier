@@ -1,0 +1,73 @@
+name: Style request
+description: Ask for a real style that is missing from the catalog
+title: "[style] "
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        A style earns its place when it has an origin, signatures a reader can
+        check, and a list of what breaks it — including how AI usually gets it
+        wrong. A name alone is not a record.
+  - type: input
+    id: name
+    attributes:
+      label: Style name
+      placeholder: Memphis
+    validations:
+      required: true
+  - type: dropdown
+    id: family
+    attributes:
+      label: Family
+      options:
+        - direction — art directions
+        - movement — art and design movements
+        - illustration — illustration and print media
+        - photo-film — photography and film looks
+        - animation — motion languages
+        - ui — interface languages
+        - render — 3D and game rendering
+        - world — worlds and genres
+        - type — typographic voices
+    validations:
+      required: true
+  - type: input
+    id: origin
+    attributes:
+      label: Where it comes from
+      description: Country, decade, people or trade. Max 170 characters in the record.
+      placeholder: Milan, 1981 — Sottsass and the Memphis group
+    validations:
+      required: true
+  - type: textarea
+    id: signatures
+    attributes:
+      label: Signatures
+      description: Three to five things a reader can point at in any example.
+      placeholder: |
+        laminated plastic surfaces with busy patterns
+        squiggles used as structure, not ornament
+        terrazzo and abstract confetti
+    validations:
+      required: true
+  - type: textarea
+    id: avoid
+    attributes:
+      label: What breaks it — and how AI usually breaks it
+      description: Two to four items. This is the part that makes a record useful.
+      placeholder: |
+        pastel-only palettes; the style is louder than that
+        rounded corners on everything
+        generated versions always soften it into "retro pastel"
+    validations:
+      required: true
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Before submitting
+      options:
+        - label: I checked the atlas and the style is not already there under another name
+          required: true
+        - label: I can name a real example of this style, not only a mood
+          required: true

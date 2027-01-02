@@ -1,0 +1,45 @@
+name: Bug report
+description: A command failed, crashed, or returned the wrong result
+title: "[bug] "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        The skill runs offline, so a bug report with a command and its output is
+        usually enough to reproduce. Do not paste secrets — there are no keys to
+        paste, and that is the point.
+  - type: input
+    id: command
+    attributes:
+      label: Command
+      description: The exact line you ran, from inside skills/motion-atelier
+      placeholder: python3 scripts/studio.py style bauhaus
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What you expected
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: What happened instead
+      description: Paste the output, the traceback, or the JSON you got back.
+    validations:
+      required: true
+  - type: input
+    id: environment
+    attributes:
+      label: Environment
+      description: Operating system and Python version
+      placeholder: Ubuntu 24.04, Python 3.11.2
+    validations:
+      required: true
+  - type: textarea
+    id: files
+    attributes:
+      label: Files involved
+      description: Paths of any input you used, or say "none" if the command is self-contained.

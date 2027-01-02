@@ -311,27 +311,31 @@ class Check(unittest.TestCase):
         index = (ROOT / "docs" / "catalog.svg").read_text(encoding="utf8")
         self.assertEqual(catalog_svg.render(), index, "docs/catalog.svg is out of date: run python3 tools/build_catalog_svg.py")
         self.assertEqual(index.count('fill="none" stroke='), len(cat), "one tile per style")
-        for readme in ("README.md", "README.en.md"):
+        for readme in ("README.md", "README.vi.md"):
             self.assertIn("docs/catalog.svg", (ROOT / readme).read_text(encoding="utf8"))
-        for name in ("AGENTS.md", "README.md", "README.en.md", "NOTICE.md", "LICENSE"):
+        for name in ("AGENTS.md", "README.md", "README.vi.md", "NOTICE.md", "LICENSE"):
             self.assertTrue((ROOT / name).is_file(), name)
         for name in ("plugin.json", "marketplace.json"):
             self.assertEqual(json.loads((ROOT / ".claude-plugin" / name).read_text(encoding="utf8"))["name"], "motion-atelier")
-        for readme, pattern in (("README.md", r"\*\*(\d+) phong cách thực"), ("README.en.md", r"\*\*(\d+) real styles")):
+        for readme, pattern in (("README.md", r"\*\*(\d+) real styles"), ("README.vi.md", r"\*\*(\d+) phong cách thực")):
             self.assertEqual(int(re.search(pattern, (ROOT / readme).read_text(encoding="utf8"))[1]), len(cat), readme)
-        readme = (ROOT / "README.md").read_text(encoding="utf8")
+        readme = (ROOT / "README.vi.md").read_text(encoding="utf8")
         self.assertIn(f"{len(TELLS)} dấu hiệu", readme)
-        for name in ("bauhaus", "cyberpunk", "risograph", "glassmorphism", "kinetic typography"):
-            self.assertIn(name, readme.lower())
+        for readme in ("README.md", "README.vi.md"):
+            body = (ROOT / readme).read_text(encoding="utf8").lower()
+            for name in ("bauhaus", "cyberpunk", "risograph", "glassmorphism", "kinetic typography"):
+                self.assertIn(name, body, readme)
 
     def test_repo_passes_own_audit(self):
         """The documentation, the atlas and the colour index quote the tells without tripping the audit.
 
-        The offline library (gallery.html) is the user's original asset and predates the audit; it is not scanned here."""
+        The offline library (gallery.html) is the user's original asset and predates the audit; it is not scanned here.
+        The demo page (site/) is scanned with --strict: its one declared exception is the
+        before/after specimen, which is built from the tells it names on purpose."""
         skill = ROOT / "skills" / "motion-atelier"
-        paths = [ROOT / n for n in ("README.md", "README.en.md", "NOTICE.md", "AGENTS.md", "CLAUDE.md")]
+        paths = [ROOT / n for n in ("README.md", "README.vi.md", "NOTICE.md", "AGENTS.md", "CLAUDE.md")]
         paths += [skill / "SKILL.md", skill / "references", skill / "assets" / "atlas.html",
-                  ROOT / "docs" / "catalog.svg"]
+                  ROOT / "docs" / "catalog.svg", ROOT / "site"]
         p = run("slop_audit.py", *[str(x) for x in paths], "--strict")
         self.assertEqual(p.returncode, 0, p.stdout + p.stderr)
 
